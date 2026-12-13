@@ -2,6 +2,10 @@
 
 # Quran in Lean
 
+<!-- solarity-loc:start -->
+![~1,900 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 The inheritance shares of Surah an-Nisa (4:11, 4:12, 4:176), written in Lean 4.
 
 Lean proves that in every one of 1,944 family cases the estate is divided exactly: nothing is lost and nothing is given twice.
