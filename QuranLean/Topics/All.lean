@@ -27,6 +27,7 @@ def all : List Entry := [
   ⟨Freedom.topic, Freedom.extraJson, Freedom.proofs⟩,
   ⟨Money.topic, Money.extraJson, Money.proofs⟩]
 
+set_option maxRecDepth 100000 in
 /-- Reading ids are unique across all topics. -/
 theorem ids_unique : ((all.flatMap (·.topic.ids)).eraseDups.length ==
     (all.flatMap (·.topic.ids)).length) = true := by decide
