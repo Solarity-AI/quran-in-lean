@@ -5,4 +5,6 @@
 set -euo pipefail
 lake exe export > docs/cases.json
 lake exe export topics > docs/topics.json
-echo "✅ wrote docs/cases.json and docs/topics.json"
+mkdir -p results
+lake exe export differences > results/differences.csv
+echo "✅ wrote docs/cases.json, docs/topics.json and results/differences.csv"

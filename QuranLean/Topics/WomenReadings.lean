@@ -7,16 +7,757 @@ import QuranLean.Kernel.Tension
 namespace QuranLean.Topics.Women
 open QuranLean.Kernel
 
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 4:34). -/
+def r_women_4_34_tabari : Reading where
+  id := "women-4-34-tabari"
+  topic := "women"
+  verses := [⟨4, 34⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 4:34"
+  url := some "https://quran.com/4:34/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reads the verse as giving husbands charge over their wives' discipline because they pay the dower and maintenance, and the wife owes obedience in what is due to him. He rejects the readings of the second step as sexual or verbal avoidance and prefers, on lexical grounds, that it means binding the defiant wife with a tether inside her home. If admonition fails, he allows this together with a light, non-severe striking, and forbids seeking pretexts against a wife who has returned to obedience, even if she still dislikes her husband."
+  rules := [
+      ⟨"wife", "obey-husband", .wajib, []⟩,
+      ⟨"husband", "tie-wife-at-home", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩]⟩,
+      ⟨"husband", "strike-wife", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩, ⟨"severe", false⟩]⟩,
+      ⟨"husband", "seek-pretext-against-wife", .haram, [⟨"wife-nushuz", false⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_34_tabari_followable : r_women_4_34_tabari.followable = true := by decide
+theorem r_women_4_34_tabari_cites : r_women_4_34_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 4:34). -/
+def r_women_4_34_ibn_kathir : Reading where
+  id := "women-4-34-ibn-kathir"
+  topic := "women"
+  verses := [⟨4, 34⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 4:34"
+  url := some "https://quran.com/4:34/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir presents the husband as the wife's maintainer and leader, citing his greater suitability for leadership and his spending on her, and holds that the wife must obey him. For a wife showing defiance he sets a sequence of advice, then not sharing intimacy or speech in bed, then a beating that is not severe, and cites a report forbidding blows to the face. Once she obeys, he says the husband loses any right to strike or shun her."
+  rules := [
+      ⟨"wife", "obey-husband", .wajib, [⟨"sinful-command", false⟩]⟩,
+      ⟨"husband", "turn-away-in-bed", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩]⟩,
+      ⟨"husband", "strike-wife", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩, ⟨"separation-failed", true⟩, ⟨"severe", false⟩]⟩,
+      ⟨"husband", "strike-wife-face", .haram, []⟩,
+      ⟨"husband", "strike-wife", .haram, [⟨"wife-nushuz", false⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_34_ibn_kathir_followable : r_women_4_34_ibn_kathir.followable = true := by decide
+theorem r_women_4_34_ibn_kathir_cites : r_women_4_34_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:34). -/
+def r_women_4_34_qurtubi : Reading where
+  id := "women-4-34-qurtubi"
+  topic := "women"
+  verses := [⟨4, 34⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:34"
+  url := some "https://quran.com/4:34/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi takes the husband's charge to include managing, disciplining and keeping the wife at home, with her obedience owed unless he commands sin, and holds that a husband unable to pay maintenance loses this standing so the marriage may be dissolved (the Maliki and Shafi'i view, against Abu Hanifa). He orders the steps as admonition, then staying away from her bed, which he prefers over merely turning his back to her, for no longer than a month, then a disciplinary strike that breaks no bone and leaves no mark, with liability if it causes death, and he criticizes Tabari's tethering reading. Once the wife ceases defiance, harming her by word or deed is forbidden."
+  rules := [
+      ⟨"wife", "obey-husband", .wajib, [⟨"sinful-command", false⟩]⟩,
+      ⟨"husband", "leave-wife-bed", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩, ⟨"over-one-month", false⟩]⟩,
+      ⟨"husband", "strike-wife", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩, ⟨"separation-failed", true⟩, ⟨"causes-injury", false⟩]⟩,
+      ⟨"husband", "harm-wife", .haram, [⟨"wife-nushuz", false⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_34_qurtubi_followable : r_women_4_34_qurtubi.followable = true := by decide
+theorem r_women_4_34_qurtubi_cites : r_women_4_34_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 4:34). -/
+def r_women_4_34_tabatabai : Reading where
+  id := "women-4-34-tabatabai"
+  topic := "women"
+  verses := [⟨4, 34⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 4:34"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_8_djvu.txt"
+  claim := "In Tabatabai's view the verse grants men, taken collectively, a leading role in public matters that call for firmness and planning, such as governing, courts and defence, whereas a wife's duty to comply covers only the marital and sexual side of the marriage and loyalty while her husband is away, leaving her own body, wealth and choices in her hands. The three measures are to be used in order of rising severity, the bed step meaning a show of displeasure while still lying in the same bed, and among the narrations he cites one from Imam al-Baqir describes the striking as done with a tooth-stick. A wife who complies may not be pursued with fresh grievances."
+  rules := [
+      ⟨"wife", "obey-husband", .wajib, [⟨"conjugal-matter", true⟩]⟩,
+      ⟨"husband", "turn-away-in-bed", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩]⟩,
+      ⟨"husband", "strike-wife", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩, ⟨"separation-failed", true⟩, ⟨"severe", false⟩]⟩,
+      ⟨"husband", "seek-pretext-against-wife", .haram, [⟨"wife-nushuz", false⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_34_tabatabai_followable : r_women_4_34_tabatabai.followable = true := by decide
+theorem r_women_4_34_tabatabai_cites : r_women_4_34_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:34). -/
+def r_women_4_34_asad : Reading where
+  id := "women-4-34-asad"
+  topic := "women"
+  verses := [⟨4, 34⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:34"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad understands the men's role as a full duty of support, protection and moral responsibility, and takes the wife's misconduct here to mean a willful, ongoing failure in her marriage obligations, noting the same word can describe a husband who mistreats his wife. Relying on hadith reports of the Prophet's strong aversion to hitting wives, he limits any striking to plainly shameful conduct, requires that it inflict no pain so it stays close to symbolic, and reports that some major jurists, al-Shafi'i among them, allowed it only grudgingly and advised against it."
+  rules := [
+      ⟨"husband", "bed-separation", .mubah, [⟨"wife-nushuz", true⟩, ⟨"admonition-failed", true⟩]⟩,
+      ⟨"husband", "strike-wife", .makruh, [⟨"wife-nushuz", true⟩, ⟨"wife-obvious-immorality", true⟩, ⟨"admonition-failed", true⟩, ⟨"separation-failed", true⟩, ⟨"causes-pain", false⟩]⟩,
+      ⟨"husband", "harm-wife", .haram, [⟨"wife-nushuz", false⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_34_asad_followable : r_women_4_34_asad.followable = true := by decide
+theorem r_women_4_34_asad_cites : r_women_4_34_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 4:3). -/
+def r_women_4_3_tabari : Reading where
+  id := "women-4-3-tabari"
+  topic := "women"
+  verses := [⟨4, 3⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 4:3"
+  url := some "https://quran.com/4:3/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reports several readings of how the orphans clause links to marriage and prefers this one: just as men feared wronging orphans' property, they should fear wronging women, so they may marry from one up to four only where they do not fear injustice. A man who fears injustice even toward one wife should not marry her and should keep to slave-women he owns, whose claims on him are fewer. He explains the closing phrase as meaning that this is nearer to not inclining and acting unjustly."
+  rules := [
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"fears-injustice", false⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩,
+      ⟨"man", "marry-fifth-wife", .haram, []⟩,
+      ⟨"man", "marry-one-wife", .haram, [⟨"fears-injustice-to-one", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_3_tabari_followable : r_women_4_3_tabari.followable = true := by decide
+theorem r_women_4_3_tabari_cites : r_women_4_3_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 4:3). -/
+def r_women_4_3_ibn_kathir : Reading where
+  id := "women-4-3-ibn-kathir"
+  topic := "women"
+  verses := [⟨4, 3⟩, ⟨4, 129⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 4:3"
+  url := some "https://quran.com/4:3/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir explains the opening, following A'ishah's report, as telling a guardian who would not give his orphan ward a fair dower to marry other women instead. He holds that the verse caps wives at four at one time, citing the Prophet's order to Ghilan ibn Salamah, who had ten wives when he accepted Islam, to keep four. A man who fears he cannot be just among several wives should keep to one or to slave-women, among whom equal treatment is only recommended, and he points to 4:129 that perfect justice between wives cannot be reached."
+  rules := [
+      ⟨"guardian", "marry-orphan-ward", .haram, [⟨"fair-dower", false⟩]⟩,
+      ⟨"man", "marry-fifth-wife", .haram, []⟩,
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"fears-injustice", false⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_3_ibn_kathir_followable : r_women_4_3_ibn_kathir.followable = true := by decide
+theorem r_women_4_3_ibn_kathir_cites : r_women_4_3_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:3). -/
+def r_women_4_3_qurtubi : Reading where
+  id := "women-4-3-qurtubi"
+  topic := "women"
+  verses := [⟨4, 3⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:3"
+  url := some "https://quran.com/4:3/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi takes the verse to permit two, three or four wives and rejects readings that add the numbers to allow nine or eighteen as against the language, the Sunna and the consensus, citing the Prophet's order to Ghilan to keep four of his ten wives. He reads the fear of not being just as covering affection, intimacy, company and the division of nights, and takes the limit to one wife in that case as showing that just division is required. He reports that Malik's best-known view lets a slave marry four, while al-Shafi'i, Abu Hanifa and others limit a slave to two."
+  rules := [
+      ⟨"man", "marry-fifth-wife", .haram, []⟩,
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"fears-injustice", false⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩,
+      ⟨"husband", "treat-wives-equally-in-practice", .wajib, [⟨"wives-more-than-one", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_3_qurtubi_followable : r_women_4_3_qurtubi.followable = true := by decide
+theorem r_women_4_3_qurtubi_cites : r_women_4_3_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 4:3). -/
+def r_women_4_3_tabatabai : Reading where
+  id := "women-4-3-tabatabai"
+  topic := "women"
+  verses := [⟨4, 3⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 4:3"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_7_djvu.txt"
+  claim := "Tabatabai reads the verse as addressed to every believer, so each may marry two, three or four wives, and rejects adding the numbers to reach nine as well as any reading that allows more than four wives or more than one husband. A man who fears he will not be just must marry only one, and the rule turns on fear rather than certainty because certainty is rarely reachable in such matters. In his discussion of plural marriage he presents it as allowed for a social benefit but never required of anyone, and only for a man confident that he will treat his wives justly."
+  rules := [
+      ⟨"man", "marry-fifth-wife", .haram, []⟩,
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"can-be-just", true⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_3_tabatabai_followable : r_women_4_3_tabatabai.followable = true := by decide
+theorem r_women_4_3_tabatabai_cites : r_women_4_3_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:3). -/
+def r_women_4_3_asad : Reading where
+  id := "women-4-3-asad"
+  topic := "women"
+  verses := [⟨4, 3⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:3"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad reports A'ishah's explanation about orphan girls denied a fair dower, and the view of Sa'id ibn Jubayr and Qatadah, approved by Tabari, that the care owed to orphans is owed also to the women one marries. He holds that the limit of four wives applies whether they were free women or formerly slaves, and that neither the Quran nor the Prophet's example sanctions intercourse outside marriage. He reads the condition of equal fairness as restricting plural marriage to quite exceptional cases and circumstances."
+  rules := [
+      ⟨"man", "marry-fifth-wife", .haram, []⟩,
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"can-be-just", true⟩, ⟨"exceptional-circumstances", true⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩,
+      ⟨"man", "intercourse-outside-marriage", .haram, []⟩]
+  check := .agreed
+
+theorem r_women_4_3_asad_followable : r_women_4_3_asad.followable = true := by decide
+theorem r_women_4_3_asad_cites : r_women_4_3_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 4:129). -/
+def r_women_4_129_tabari : Reading where
+  id := "women-4-129-tabari"
+  topic := "women"
+  verses := [⟨4, 129⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 4:129"
+  url := some "https://quran.com/4:129/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reads the verse as saying men cannot make their love for their wives equal, since the heart is beyond their control. What they are commanded is not to incline so far toward one wife that they deny the others their due in the division of nights, maintenance and kind company, leaving one like a woman who is neither married nor free to remarry. God forgives past partiality for those who repent and act justly, and He allows a settlement in which a wife gives up her share of nights so as not to be divorced."
+  rules := [
+      ⟨"husband", "treat-wives-equally-in-practice", .wajib, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"husband", "leave-wife-suspended", .haram, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"wife", "waive-night-share", .mubah, [⟨"wives-more-than-one", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_129_tabari_followable : r_women_4_129_tabari.followable = true := by decide
+theorem r_women_4_129_tabari_cites : r_women_4_129_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 4:129). -/
+def r_women_4_129_ibn_kathir : Reading where
+  id := "women-4-129-ibn-kathir"
+  topic := "women"
+  verses := [⟨4, 129⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 4:129"
+  url := some "https://quran.com/4:129/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir explains that men cannot be perfectly just among wives in every respect, since even with nights divided fairly, love, desire and intimacy will differ, and cites the Prophet's prayer not to be blamed for what he did not control. A man who prefers one wife must not go so far that another is left hanging, neither divorced nor married, and he cites a report that such a man will come on the Day of Resurrection with one side drooping. On the verse before it he allows a wife who fears being left to give up some of her rights, and holds that such a settlement is better than divorce."
+  rules := [
+      ⟨"husband", "treat-wives-equally-in-practice", .wajib, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"husband", "leave-wife-suspended", .haram, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"wife", "waive-night-share", .mubah, []⟩]
+  check := .agreed
+
+theorem r_women_4_129_ibn_kathir_followable : r_women_4_129_ibn_kathir.followable = true := by decide
+theorem r_women_4_129_ibn_kathir_cites : r_women_4_129_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:129). -/
+def r_women_4_129_qurtubi : Reading where
+  id := "women-4-129-qurtubi"
+  topic := "women"
+  verses := [⟨4, 129⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:129"
+  url := some "https://quran.com/4:129/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi says the verse denies men the power to be equal in natural inclination, love, intimacy and affection, which human nature puts beyond their control, as the Prophet's prayer about his division of time shows. Following Mujahid, he holds that men must not deliberately mistreat a wife but must keep equality in nights and maintenance, which is within their power. Leaving a wife hanging means leaving her neither divorced nor with a husband."
+  rules := [
+      ⟨"husband", "treat-wives-equally-in-practice", .wajib, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"husband", "leave-wife-suspended", .haram, [⟨"wives-more-than-one", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_129_qurtubi_followable : r_women_4_129_qurtubi.followable = true := by decide
+theorem r_women_4_129_qurtubi_cites : r_women_4_129_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 4:129). -/
+def r_women_4_129_tabatabai : Reading where
+  id := "women-4-129-tabatabai"
+  topic := "women"
+  verses := [⟨4, 129⟩, ⟨4, 3⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 4:129"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_9_djvu.txt"
+  claim := "Tabatabai reads the verse as explaining the justice condition of 4:3: exact justice between wives, with no leaning at all, is beyond human power because the heart is not fully controlled, so what is required is not to turn wholly away from one wife and leave her in suspense. A husband must treat his wives equally and give each her rights, and doing good to all of them beyond this is recommended. He rejects the inference, drawn by joining this verse with 4:3, that Islam does not allow plural marriage, since the proviso shows that only perfect justice is denied while practical justice remains possible."
+  rules := [
+      ⟨"husband", "treat-wives-equally-in-practice", .wajib, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"husband", "leave-wife-suspended", .haram, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"husband", "do-good-to-all-wives", .mandub, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"can-be-just", true⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_129_tabatabai_followable : r_women_4_129_tabatabai.followable = true := by decide
+theorem r_women_4_129_tabatabai_cites : r_women_4_129_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:129). -/
+def r_women_4_129_asad : Reading where
+  id := "women-4-129-asad"
+  topic := "women"
+  verses := [⟨4, 129⟩, ⟨4, 3⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:129"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad reads the verse as making clear that the equal fairness required of a man with several wives under 4:3 concerns outward conduct and practical dealings, since feelings are beyond control. Because outward behavior is in the long run shaped by feeling, he holds that this verse, read with 4:3, places a moral restriction on plural marriages. He renders the warning as not inclining toward one wife so far as to leave the other as if she both had and had no husband."
+  rules := [
+      ⟨"husband", "treat-wives-equally-in-practice", .wajib, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"husband", "leave-wife-suspended", .haram, [⟨"wives-more-than-one", true⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .mubah, [⟨"can-be-just", true⟩, ⟨"exceptional-circumstances", true⟩]⟩,
+      ⟨"man", "marry-more-than-one-wife", .haram, [⟨"fears-injustice", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_4_129_asad_followable : r_women_4_129_asad.followable = true := by decide
+theorem r_women_4_129_asad_cites : r_women_4_129_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 2:228). -/
+def r_women_2_228_tabari : Reading where
+  id := "women-2-228-tabari"
+  topic := "women"
+  verses := [⟨2, 228⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 2:228"
+  url := some "https://quran.com/2:228/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari holds that the waiting period of three courses ends with the third time of purity, when the next bleeding begins, and that a woman divorced once or twice may not hide a pregnancy or her periods from her husband. He reads the wives' rights like those on them as meaning the husband must not take her back during the waiting period to harm her, just as she must not hide her state to harm him. He prefers Ibn Abbas's view that the men's degree is a husband's forbearance in overlooking some of what his wife owes him while paying all he owes her, a call to generosity put as a statement."
+  rules := [
+      ⟨"divorced-wife", "wait-three-courses", .wajib, [⟨"marriage-consummated", true⟩, ⟨"menstruates", true⟩]⟩,
+      ⟨"divorced-wife", "conceal-womb-state", .haram, []⟩,
+      ⟨"husband", "take-back-wife", .mubah, [⟨"revocable-divorce", true⟩, ⟨"in-waiting-period", true⟩]⟩,
+      ⟨"husband", "take-back-wife", .haram, [⟨"intends-harm", true⟩]⟩,
+      ⟨"husband", "forgo-some-rights", .mandub, []⟩]
+  check := .agreed
+
+theorem r_women_2_228_tabari_followable : r_women_2_228_tabari.followable = true := by decide
+theorem r_women_2_228_tabari_cites : r_women_2_228_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 2:228). -/
+def r_women_2_228_ibn_kathir : Reading where
+  id := "women-2-228-ibn-kathir"
+  topic := "women"
+  verses := [⟨2, 228⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 2:228"
+  url := some "https://quran.com/2:228/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reports that many Companions and Successors took the three courses to be menstrual periods, and says a divorced woman is trusted about her periods and pregnancy and must not hide them to shorten or lengthen her waiting time. A husband may take his wife back within the waiting period if he aims to set things right, and he notes that this verse came before 2:229 limited revocable divorce to two. Each spouse owes the other their rights, while the men's degree means an advantage in physique, standing, the obedience owed to them, spending and the running of affairs, as in 4:34."
+  rules := [
+      ⟨"divorced-wife", "wait-three-courses", .wajib, [⟨"marriage-consummated", true⟩, ⟨"menstruates", true⟩]⟩,
+      ⟨"divorced-wife", "conceal-womb-state", .haram, []⟩,
+      ⟨"husband", "take-back-wife", .mubah, [⟨"revocable-divorce", true⟩, ⟨"in-waiting-period", true⟩, ⟨"seeks-reconciliation", true⟩]⟩,
+      ⟨"husband", "fulfil-wife-rights", .wajib, []⟩,
+      ⟨"wife", "fulfil-husband-rights", .wajib, []⟩]
+  check := .agreed
+
+theorem r_women_2_228_ibn_kathir_followable : r_women_2_228_ibn_kathir.followable = true := by decide
+theorem r_women_2_228_ibn_kathir_cites : r_women_2_228_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:228). -/
+def r_women_2_228_qurtubi : Reading where
+  id := "women-2-228-qurtubi"
+  topic := "women"
+  verses := [⟨2, 228⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:228"
+  url := some "https://quran.com/2:228/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reports that the Kufans took the three courses as menstrual periods and the Hijazis as times of purity, and he argues for purity from the order to divorce at a time of purity. He holds that the husband's claim to take her back during the waiting period outweighs her claim to herself, that taking her back to set things right is recommended, and that taking her back to harm her or lengthen her waiting is forbidden though still valid. He reads the degree as men's precedence in reason, providing, blood money, inheritance and jihad, so that the husband's right over her is more binding than hers over him."
+  rules := [
+      ⟨"divorced-wife", "wait-three-courses", .wajib, [⟨"marriage-consummated", true⟩, ⟨"menstruates", true⟩]⟩,
+      ⟨"husband", "take-back-wife", .mandub, [⟨"revocable-divorce", true⟩, ⟨"in-waiting-period", true⟩, ⟨"seeks-reconciliation", true⟩]⟩,
+      ⟨"husband", "take-back-wife", .haram, [⟨"intends-harm", true⟩]⟩,
+      ⟨"husband", "fulfil-wife-rights", .wajib, []⟩,
+      ⟨"wife", "fulfil-husband-rights", .wajib, []⟩]
+  check := .agreed
+
+theorem r_women_2_228_qurtubi_followable : r_women_2_228_qurtubi.followable = true := by decide
+theorem r_women_2_228_qurtubi_cites : r_women_2_228_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 2:228). -/
+def r_women_2_228_tabatabai : Reading where
+  id := "women-2-228-tabatabai"
+  topic := "women"
+  verses := [⟨2, 228⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 2:228"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_4_djvu.txt"
+  claim := "Tabatabai says the waiting period keeps a divorced woman from another husband so that parentage is not confused, and applies to consummated marriages of women who menstruate and are not pregnant; he holds that the word for the courses first meant the time of purity. The husband's better right to take her back applies only in revocable divorce and only with intent to set things right, never to harm her. He reads the verse as giving wives rights equal to their duties, judged by what sound custom knows as right, while keeping for men a degree above them."
+  rules := [
+      ⟨"divorced-wife", "wait-three-courses", .wajib, [⟨"marriage-consummated", true⟩, ⟨"menstruates", true⟩, ⟨"pregnant", false⟩]⟩,
+      ⟨"divorced-wife", "conceal-womb-state", .haram, []⟩,
+      ⟨"husband", "take-back-wife", .mubah, [⟨"revocable-divorce", true⟩, ⟨"in-waiting-period", true⟩, ⟨"seeks-reconciliation", true⟩]⟩,
+      ⟨"husband", "take-back-wife", .haram, [⟨"intends-harm", true⟩]⟩,
+      ⟨"husband", "fulfil-wife-rights", .wajib, []⟩,
+      ⟨"wife", "fulfil-husband-rights", .wajib, []⟩]
+  check := .agreed
+
+theorem r_women_2_228_tabatabai_followable : r_women_2_228_tabatabai.followable = true := by decide
+theorem r_women_2_228_tabatabai_cites : r_women_2_228_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:228). -/
+def r_women_2_228_asad : Reading where
+  id := "women-2-228-asad"
+  topic := "women"
+  verses := [⟨2, 228⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:228"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad renders the waiting period as three monthly courses, whose main purpose is to establish a possible pregnancy and so the child's parentage, while also giving the couple a chance to reconsider. He holds that the divorced wife may refuse to resume the marriage even if the husband wishes to revoke the divorce before the period ends, the first option resting with the husband only because he maintains the family. He renders the rest as wives having rights equal to the husbands' rights over them, with men having precedence in this respect."
+  rules := [
+      ⟨"divorced-wife", "wait-three-courses", .wajib, []⟩,
+      ⟨"divorced-wife", "conceal-womb-state", .haram, []⟩,
+      ⟨"husband", "take-back-wife", .mubah, [⟨"revocable-divorce", true⟩, ⟨"in-waiting-period", true⟩, ⟨"seeks-reconciliation", true⟩]⟩,
+      ⟨"divorced-wife", "refuse-resumption", .mubah, [⟨"in-waiting-period", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_2_228_asad_followable : r_women_2_228_asad.followable = true := by decide
+theorem r_women_2_228_asad_cites : r_women_2_228_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 2:282). -/
+def r_women_2_282_tabari : Reading where
+  id := "women-2-282-tabari"
+  topic := "women"
+  verses := [⟨2, 282⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 2:282"
+  url := some "https://quran.com/2:282/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari holds that writing down a debt for a fixed term, and the scribe's writing it, are binding duties rather than advice, and rejects the claim that the later words about trust lifted them, since those apply only where no scribe can be found. When two men are not the witnesses, a man and two upright women may witness the debt, and he adopts the reading in which one woman reminds the other if she forgets, rather than Sufyan ibn Uyaynah's view that the two together count as one male witness. Those who have been made witnesses may not refuse when called to give testimony before a judge."
+  rules := [
+      ⟨"contracting-parties", "write-deferred-debt", .wajib, [⟨"deferred-debt", true⟩, ⟨"scribe-available", true⟩]⟩,
+      ⟨"scribe", "refuse-to-write", .haram, [⟨"deferred-debt", true⟩, ⟨"asked-to-write", true⟩]⟩,
+      ⟨"judge", "accept-two-women-for-one-man", .mubah, [⟨"financial-testimony", true⟩]⟩,
+      ⟨"witness", "refuse-to-testify", .haram, [⟨"called-to-testify", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_2_282_tabari_followable : r_women_2_282_tabari.followable = true := by decide
+theorem r_women_2_282_tabari_cites : r_women_2_282_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 2:282). -/
+def r_women_2_282_ibn_kathir : Reading where
+  id := "women-2-282-ibn-kathir"
+  topic := "women"
+  verses := [⟨2, 282⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 2:282"
+  url := some "https://quran.com/2:282/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the verse as a command to write down credit for a set term, and reports that some early scholars held this duty was lifted by the later clause on trust. He limits the substitution of a man and two women for two men to contracts that directly or indirectly involve money, and explains two women standing for one man by the hadith that speaks of a shortfall in women's reasoning, adding that if one woman forgets part of her testimony the other reminds her. Witnesses who are called should not refuse."
+  rules := [
+      ⟨"contracting-parties", "write-deferred-debt", .wajib, [⟨"deferred-debt", true⟩]⟩,
+      ⟨"judge", "accept-two-women-for-one-man", .mubah, [⟨"financial-testimony", true⟩]⟩,
+      ⟨"witness", "refuse-to-testify", .haram, [⟨"called-to-testify", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_2_282_ibn_kathir_followable : r_women_2_282_ibn_kathir.followable = true := by decide
+theorem r_women_2_282_ibn_kathir_cites : r_women_2_282_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:282). -/
+def r_women_2_282_qurtubi : Reading where
+  id := "women-2-282-qurtubi"
+  topic := "women"
+  verses := [⟨2, 282⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:282"
+  url := some "https://quran.com/2:282/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi follows the majority that a claimant who does not bring two men may bring a man and two women even when two men are available, and calls weak the view that women may witness only when men are lacking. He confines this to property cases, since God gave many ways to secure wealth, while women alone are accepted in matters only women see; because two women stand for one man, the claimant may also swear an oath with them as with one male witness. He takes the clause to mean that one woman reminds the other when she forgets part of the testimony, finding unlikely the view that two women together make up one male witness."
+  rules := [
+      ⟨"judge", "accept-two-women-for-one-man", .mubah, [⟨"financial-testimony", true⟩]⟩,
+      ⟨"judge", "accept-women-only-testimony", .mubah, [⟨"matter-only-women-see", true⟩]⟩,
+      ⟨"witness", "refuse-to-testify", .haram, [⟨"called-to-testify", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_2_282_qurtubi_followable : r_women_2_282_qurtubi.followable = true := by decide
+theorem r_women_2_282_qurtubi_cites : r_women_2_282_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 5:106). -/
+def r_women_2_282_tabatabai : Reading where
+  id := "women-2-282-tabatabai"
+  topic := "women"
+  verses := [⟨2, 282⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 5:106"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_12_djvu.txt"
+  claim := "Discussing testimony under 5:106, Tabatabai holds that Islam sets two witnesses for every matter except unlawful intercourse, so that each supports the other, and cites 2:282 for this. He says Islam counts a woman as a member of society with the right to testify, unlike ancient societies that gave women's testimony no weight. Because it founds society on understanding rather than emotion and regards woman as more emotional, it gives her testimony half the weight of a man's, as the clause on one woman reminding the other indicates."
+  rules := [
+      ⟨"judge", "require-two-witnesses", .wajib, [⟨"unlawful-intercourse-case", false⟩]⟩,
+      ⟨"judge", "accept-two-women-for-one-man", .mubah, []⟩]
+  check := .agreed
+
+theorem r_women_2_282_tabatabai_followable : r_women_2_282_tabatabai.followable = true := by decide
+theorem r_women_2_282_tabatabai_cites : r_women_2_282_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:282). -/
+def r_women_2_282_asad : Reading where
+  id := "women-2-282-asad"
+  topic := "women"
+  verses := [⟨2, 282⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:282"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad renders the verse as calling for two men as witnesses or, if two men are not available, a man and two women, so that if one of them makes a mistake the other can remind her. He says this substitution does not reflect on women's moral or intellectual abilities but follows from women, as a rule, being less familiar with business dealings and so more liable to slip in them, citing Muhammad Abduh."
+  rules := [
+      ⟨"contracting-parties", "write-deferred-debt", .wajib, [⟨"deferred-debt", true⟩]⟩,
+      ⟨"judge", "accept-two-women-for-one-man", .mubah, [⟨"financial-testimony", true⟩]⟩,
+      ⟨"witness", "refuse-to-testify", .haram, [⟨"called-to-testify", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_2_282_asad_followable : r_women_2_282_asad.followable = true := by decide
+theorem r_women_2_282_asad_cites : r_women_2_282_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 24:31). -/
+def r_women_24_31_tabari : Reading where
+  id := "women-24-31-tabari"
+  topic := "women"
+  verses := [⟨24, 31⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 24:31"
+  url := some "https://quran.com/24:31/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari prefers the view that the adornment women may show is the face and hands, including kohl, ring, bracelet and henna, reasoning from the agreement that a woman may uncover her face and hands in prayer, so they are not private parts and showing them is not forbidden. He explains the head-coverings as to be drawn over the neck openings to cover the hair, neck and earrings."
+  rules := [
+      ⟨"woman", "uncover-face-hands", .mubah, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "show-hidden-adornment", .haram, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "cover-hair-neck-chest", .wajib, [⟨"before-non-mahram", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_24_31_tabari_followable : r_women_24_31_tabari.followable = true := by decide
+theorem r_women_24_31_tabari_cites : r_women_24_31_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 24:31). -/
+def r_women_24_31_ibn_kathir : Reading where
+  id := "women-24-31-ibn-kathir"
+  topic := "women"
+  verses := [⟨24, 31⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 24:31"
+  url := some "https://quran.com/24:31/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir holds that believing women must not show their adornment to men outside the close relatives they cannot marry, except what cannot be hidden, which he explains with Ibn Mas'ud's view as the outer garments and what shows beneath them. The head-covering is to be drawn over the neck and chest so that nothing of them is seen, unlike pre-Islamic women who left chest, neck, hair and earrings bare, and he links this with 33:59. He also says a woman should not show her adornment before Jewish and Christian women, who might describe her to their husbands."
+  rules := [
+      ⟨"woman", "show-hidden-adornment", .haram, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "cover-hair-neck-chest", .wajib, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "lower-gaze", .wajib, [⟨"forbidden-sight", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_24_31_ibn_kathir_followable : r_women_24_31_ibn_kathir.followable = true := by decide
+theorem r_women_24_31_ibn_kathir_cites : r_women_24_31_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 24:31). -/
+def r_women_24_31_qurtubi : Reading where
+  id := "women-24-31-qurtubi"
+  topic := "women"
+  verses := [⟨24, 31⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 24:31"
+  url := some "https://quran.com/24:31/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi lists views on the apparent adornment, from clothes alone to face, hands and clothes, to kohl, bracelets and henna, and agrees with Ibn Atiyya that a woman should strive to hide all adornment except what shows by necessity. Since face and hands usually show in daily life and in worship, he takes the exception to refer to them, citing the report about Asma bint Abi Bakr, and he reports the Maliki Ibn Khuwayz Mindad's view that a beautiful woman whose face and hands may cause temptation must cover them. The head-covering is to be thick and drawn over the neck opening to cover the chest, neck and ears."
+  rules := [
+      ⟨"woman", "uncover-face-hands", .mubah, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "show-hidden-adornment", .haram, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "cover-hair-neck-chest", .wajib, [⟨"before-non-mahram", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_24_31_qurtubi_followable : r_women_24_31_qurtubi.followable = true := by decide
+theorem r_women_24_31_qurtubi_cites : r_women_24_31_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (Arabic edition) (on 24:31). -/
+def r_women_24_31_tabatabai : Reading where
+  id := "women-24-31-tabatabai"
+  topic := "women"
+  verses := [⟨24, 31⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (Arabic edition)"
+  locator := "on 24:31"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Tabatabai takes adornment here to mean the parts of the body where adornment is worn, and reports narrations that what may appear is the face, the hands and the feet. The head-covering is to be let down over the chest to cover it, and he takes their women, before whom adornment may be shown, to mean believing women only, citing reports from the Imams of the Prophet's household."
+  rules := [
+      ⟨"woman", "uncover-face-hands", .mubah, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "uncover-feet", .mubah, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "show-hidden-adornment", .haram, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "cover-chest", .wajib, [⟨"before-non-mahram", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_24_31_tabatabai_followable : r_women_24_31_tabatabai.followable = true := by decide
+theorem r_women_24_31_tabatabai_cites : r_women_24_31_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 24:31). -/
+def r_women_24_31_asad : Reading where
+  id := "women-24-31-asad"
+  topic := "women"
+  verses := [⟨24, 31⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 24:31"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad reads what may decently be apparent as what prevailing custom openly allows, and holds that its meaning is wider than the face, hands and feet to which jurists long restricted it, its vagueness allowing for change over time within the Quranic standard of chastity. He takes the head-covering clause to mean chiefly that a woman's breasts are not part of what may be shown. He stresses that the demand to lower the gaze and guard chastity is addressed in the same terms to men and women."
+  rules := [
+      ⟨"woman", "cover-chest", .wajib, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"woman", "show-beyond-decent-custom", .haram, [⟨"before-non-mahram", true⟩]⟩,
+      ⟨"believer", "lower-gaze", .wajib, [⟨"forbidden-sight", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_24_31_asad_followable : r_women_24_31_asad.followable = true := by decide
+theorem r_women_24_31_asad_cites : r_women_24_31_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 33:59). -/
+def r_women_33_59_tabari : Reading where
+  id := "women-33-59-tabari"
+  topic := "women"
+  verses := [⟨33, 59⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 33:59"
+  url := some "https://quran.com/33:59/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari explains the verse as telling the Prophet's wives, daughters and the believing women not to dress like slave women, who went out with hair and face uncovered, but to draw their outer cloaks over themselves when going out for their needs, so that men of bad character know they are free women and do not trouble them. He reports two views on how the cloak is drawn: over the head and face so that only one eye shows, from Ibn Abbas and Ubayda, or fastened over the forehead, from another report of Ibn Abbas and from Qatadah. God's forgiveness covers their earlier neglect of the cloak."
+  rules := [
+      ⟨"woman", "draw-outer-garment", .wajib, [⟨"leaves-home", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_33_59_tabari_followable : r_women_33_59_tabari.followable = true := by decide
+theorem r_women_33_59_tabari_cites : r_women_33_59_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 33:59). -/
+def r_women_33_59_ibn_kathir : Reading where
+  id := "women-33-59-ibn-kathir"
+  topic := "women"
+  verses := [⟨33, 59⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 33:59"
+  url := some "https://quran.com/33:59/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir says the believing women, the Prophet's wives and daughters first, are commanded to draw their outer cloaks, a wrap worn over the head-covering, over themselves so that they are distinguished from pre-Islamic women and from slave women. He cites Ibn Abbas that, when going out for a need, they were to cover their faces from above their heads leaving one eye showing, and Ubayda al-Salmani's demonstration of this. Being known then means being known as free women, not servants or women of ill repute, so that they are not troubled."
+  rules := [
+      ⟨"woman", "draw-outer-garment", .wajib, [⟨"leaves-home", true⟩]⟩,
+      ⟨"woman", "cover-face", .wajib, [⟨"leaves-home", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_33_59_ibn_kathir_followable : r_women_33_59_ibn_kathir.followable = true := by decide
+theorem r_women_33_59_ibn_kathir_cites : r_women_33_59_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 33:59). -/
+def r_women_33_59_qurtubi : Reading where
+  id := "women-33-59-qurtubi"
+  topic := "women"
+  verses := [⟨33, 59⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 33:59"
+  url := some "https://quran.com/33:59/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi explains that Arab women used to uncover their faces like slave women, which drew men's looks, so the verse ordered them to let down their cloaks when going out, setting free women apart and ending harassment by men who took them for slaves. He holds the cloak to be a garment covering the whole body, reports views on how it is drawn from leaving one eye to covering most of the face, and says all women are ordered to cover with clothing that does not show the skin, except before their husbands. He also reports the view that covering is now required of free women and slave women alike."
+  rules := [
+      ⟨"woman", "draw-outer-garment", .wajib, [⟨"leaves-home", true⟩]⟩,
+      ⟨"woman", "wear-see-through-clothes", .haram, [⟨"with-husband", false⟩]⟩]
+  check := .agreed
+
+theorem r_women_33_59_qurtubi_followable : r_women_33_59_qurtubi.followable = true := by decide
+theorem r_women_33_59_qurtubi_cites : r_women_33_59_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (Arabic edition) (on 33:59). -/
+def r_women_33_59_tabatabai : Reading where
+  id := "women-33-59-tabatabai"
+  topic := "women"
+  verses := [⟨33, 59⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (Arabic edition)"
+  locator := "on 33:59"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Tabatabai defines the cloak as a garment that covers the whole body, or a head-covering that covers the head and face, and reads drawing it as covering oneself so that the neck openings and chests are not seen by onlookers. He explains being known as being recognized as women of modesty and virtue, so that men of bad conduct do not trouble them, and records as another view that it marks them as free Muslim women rather than slave or non-Muslim women. He cites a report in the commentary of al-Qummi that the verse came down after young men harassed women going to the evening prayers."
+  rules := [
+      ⟨"woman", "draw-outer-garment", .wajib, [⟨"leaves-home", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_33_59_tabatabai_followable : r_women_33_59_tabatabai.followable = true := by decide
+theorem r_women_33_59_tabatabai_cites : r_women_33_59_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 33:59). -/
+def r_women_33_59_asad : Reading where
+  id := "women-33-59-asad"
+  topic := "women"
+  verses := [⟨33, 59⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 33:59"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad renders the verse as telling women to draw some of their outer garments over themselves in public, so they are recognized as decent and not troubled, and refers to the opening of 24:31. He argues that its time-bound wording, naming the Prophet's wives and daughters, and its deliberate vagueness show it is a moral guideline to be applied against changing times and social settings rather than a general, timeless legal injunction, a finding he sees reinforced by the closing mention of God's forgiveness."
+  rules := [
+      ⟨"woman", "draw-outer-garment", .mandub, [⟨"leaves-home", true⟩]⟩]
+  check := .agreed
+
+theorem r_women_33_59_asad_followable : r_women_33_59_asad.followable = true := by decide
+theorem r_women_33_59_asad_cites : r_women_33_59_asad.citesValid = true := by decide
 
 def tensions : List Tension := [
-]
+  ⟨"women-4-34-meaning-of-hajr", "women", "women-4-34-tabari", "women-4-34-tabatabai", "They differ on the second step: Tabari reads it as tethering the defiant wife at home, while Tabatabai reads it as turning away from her within the shared bed.",
+    [⟨.tarjih, "women-4-34-tabatabai", "Tabatabai prefers his reading because the plural sleeping places would be needless if leaving the bed were meant."⟩,
+    ⟨.tarjih, "women-4-34-qurtubi", "Qurtubi, citing Ibn al-Arabi, rejects Tabari's tethering reading and prefers that the husband stay away from the wife's bed, which also differs from Tabatabai's shared-bed reading."⟩], .open⟩,
+  ⟨"women-4-34-status-of-striking", "women", "women-4-34-qurtubi", "women-4-34-asad", "They differ on how far striking is allowed: Qurtubi treats a light disciplinary strike as permitted for any persistent defiance, while Asad limits it to obvious immoral conduct and presents it as disliked and best avoided.",
+    [⟨.taqyid, "women-4-34-asad", "Asad restricts the permission using the Farewell Pilgrimage sermon's condition of open immoral conduct and the Prophet's reported dislike of beating."⟩,
+    ⟨.jam, "women-4-34-qurtubi", "Qurtubi reads the same sermon's open immoral conduct as admitting people the husband dislikes, not adultery, so it does not narrow the general permission."⟩], .open⟩,
+  ⟨"women-4-3-scope-of-polygyny", "women", "women-4-129-tabatabai", "women-4-129-asad", "They differ on what 4:129 adds to the justice condition of 4:3: Tabatabai reads it as leaving plural marriage permitted for a man who keeps practical justice, while Asad reads the two verses together as a moral restriction that confines plural marriage to exceptional cases.",
+    [⟨.jam, "women-4-129-tabatabai", "Tabatabai fits the verses together by taking 4:129 to deny only exact justice of the heart, so the permission in 4:3 keeps its practical use."⟩,
+    ⟨.taqyid, "women-4-129-asad", "Asad limits the permission of 4:3, through its condition of equal fairness read with 4:129, to exceptional circumstances."⟩], .open⟩,
+  ⟨"women-2-228-meaning-of-degree", "women", "women-2-228-tabari", "women-2-228-qurtubi", "They differ on the men's degree: Tabari reads it as a call to husbands to forgo some of their own due, while Qurtubi reads it as precedence that makes the husband's right the more binding one.",
+    [⟨.tarjih, "women-2-228-tabari", "Tabari prefers Ibn Abbas's view because the degree follows directly on the wives' equal rights, so it calls men to generosity rather than adding to their claims."⟩,
+    ⟨.tarjih, "women-2-228-qurtubi", "Qurtubi holds that the word itself signals preference, while still quoting Ibn Abbas's call to good companionship as a fine view."⟩], .open⟩,
+  ⟨"women-2-228-return-and-consent", "women", "women-2-228-qurtubi", "women-2-228-asad", "They differ on whether a wife can decline her husband's return during the waiting period: Qurtubi treats his claim as outweighing hers until the period ends, while Asad holds that she may refuse.",
+    [⟨.tarjih, "women-2-228-qurtubi", "Qurtubi reads the comparative better right as one claim prevailing over another, so her claim to herself begins when the waiting period ends."⟩,
+    ⟨.taqyid, "women-2-228-asad", "Asad limits the husband's right to a first option, given because he maintains the family, which the wife may decline."⟩], .open⟩,
+  ⟨"women-2-282-reason-for-two-women", "women", "women-2-282-ibn-kathir", "women-2-282-asad", "They differ on why two women stand for one man in witnessing a debt: Ibn Kathir links it to a hadith on a shortfall in women's reasoning, while Asad links it to women's usual lesser experience of business at the time.",
+    [⟨.tarjih, "women-2-282-ibn-kathir", "Ibn Kathir grounds the rule in the hadith he cites and keeps it to dealings that involve money."⟩,
+    ⟨.context, "women-2-282-asad", "Asad ties the rule to the business experience of women in its setting, not to their abilities."⟩,
+    ⟨.tarjih, "women-2-282-tabatabai", "Tabatabai grounds it in a social order built on understanding rather than emotion, while affirming a woman's standing as a witness."⟩], .open⟩,
+  ⟨"women-24-31-apparent-adornment", "women", "women-24-31-ibn-kathir", "women-24-31-tabari", "They differ on what the exception for apparent adornment allows: Ibn Kathir, following Ibn Mas'ud, limits it to outer garments, while Tabari includes the face and hands.",
+    [⟨.tarjih, "women-24-31-tabari", "Tabari prefers face and hands because all agree a woman may uncover them in prayer."⟩,
+    ⟨.jam, "women-24-31-qurtubi", "Qurtubi joins the views: a woman strives to hide all adornment, and the exception falls on face and hands because they usually show by necessity."⟩,
+    ⟨.context, "women-24-31-asad", "Asad reads the exception as following prevailing custom, so its scope may change over time within the standard of chastity."⟩], .open⟩,
+  ⟨"women-33-59-force-of-the-command", "women", "women-33-59-qurtubi", "women-33-59-asad", "They differ on the force of the verse: Qurtubi treats drawing the cloak as a standing order for women going out, while Asad reads it as a time-bound moral guideline rather than a legal injunction.",
+    [⟨.context, "women-33-59-asad", "Asad points to the mention of the Prophet's wives and daughters and to the vague wording as signs that the verse answers its own time."⟩,
+    ⟨.context, "women-33-59-qurtubi", "Qurtubi ties the purpose of being known as free women to its setting, yet reports the view that covering is now required of all women."⟩], .open⟩,
+  ⟨"women-33-59-purpose-of-being-known", "women", "women-33-59-tabari", "women-33-59-tabatabai", "They differ on what being known means: Tabari reads it as being known as free women rather than slave women, while Tabatabai reads it as being known as women of modesty and virtue.",
+    [⟨.context, "women-33-59-tabari", "Tabari ties the purpose to the reported occasion, when men troubled women at night taking them for slave women."⟩,
+    ⟨.tarjih, "women-33-59-tabatabai", "Tabatabai gives the modesty reading as the main sense and records the free-woman reading only as another view."⟩], .open⟩]
 
 def topic : Topic where
   id := "women"
   title := "Women and family"
   summary := "Marriage, the duties of spouses, testimony and dress."
   keyVerses := [⟨4, 3⟩, ⟨4, 129⟩, ⟨4, 34⟩, ⟨2, 228⟩, ⟨2, 282⟩, ⟨24, 31⟩, ⟨33, 59⟩]
-  readings := []
+  readings := [r_women_4_34_tabari, r_women_4_34_ibn_kathir, r_women_4_34_qurtubi, r_women_4_34_tabatabai, r_women_4_34_asad, r_women_4_3_tabari, r_women_4_3_ibn_kathir, r_women_4_3_qurtubi, r_women_4_3_tabatabai, r_women_4_3_asad, r_women_4_129_tabari, r_women_4_129_ibn_kathir, r_women_4_129_qurtubi, r_women_4_129_tabatabai, r_women_4_129_asad, r_women_2_228_tabari, r_women_2_228_ibn_kathir, r_women_2_228_qurtubi, r_women_2_228_tabatabai, r_women_2_228_asad, r_women_2_282_tabari, r_women_2_282_ibn_kathir, r_women_2_282_qurtubi, r_women_2_282_tabatabai, r_women_2_282_asad, r_women_24_31_tabari, r_women_24_31_ibn_kathir, r_women_24_31_qurtubi, r_women_24_31_tabatabai, r_women_24_31_asad, r_women_33_59_tabari, r_women_33_59_ibn_kathir, r_women_33_59_qurtubi, r_women_33_59_tabatabai, r_women_33_59_asad]
   tensions := tensions
 
 /-- Every cited verse exists, every reading can be followed, every tension is

@@ -2,6 +2,10 @@
 
 # Quran in Lean
 
+<!-- solarity-loc:start -->
+![~1,900 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 The inheritance shares of Surah an-Nisa (4:11, 4:12, 4:176), written in Lean 4.
 
 Lean proves that in every one of 1,944 family cases the estate is divided exactly: nothing is lost and nothing is given twice.
@@ -26,9 +30,14 @@ It is never called an error in the Quran.
 
 | Result | Where |
 | --- | --- |
-| Shares always sum to exactly 1, for all 1,944 cases | `distribute_sound` in `QuranLean/Faraid/Theorems.lean` |
-| 'Awl happens only when the fixed shares exceed the estate | `awl_only_when_over` |
-| 6 textbook cases (Minbariyya, both Umariyya cases, radd, 'awl, wife and son) | `examples` in the same file |
+| Hanafi: shares always sum to exactly 1, for all 1,944 cases | `distribute_sound` in `QuranLean/Faraid/Theorems.lean` |
+| Hanafi: 'awl happens only when the fixed shares exceed the estate | `awl_only_when_over` |
+| Hanafi: 12 textbook cases (Minbariyya, Umariyya, Musharraka, Umm al-Furukh, radd, 'awl) | `examples` in the same file |
+| Maliki: shares sum to 1 in all cases; full siblings share in the Musharraka; no radd | `distribute_sound`, `awl_only_when_over`, `no_radd` in `QuranLean/Faraid/Maliki.lean` |
+| Shafi'i: the same rules, proved again; 10 textbook cases | `distribute_sound`, `awl_only_when_over`, `no_radd` in `QuranLean/Faraid/Shafii.lean` |
+| Hanbali: shares sum to 1 in all cases; 10 textbook cases | `distribute_sound`, `awl_only_when_over` in `QuranLean/Faraid/Hanbali.lean` |
+| Ja'fari: shares sum to 1 in all cases; 'awl never happens; a child or parent excludes every sibling | `distribute_sound`, `no_awl`, `first_class_excludes_siblings` in `QuranLean/Faraid/Jafari.lean` |
+| Every case where 2 schools differ, side by side | `results/differences.csv`, made by `lake exe export differences` |
 | 114 surahs and 6,236 verses, each surah's count matching the text | `surah_count`, `verse_counts`, `verse_total` in `QuranLean/Text/Counts.lean` |
 | Every verse has Pickthall's English or a quran.com link | `english_aligned` in the same file |
 | The order of revelation uses every place 1–114 | `revelationOrder_perm` in `QuranLean/Text/Order.lean` |
@@ -62,9 +71,7 @@ Toolchain: `leanprover/lean4:v4.35.0` (see `lean-toolchain`).
 
 ## Coming next
 
-The Ja'fari reading, then Maliki, Shafi'i and Hanbali differences, side by side.
-
-After that: more heirs (grandparents, grandchildren, half-siblings through the father).
+More heirs: grandparents, grandchildren, half-siblings through the father.
 
 Inspired by [lean-us-law](https://github.com/lexifina/lean-us-law).
 

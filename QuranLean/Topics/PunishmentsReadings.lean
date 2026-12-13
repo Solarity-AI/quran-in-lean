@@ -21,7 +21,7 @@ def r_punishments_5_38_tabari : Reading where
   rules := [
       ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩]⟩,
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_38_tabari_followable : r_punishments_5_38_tabari.followable = true := by decide
 theorem r_punishments_5_38_tabari_cites : r_punishments_5_38_tabari.citesValid = true := by decide
@@ -40,7 +40,7 @@ def r_punishments_5_38_ibn_kathir : Reading where
   rules := [
       ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩]⟩,
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_38_ibn_kathir_followable : r_punishments_5_38_ibn_kathir.followable = true := by decide
 theorem r_punishments_5_38_ibn_kathir_cites : r_punishments_5_38_ibn_kathir.citesValid = true := by decide
@@ -61,7 +61,7 @@ def r_punishments_5_38_qurtubi : Reading where
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩,
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"from-custody", false⟩]⟩,
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"thief-owns-goods", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_38_qurtubi_followable : r_punishments_5_38_qurtubi.followable = true := by decide
 theorem r_punishments_5_38_qurtubi_cites : r_punishments_5_38_qurtubi.citesValid = true := by decide
@@ -79,7 +79,7 @@ def r_punishments_5_39_qurtubi : Reading where
   claim := "For his school the cutting is not dropped by repentance, though God forgives the repentant thief. He reports that Ata, a group and some Shafiis, who ascribe it to al-Shafii, drop it when the thief repents before being caught, by analogy with those who wage war in 5:34. His school answers that the Quran gives that exemption to those who wage war and a different wording for the thief, so the 2 rulings differ."
   rules := [
       ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩, ⟨"repented", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_39_qurtubi_followable : r_punishments_5_39_qurtubi.followable = true := by decide
 theorem r_punishments_5_39_qurtubi_cites : r_punishments_5_39_qurtubi.citesValid = true := by decide
@@ -98,7 +98,7 @@ def r_punishments_5_38_tabatabai : Reading where
   rules := [
       ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩]⟩,
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_38_tabatabai_followable : r_punishments_5_38_tabatabai.followable = true := by decide
 theorem r_punishments_5_38_tabatabai_cites : r_punishments_5_38_tabatabai.citesValid = true := by decide
@@ -117,7 +117,7 @@ def r_punishments_5_38_asad : Reading where
   rules := [
       ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"social-security-provided", true⟩]⟩,
       ⟨"ruler", "cut-thief-hand", .haram, [⟨"social-security-provided", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_38_asad_followable : r_punishments_5_38_asad.followable = true := by decide
 theorem r_punishments_5_38_asad_cites : r_punishments_5_38_asad.citesValid = true := by decide
@@ -136,7 +136,7 @@ def r_punishments_24_2_tabari : Reading where
   rules := [
       ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
       ⟨"ruler", "waive-hadd", .haram, [⟨"zina-proven", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_2_tabari_followable : r_punishments_24_2_tabari.followable = true := by decide
 theorem r_punishments_24_2_tabari_cites : r_punishments_24_2_tabari.citesValid = true := by decide
@@ -157,7 +157,7 @@ def r_punishments_24_2_ibn_kathir : Reading where
       ⟨"ruler", "exile-one-year", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
       ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩,
       ⟨"ruler", "waive-hadd", .haram, [⟨"zina-proven", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_2_ibn_kathir_followable : r_punishments_24_2_ibn_kathir.followable = true := by decide
 theorem r_punishments_24_2_ibn_kathir_cites : r_punishments_24_2_ibn_kathir.citesValid = true := by decide
@@ -178,7 +178,7 @@ def r_punishments_24_2_qurtubi : Reading where
       ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩, ⟨"doubt-shubha", false⟩]⟩,
       ⟨"ruler", "flog-100", .haram, [⟨"doubt-shubha", true⟩]⟩,
       ⟨"ruler", "stone", .haram, [⟨"doubt-shubha", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_2_qurtubi_followable : r_punishments_24_2_qurtubi.followable = true := by decide
 theorem r_punishments_24_2_qurtubi_cites : r_punishments_24_2_qurtubi.citesValid = true := by decide
@@ -199,7 +199,7 @@ def r_punishments_24_2_tabatabai : Reading where
       ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩, ⟨"doubt-shubha", false⟩]⟩,
       ⟨"ruler", "flog-100", .haram, [⟨"doubt-shubha", true⟩]⟩,
       ⟨"ruler", "waive-hadd", .haram, [⟨"zina-proven", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_2_tabatabai_followable : r_punishments_24_2_tabatabai.followable = true := by decide
 theorem r_punishments_24_2_tabatabai_cites : r_punishments_24_2_tabatabai.citesValid = true := by decide
@@ -217,7 +217,7 @@ def r_punishments_24_2_asad : Reading where
   claim := "Zina covers any voluntary intercourse between a man and a woman not married to each other, whether or not either is married to someone else, and the verse sets 100 stripes for each. He reads the opening of the surah as a warning against widening its injunctions by inference, and the unnamed number of witnesses as publicity without a spectacle."
   rules := [
       ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_2_asad_followable : r_punishments_24_2_asad.followable = true := by decide
 theorem r_punishments_24_2_asad_cites : r_punishments_24_2_asad.citesValid = true := by decide
@@ -236,7 +236,7 @@ def r_punishments_24_4_tabari : Reading where
   rules := [
       ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_4_tabari_followable : r_punishments_24_4_tabari.followable = true := by decide
 theorem r_punishments_24_4_tabari_cites : r_punishments_24_4_tabari.citesValid = true := by decide
@@ -256,7 +256,7 @@ def r_punishments_24_4_ibn_kathir : Reading where
       ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩, ⟨"repented", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_4_ibn_kathir_followable : r_punishments_24_4_ibn_kathir.followable = true := by decide
 theorem r_punishments_24_4_ibn_kathir_cites : r_punishments_24_4_ibn_kathir.citesValid = true := by decide
@@ -274,7 +274,7 @@ def r_punishments_24_4_qurtubi : Reading where
   claim := "Accusing men falls under the verse by its meaning and by consensus, and the penalty needs a sane adult accuser and an accused who is sane, adult, Muslim, free and chaste. Without 4 witnesses the accuser is flogged 80 lashes."
   rules := [
       ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_4_qurtubi_followable : r_punishments_24_4_qurtubi.followable = true := by decide
 theorem r_punishments_24_4_qurtubi_cites : r_punishments_24_4_qurtubi.citesValid = true := by decide
@@ -293,7 +293,7 @@ def r_punishments_24_5_qurtubi : Reading where
   rules := [
       ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_5_qurtubi_followable : r_punishments_24_5_qurtubi.followable = true := by decide
 theorem r_punishments_24_5_qurtubi_cites : r_punishments_24_5_qurtubi.citesValid = true := by decide
@@ -313,7 +313,7 @@ def r_punishments_24_4_tabatabai : Reading where
       ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩, ⟨"repented", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_4_tabatabai_followable : r_punishments_24_4_tabatabai.followable = true := by decide
 theorem r_punishments_24_4_tabatabai_cites : r_punishments_24_4_tabatabai.citesValid = true := by decide
@@ -333,7 +333,7 @@ def r_punishments_24_4_asad : Reading where
       ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩, ⟨"repented", false⟩]⟩,
       ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_24_4_asad_followable : r_punishments_24_4_asad.followable = true := by decide
 theorem r_punishments_24_4_asad_cites : r_punishments_24_4_asad.citesValid = true := by decide
@@ -353,7 +353,7 @@ def r_punishments_4_15_tabari : Reading where
       ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩,
       ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
       ⟨"ruler", "exile-one-year", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_15_tabari_followable : r_punishments_4_15_tabari.followable = true := by decide
 theorem r_punishments_4_15_tabari_cites : r_punishments_4_15_tabari.citesValid = true := by decide
@@ -371,7 +371,7 @@ def r_punishments_4_16_tabari : Reading where
   claim := "The 2 who commit it are an unmarried man and woman, and the harm ordered for them was some hurt by tongue or hand. That ruling was lifted by the 100 lashes of 24:2, while the confinement of 4:15 gave way to the stoning the Prophet carried out."
   rules := [
       ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_16_tabari_followable : r_punishments_4_16_tabari.followable = true := by decide
 theorem r_punishments_4_16_tabari_cites : r_punishments_4_16_tabari.citesValid = true := by decide
@@ -390,7 +390,7 @@ def r_punishments_4_15_qurtubi : Reading where
   rules := [
       ⟨"ruler", "flog-100", .wajib, [⟨"four-witnesses", true⟩, ⟨"married", false⟩]⟩,
       ⟨"ruler", "stone", .wajib, [⟨"four-witnesses", true⟩, ⟨"married", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_15_qurtubi_followable : r_punishments_4_15_qurtubi.followable = true := by decide
 theorem r_punishments_4_15_qurtubi_cites : r_punishments_4_15_qurtubi.citesValid = true := by decide
@@ -408,7 +408,7 @@ def r_punishments_4_16_qurtubi : Reading where
   claim := "The harm is rebuke and shaming, or for Ibn Abbas words and blows with sandals. He reports that some held the verse abrogated by al-Nur, and the view, given by al-Nahhas as better, that it stands and the 2 must still be rebuked; he then reports the dispute over lashes before stoning for the married."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_16_qurtubi_followable : r_punishments_4_16_qurtubi.followable = true := by decide
 theorem r_punishments_4_16_qurtubi_cites : r_punishments_4_16_qurtubi.citesValid = true := by decide
@@ -428,7 +428,7 @@ def r_punishments_4_15_ibn_kathir : Reading where
       ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
       ⟨"ruler", "exile-one-year", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
       ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_15_ibn_kathir_followable : r_punishments_4_15_ibn_kathir.followable = true := by decide
 theorem r_punishments_4_15_ibn_kathir_cites : r_punishments_4_15_ibn_kathir.citesValid = true := by decide
@@ -447,7 +447,7 @@ def r_punishments_4_15_tabatabai : Reading where
   rules := [
       ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩,
       ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_15_tabatabai_followable : r_punishments_4_15_tabatabai.followable = true := by decide
 theorem r_punishments_4_15_tabatabai_cites : r_punishments_4_15_tabatabai.citesValid = true := by decide
@@ -466,7 +466,7 @@ def r_punishments_4_15_asad : Reading where
   rules := [
       ⟨"ruler", "confine-guilty", .wajib, [⟨"four-witnesses", true⟩, ⟨"repented", false⟩]⟩,
       ⟨"ruler", "confine-guilty", .haram, [⟨"repented", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_4_15_asad_followable : r_punishments_4_15_asad.followable = true := by decide
 theorem r_punishments_4_15_asad_cites : r_punishments_4_15_asad.citesValid = true := by decide
@@ -485,7 +485,7 @@ def r_punishments_5_33_tabari : Reading where
   rules := [
       ⟨"ruler", "exile-and-jail", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", false⟩, ⟨"took-property", false⟩, ⟨"repented-before-capture", false⟩]⟩,
       ⟨"ruler", "crucify", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", true⟩, ⟨"took-property", true⟩, ⟨"repented-before-capture", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_33_tabari_followable : r_punishments_5_33_tabari.followable = true := by decide
 theorem r_punishments_5_33_tabari_cites : r_punishments_5_33_tabari.citesValid = true := by decide
@@ -504,7 +504,7 @@ def r_punishments_5_33_ibn_kathir : Reading where
   rules := [
       ⟨"ruler", "apply-hiraba-penalty", .wajib, [⟨"hiraba-proven", true⟩, ⟨"repented-before-capture", false⟩]⟩,
       ⟨"ruler", "apply-hiraba-penalty", .haram, [⟨"repented-before-capture", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_33_ibn_kathir_followable : r_punishments_5_33_ibn_kathir.followable = true := by decide
 theorem r_punishments_5_33_ibn_kathir_cites : r_punishments_5_33_ibn_kathir.citesValid = true := by decide
@@ -522,7 +522,7 @@ def r_punishments_5_33_qurtubi : Reading where
   claim := "He reports that Malik, Ibn Abbas and others give the ruler a choice among the 4 penalties, a view al-Nahhas calls closer to the wording, against those who grade them by the crime. For Malik a muharib is one who attacks people for their lives or goods in town or country, and exile means removal to another place, with jail there if he is still feared."
   rules := [
       ⟨"ruler", "apply-hiraba-penalty", .wajib, [⟨"hiraba-proven", true⟩, ⟨"repented-before-capture", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_33_qurtubi_followable : r_punishments_5_33_qurtubi.followable = true := by decide
 theorem r_punishments_5_33_qurtubi_cites : r_punishments_5_33_qurtubi.citesValid = true := by decide
@@ -541,7 +541,7 @@ def r_punishments_5_34_qurtubi : Reading where
   rules := [
       ⟨"ruler", "apply-hiraba-penalty", .haram, [⟨"repented-before-capture", true⟩]⟩,
       ⟨"ruler", "apply-hiraba-penalty", .wajib, [⟨"hiraba-proven", true⟩, ⟨"repented-before-capture", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_34_qurtubi_followable : r_punishments_5_34_qurtubi.followable = true := by decide
 theorem r_punishments_5_34_qurtubi_cites : r_punishments_5_34_qurtubi.citesValid = true := by decide
@@ -563,7 +563,7 @@ def r_punishments_5_33_tabatabai : Reading where
       ⟨"ruler", "cut-hand-and-foot", .wajib, [⟨"hiraba-proven", true⟩, ⟨"took-property", true⟩, ⟨"killed", false⟩, ⟨"repented-before-capture", false⟩]⟩,
       ⟨"ruler", "exile-and-jail", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", false⟩, ⟨"took-property", false⟩, ⟨"repented-before-capture", false⟩]⟩,
       ⟨"ruler", "apply-hiraba-penalty", .haram, [⟨"repented-before-capture", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_33_tabatabai_followable : r_punishments_5_33_tabatabai.followable = true := by decide
 theorem r_punishments_5_33_tabatabai_cites : r_punishments_5_33_tabatabai.citesValid = true := by decide
@@ -581,7 +581,7 @@ def r_punishments_5_33_asad : Reading where
   claim := "He reads the verse in the present tense as a statement of fact, not a legal command: those who war on God's ethics end up killing and maiming one another in great numbers until whole communities vanish. He notes that the Quran puts the same words in Pharaoh's mouth as a threat, and reads the exemption in 5:34 as about the hereafter."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_33_asad_followable : r_punishments_5_33_asad.followable = true := by decide
 theorem r_punishments_5_33_asad_cites : r_punishments_5_33_asad.citesValid = true := by decide
@@ -622,7 +622,7 @@ def r_punishments_2_178_ibn_kathir : Reading where
       ⟨"heir", "retaliate", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
       ⟨"heir", "retaliate", .haram, [⟨"victim-family-pardons", true⟩]⟩,
       ⟨"killer", "pay-blood-money", .wajib, [⟨"victim-family-pardons", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_2_178_ibn_kathir_followable : r_punishments_2_178_ibn_kathir.followable = true := by decide
 theorem r_punishments_2_178_ibn_kathir_cites : r_punishments_2_178_ibn_kathir.citesValid = true := by decide
@@ -642,7 +642,7 @@ def r_punishments_2_178_qurtubi : Reading where
       ⟨"heir", "retaliate-without-ruler", .haram, []⟩,
       ⟨"ruler", "carry-out-retaliation", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
       ⟨"ruler", "carry-out-retaliation", .haram, [⟨"victim-family-pardons", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_2_178_qurtubi_followable : r_punishments_2_178_qurtubi.followable = true := by decide
 theorem r_punishments_2_178_qurtubi_cites : r_punishments_2_178_qurtubi.citesValid = true := by decide
@@ -662,7 +662,7 @@ def r_punishments_2_178_tabatabai : Reading where
       ⟨"heir", "retaliate", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
       ⟨"heir", "retaliate", .haram, [⟨"victim-family-pardons", true⟩]⟩,
       ⟨"killer", "pay-blood-money", .wajib, [⟨"victim-family-pardons", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_2_178_tabatabai_followable : r_punishments_2_178_tabatabai.followable = true := by decide
 theorem r_punishments_2_178_tabatabai_cites : r_punishments_2_178_tabatabai.citesValid = true := by decide
@@ -682,7 +682,7 @@ def r_punishments_2_178_asad : Reading where
       ⟨"ruler", "punish-other-than-killer", .haram, []⟩,
       ⟨"ruler", "death-penalty", .haram, [⟨"mitigating-circumstances", true⟩]⟩,
       ⟨"killer", "pay-blood-money", .wajib, [⟨"mitigating-circumstances", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_2_178_asad_followable : r_punishments_2_178_asad.followable = true := by decide
 theorem r_punishments_2_178_asad_cites : r_punishments_2_178_asad.citesValid = true := by decide
@@ -701,7 +701,7 @@ def r_punishments_5_45_tabari : Reading where
   rules := [
       ⟨"victim", "forgo-retaliation", .mandub, []⟩,
       ⟨"victim", "take-blood-money", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_45_tabari_followable : r_punishments_5_45_tabari.followable = true := by decide
 theorem r_punishments_5_45_tabari_cites : r_punishments_5_45_tabari.citesValid = true := by decide
@@ -720,7 +720,7 @@ def r_punishments_5_45_ibn_kathir : Reading where
   rules := [
       ⟨"victim", "forgo-retaliation", .mandub, []⟩,
       ⟨"ruler", "retaliate-for-wound", .haram, [⟨"wound-healed", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_45_ibn_kathir_followable : r_punishments_5_45_ibn_kathir.followable = true := by decide
 theorem r_punishments_5_45_ibn_kathir_cites : r_punishments_5_45_ibn_kathir.citesValid = true := by decide
@@ -738,7 +738,7 @@ def r_punishments_5_45_qurtubi : Reading where
   claim := "The Torah made lives equal, and the verse answered the Jewish tribes who valued one tribe's blood above another's. He holds that a Muslim is not killed for a non-Muslim, citing the document of Ali, against Abu Hanifa who argues from this verse, and limb is taken for the matching limb, right eye for right eye."
   rules := [
       ⟨"ruler", "retaliate-for-killing", .haram, [⟨"killer-muslim", true⟩, ⟨"victim-non-muslim", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_45_qurtubi_followable : r_punishments_5_45_qurtubi.followable = true := by decide
 theorem r_punishments_5_45_qurtubi_cites : r_punishments_5_45_qurtubi.citesValid = true := by decide
@@ -756,7 +756,7 @@ def r_punishments_5_45_tabatabai : Reading where
   claim := "The verse sets retaliation for murder and for each limb and wound, a life taken for a life and an organ for an organ. If the one entitled forgives, the pardon expiates his sins or the offender's, and if he does not forgive he must judge by the revealed law."
   rules := [
       ⟨"victim", "forgo-retaliation", .mandub, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_45_tabatabai_followable : r_punishments_5_45_tabatabai.followable = true := by decide
 theorem r_punishments_5_45_tabatabai_cites : r_punishments_5_45_tabatabai.citesValid = true := by decide
@@ -774,7 +774,7 @@ def r_punishments_5_45_asad : Reading where
   claim := "The verse cites the Mosaic law of a life for a life and a similar retribution for wounds, and forgoing it out of charity atones for some of one's past sins. He notes that the Pentateuch lacks this call to forgiveness and that it may allude to the time-bound quality of Mosaic law."
   rules := [
       ⟨"victim", "forgo-retaliation", .mandub, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_punishments_5_45_asad_followable : r_punishments_5_45_asad.followable = true := by decide
 theorem r_punishments_5_45_asad_cites : r_punishments_5_45_asad.citesValid = true := by decide
