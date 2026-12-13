@@ -7,16 +7,796 @@ import QuranLean.Kernel.Tension
 namespace QuranLean.Topics.Money
 open QuranLean.Kernel
 
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 2:275). -/
+def r_money_2_275_tabari : Reading where
+  id := "money-2-275-tabari"
+  topic := "money"
+  verses := [⟨2, 275⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 2:275"
+  url := some "https://quran.com/2:275/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari explains riba as the increase a creditor takes for extending the term of a debt, the pre-Islamic practice of adding to what is owed when the debtor asks for more time. He reads God permitting trade and forbidding riba as separating the profit of a sale, which is lawful, from the increase taken for delay, which is forbidden, and he applies the threat to anyone who deals in riba, not only to those who live from it. Whoever stops after the warning keeps what he took before it, while whoever returns to it and repeats that trade is like riba belongs to the Fire."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩,
+      ⟨"trader", "trade-for-profit", .mubah, []⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩]
+  check := .open
+
+theorem r_money_2_275_tabari_followable : r_money_2_275_tabari.followable = true := by decide
+theorem r_money_2_275_tabari_cites : r_money_2_275_tabari.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 2:276). -/
+def r_money_2_276_tabari : Reading where
+  id := "money-2-276-tabari"
+  topic := "money"
+  verses := [⟨2, 276⟩, ⟨2, 277⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 2:276"
+  url := some "https://quran.com/2:276/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reads God effacing riba as God reducing it and taking it away, citing the report that riba however large ends in little, while God makes charity grow by multiplying its reward. He takes the persistent sinner God does not love to be one who keeps to disbelief and treats eating riba as lawful. In 2:277 he reads the believers who pray and pay the obligatory zakat as having no fear of punishment for the riba they ate before the admonition reached them."
+  rules := [
+      ⟨"believer", "give-charity", .mandub, []⟩,
+      ⟨"believer", "pay-zakat", .wajib, []⟩,
+      ⟨"believer", "perform-prayer", .wajib, []⟩]
+  check := .open
+
+theorem r_money_2_276_tabari_followable : r_money_2_276_tabari.followable = true := by decide
+theorem r_money_2_276_tabari_cites : r_money_2_276_tabari.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 2:278). -/
+def r_money_2_278_tabari : Reading where
+  id := "money-2-278-tabari"
+  topic := "money"
+  verses := [⟨2, 278⟩, ⟨2, 279⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 2:278"
+  url := some "https://quran.com/2:278/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reads the command to give up what remains of riba as forbidding believers to claim any unpaid increase above their capital, while what they had already received before the verse came down was pardoned. He prefers the reading of the war clause as God announcing war on them, not an order to declare war on others, and he reports Ibn Abbas that the ruler should ask a persistent riba taker to repent and execute him if he does not. If they repent they have their capital only, so they neither wrong the debtor by taking the increase nor are wronged by losing any of the principal."
+  rules := [
+      ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
+      ⟨"lender", "take-back-capital", .mubah, []⟩]
+  check := .open
+
+theorem r_money_2_278_tabari_followable : r_money_2_278_tabari.followable = true := by decide
+theorem r_money_2_278_tabari_cites : r_money_2_278_tabari.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 3:130). -/
+def r_money_3_130_tabari : Reading where
+  id := "money-3-130-tabari"
+  topic := "money"
+  verses := [⟨3, 130⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 3:130"
+  url := some "https://quran.com/3:131/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reads the verse as forbidding believers in Islam the riba they ate before it, where a debtor whose term had come asked for more time and offered to add to the debt. He reports Ibn Zayd's description of the doubling: a camel owed grew to an older camel each year, and a sum of 100 became 200 and then 400 as each year passed unpaid. The commentary on this verse is shown on the quran.com page of 3:131."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
+  check := .open
+
+theorem r_money_3_130_tabari_followable : r_money_3_130_tabari.followable = true := by decide
+theorem r_money_3_130_tabari_cites : r_money_3_130_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 2:275). -/
+def r_money_2_275_ibn_kathir : Reading where
+  id := "money-2-275-ibn-kathir"
+  topic := "money"
+  verses := [⟨2, 275⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 2:275"
+  url := some "https://quran.com/2:275/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the verse as describing riba takers rising from their graves on the Day of Resurrection like people struck by madness, and he says those who stop once they learn of the ban are not held to account for past dealings, which the Prophet also annulled without ordering the return of earlier gains. He calls riba a hard subject, cites Umar wishing it had been explained more, and holds that the means to riba are forbidden too, so doubtful dealings should be left. A riba contract dressed up with witnesses and a scribe stays invalid, since the ruling follows the deal itself and not its form."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
+      ⟨"trader", "do-doubtful-riba-deal", .makruh, [⟨"doubtful-riba", true⟩]⟩]
+  check := .open
+
+theorem r_money_2_275_ibn_kathir_followable : r_money_2_275_ibn_kathir.followable = true := by decide
+theorem r_money_2_275_ibn_kathir_cites : r_money_2_275_ibn_kathir.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 2:276). -/
+def r_money_2_276_ibn_kathir : Reading where
+  id := "money-2-276-ibn-kathir"
+  topic := "money"
+  verses := [⟨2, 276⟩, ⟨2, 277⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 2:276"
+  url := some "https://quran.com/2:276/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads God destroying riba as removing the money or its blessing, with punishment in this world and the next, while God makes charity from honest earnings grow until it is as large as a mountain. He links the verse's end to riba takers, who are not content with lawful provision and take others' money by wrong means. He reads 2:277 as praising believers who pray and pay zakat and promising them safety on the Day of Resurrection."
+  rules := [
+      ⟨"believer", "give-charity", .mandub, []⟩,
+      ⟨"believer", "pay-zakat", .wajib, []⟩,
+      ⟨"believer", "perform-prayer", .wajib, []⟩]
+  check := .open
+
+theorem r_money_2_276_ibn_kathir_followable : r_money_2_276_ibn_kathir.followable = true := by decide
+theorem r_money_2_276_ibn_kathir_cites : r_money_2_276_ibn_kathir.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 2:278). -/
+def r_money_2_278_ibn_kathir : Reading where
+  id := "money-2-278-ibn-kathir"
+  topic := "money"
+  verses := [⟨2, 278⟩, ⟨2, 279⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 2:278"
+  url := some "https://quran.com/2:278/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the command as ordering believers to abandon the riba still owed to them, revealed when Thaqif asked Banu al-Mughirah for riba left from before Islam. He reports Ibn Abbas that the ruler should ask one who keeps dealing in riba to repent and execute him if he refuses. Those who repent take back only their capital, without increase or decrease, as the Prophet declared in the Farewell Pilgrimage when he annulled all pre-Islamic riba."
+  rules := [
+      ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
+      ⟨"lender", "take-back-capital", .mubah, []⟩]
+  check := .open
+
+theorem r_money_2_278_ibn_kathir_followable : r_money_2_278_ibn_kathir.followable = true := by decide
+theorem r_money_2_278_ibn_kathir_cites : r_money_2_278_ibn_kathir.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 3:130). -/
+def r_money_3_130_ibn_kathir : Reading where
+  id := "money-3-130-ibn-kathir"
+  topic := "money"
+  verses := [⟨3, 130⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 3:130"
+  url := some "https://quran.com/3:130/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the verse as forbidding believers to deal in riba and to demand interest on their capital as was done before Islam, when a creditor told a debtor to pay now or have interest added. Repeated deferment year after year multiplied a small capital many times over. He reads the following verses as warning of the Fire and urging obedience."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
+  check := .open
+
+theorem r_money_3_130_ibn_kathir_followable : r_money_3_130_ibn_kathir.followable = true := by decide
+theorem r_money_3_130_ibn_kathir_cites : r_money_3_130_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:275). -/
+def r_money_2_275_qurtubi : Reading where
+  id := "money-2-275-qurtubi"
+  topic := "money"
+  verses := [⟨2, 275⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:275"
+  url := some "https://quran.com/2:275/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi says riba means increase in the language, and that in the law it covers 2 things: delay in an exchange and unequal amounts in exchanges of the same kind, such as the gold, silver, wheat, barley, dates and salt named in the hadith, while the Arab practice of asking a debtor to pay or increase is forbidden by consensus. He takes the forbidden riba of the verse to be that known practice, extended to the sales the Prophet forbade, and holds that a riba contract is void and must be undone. Trade in general is lawful, and the past dealings of one who stops after the admonition carry no penalty."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩,
+      ⟨"trader", "exchange-same-kind-unequally", .haram, [⟨"same-kind-goods", true⟩]⟩,
+      ⟨"trader", "trade-for-profit", .mubah, []⟩,
+      ⟨"party", "undo-riba-contract", .wajib, [⟨"riba-contract", true⟩]⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩]
+  check := .open
+
+theorem r_money_2_275_qurtubi_followable : r_money_2_275_qurtubi.followable = true := by decide
+theorem r_money_2_275_qurtubi_cites : r_money_2_275_qurtubi.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:276). -/
+def r_money_2_276_qurtubi : Reading where
+  id := "money-2-276-qurtubi"
+  topic := "money"
+  verses := [⟨2, 276⟩, ⟨2, 277⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:276"
+  url := some "https://quran.com/2:276/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reads God effacing riba as removing its blessing in this world however large it is, or as an effacement in the next life, and God making charity grow as blessing here and multiplied reward later. On 2:277 he says prayer and zakat are named on their own, although good deeds include them, to honour them as the chief works of the body and of wealth."
+  rules := [
+      ⟨"believer", "give-charity", .mandub, []⟩,
+      ⟨"believer", "pay-zakat", .wajib, []⟩,
+      ⟨"believer", "perform-prayer", .wajib, []⟩]
+  check := .open
+
+theorem r_money_2_276_qurtubi_followable : r_money_2_276_qurtubi.followable = true := by decide
+theorem r_money_2_276_qurtubi_cites : r_money_2_276_qurtubi.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:278). -/
+def r_money_2_278_qurtubi : Reading where
+  id := "money-2-278-qurtubi"
+  topic := "money"
+  verses := [⟨2, 278⟩, ⟨2, 279⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:278"
+  url := some "https://quran.com/2:278/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reads 2:278 as cancelling riba not yet received even if contracted before the ban, without undoing what was already received, and links it to Thaqif's claims on Banu al-Mughirah. On 2:279 he reports Ibn Abbas that a persistent riba taker is asked to repent by the ruler and executed if he refuses, and Ibn Khuwayzmandad that a town agreeing on riba as lawful is apostate, while if not, the ruler may fight it. Repentance returns the creditors to their capital only, and he calls riba a major sin."
+  rules := [
+      ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
+      ⟨"lender", "take-back-capital", .mubah, []⟩,
+      ⟨"ruler", "fight-group-persisting-in-riba", .mubah, [⟨"persists-in-riba", true⟩]⟩]
+  check := .open
+
+theorem r_money_2_278_qurtubi_followable : r_money_2_278_qurtubi.followable = true := by decide
+theorem r_money_2_278_qurtubi_cites : r_money_2_278_qurtubi.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 3:130). -/
+def r_money_3_130_qurtubi : Reading where
+  id := "money-3-130-qurtubi"
+  topic := "money"
+  verses := [⟨3, 130⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 3:130"
+  url := some "https://quran.com/3:130/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reads the verse as forbidding the riba in which Arabs doubled a debt when its term came and asked the debtor to pay or increase. He takes doubled and redoubled to point to the doubling repeated year after year, named to show how ugly the practice was. He adds that riba is singled out because it is the sin for which God announced war."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
+  check := .open
+
+theorem r_money_3_130_qurtubi_followable : r_money_3_130_qurtubi.followable = true := by decide
+theorem r_money_3_130_qurtubi_cites : r_money_3_130_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 2:275). -/
+def r_money_2_275_tabatabai : Reading where
+  id := "money-2-275-tabatabai"
+  topic := "money"
+  verses := [⟨2, 275⟩, ⟨2, 276⟩, ⟨2, 277⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 2:275"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_4_djvu.txt"
+  claim := "Tabatabai defines interest as giving a thing and taking back its like with an increase, which drains the debtor and piles wealth on the lender, and he reads the standing of riba takers as their confused handling of life in this world, unable to tell trade from interest, not as their rising at the resurrection. He holds that interest was already forbidden by 3:130 and that these verses explain and stress that ban, which applies from the time a person learns of it, so earlier gains are not taken back. He reads God effacing interest and making charity grow as true in this world and the next, since charity builds trust in society and interest breeds hatred."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩,
+      ⟨"trader", "trade-for-profit", .mubah, []⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
+      ⟨"believer", "give-charity", .mandub, []⟩]
+  check := .open
+
+theorem r_money_2_275_tabatabai_followable : r_money_2_275_tabatabai.followable = true := by decide
+theorem r_money_2_275_tabatabai_cites : r_money_2_275_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 2:278). -/
+def r_money_2_278_tabatabai : Reading where
+  id := "money-2-278-tabatabai"
+  topic := "money"
+  verses := [⟨2, 278⟩, ⟨2, 279⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 2:278"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_4_djvu.txt"
+  claim := "Tabatabai reads the command as showing that some believers still had interest owed to them when the verses came, which they had to forgo, and the words if you are believers as making the giving up of interest part of belief itself. He reads the war from God and His Apostle as fighting a disobedient Muslim until he submits to the divine law, as in 49:9, and also as society rising against such people."
+  rules := [
+      ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
+      ⟨"ruler", "fight-group-persisting-in-riba", .mubah, [⟨"persists-in-riba", true⟩]⟩]
+  check := .open
+
+theorem r_money_2_278_tabatabai_followable : r_money_2_278_tabatabai.followable = true := by decide
+theorem r_money_2_278_tabatabai_cites : r_money_2_278_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 3:130). -/
+def r_money_3_130_tabatabai : Reading where
+  id := "money-3-130-tabatabai"
+  topic := "money"
+  verses := [⟨3, 130⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 3:130"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_7_djvu.txt"
+  claim := "Tabatabai reads doubled and redoubled as naming the defining trait of interest, which by its nature multiplies the lender's wealth by taking it from the debtor. He reads the warning of the Fire prepared for unbelievers as indicating that the interest taker is an unbeliever, as he explained on 2:276, and sees refraining from interest as the first step toward the generous spending praised in the verses after it."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
+  check := .open
+
+theorem r_money_3_130_tabatabai_followable : r_money_3_130_tabatabai.followable = true := by decide
+theorem r_money_3_130_tabatabai_cites : r_money_3_130_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:275). -/
+def r_money_2_275_asad : Reading where
+  id := "money-2-275-asad"
+  topic := "money"
+  verses := [⟨2, 275⟩, ⟨2, 276⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:275"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad sends the reader to his note on 30:39 for the meaning of riba, where he ties its condemnation to interest-bearing loans that exploit the weak, with the lender assured of gain whatever the borrower loses, and leaves its exact scope to each generation's moral and economic judgement because the passage came last and was not explained. He sets usury against charity, as gain without effort against giving without expecting gain, and believes the passage to be among the last revelations. One who desists may keep past gains, and God withholds blessing from usurious gains."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩, ⟨"exploits-weak", true⟩]⟩,
+      ⟨"trader", "trade-for-profit", .mubah, []⟩,
+      ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩]
+  check := .open
+
+theorem r_money_2_275_asad_followable : r_money_2_275_asad.followable = true := by decide
+theorem r_money_2_275_asad_cites : r_money_2_275_asad.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:278). -/
+def r_money_2_278_asad : Reading where
+  id := "money-2-278-asad"
+  topic := "money"
+  verses := [⟨2, 278⟩, ⟨2, 279⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:278"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad renders the command as giving up all outstanding gains from usury, and notes that it addresses not only the believers of that time but also later people who come to believe. Those who do not are at war with God and His Apostle, while those who repent are entitled to their principal without interest."
+  rules := [
+      ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
+      ⟨"lender", "take-back-capital", .mubah, []⟩]
+  check := .open
+
+theorem r_money_2_278_asad_followable : r_money_2_278_asad.followable = true := by decide
+theorem r_money_2_278_asad_cites : r_money_2_278_asad.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 3:130). -/
+def r_money_3_130_asad : Reading where
+  id := "money-3-130-asad"
+  topic := "money"
+  verses := [⟨3, 130⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 3:130"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad points to his note on 30:39, the earliest mention of riba, for its meaning, and explains the verse's place in the Uhud passage through Qiffal as quoted by Razi. The pagan Meccans had funded their army with usurious gains, so the believers might have been tempted to copy them, and the ban was stressed again to remove that temptation for them and for later generations."
+  rules := [
+      ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩, ⟨"exploits-weak", true⟩]⟩]
+  check := .open
+
+theorem r_money_3_130_asad_followable : r_money_3_130_asad.followable = true := by decide
+theorem r_money_3_130_asad_cites : r_money_3_130_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 9:60). -/
+def r_money_9_60_tabari : Reading where
+  id := "money-9-60-tabari"
+  topic := "money"
+  verses := [⟨9, 60⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 9:60"
+  url := some "https://quran.com/9:60/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari holds that the verse limits alms to the 8 groups without dividing them into 8 fixed shares, so the giver uses judgement and the collector is paid by his work. He reads the cause of God as spending to support God's religion by fighting its enemies, gives fighters and those whose hearts are won over even when rich because their share serves Islam and not their need, and rejects the claim that the latter share ended once Islam grew strong. He takes the freeing of necks to mean slaves under a freedom contract, since a slave freed with zakat money would bring his patron a benefit."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-outside-eight-categories", .haram, []⟩,
+      ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"fighter", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩]
+  check := .open
+
+theorem r_money_9_60_tabari_followable : r_money_9_60_tabari.followable = true := by decide
+theorem r_money_9_60_tabari_cites : r_money_9_60_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 9:60). -/
+def r_money_9_60_ibn_kathir : Reading where
+  id := "money-9-60-ibn-kathir"
+  topic := "money"
+  verses := [⟨9, 60⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 9:60"
+  url := some "https://quran.com/9:60/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir says God Himself fixed who receives zakat and did not leave it to anyone else, and he explains each of the 8 groups with hadiths. He includes several kinds of people whose hearts are won over, reads the freeing of necks as helping slaves under a freedom contract and, after Ibn Abbas and al-Hasan, buying slaves to free them, and lists kinds of indebted people. The cause of God, he says, is only for fighters who get no pay from the treasury."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-outside-eight-categories", .haram, []⟩,
+      ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"fighter", true⟩, ⟨"paid-by-treasury", false⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
+      ⟨"zakat-distributor", "buy-slave-to-free-with-zakat", .mubah, []⟩]
+  check := .open
+
+theorem r_money_9_60_ibn_kathir_followable : r_money_9_60_ibn_kathir.followable = true := by decide
+theorem r_money_9_60_ibn_kathir_cites : r_money_9_60_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 9:60). -/
+def r_money_9_60_qurtubi : Reading where
+  id := "money-9-60-qurtubi"
+  topic := "money"
+  verses := [⟨9, 60⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 9:60"
+  url := some "https://quran.com/9:60/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reports that for Malik and Abu Hanifa the 8 groups mark where alms may go, with the choice left to the one who divides them, while al-Shafi'i requires equal shares. He reports that Umar and the Maliki and Hanafi schools held the share of those whose hearts are won over ended once Islam was strong, while others keep it for times of need, al-Zuhri knowing of no abrogation and Ibn al-Arabi saying it is given when needed. He lets the ruler buy and free slaves from zakat and gives the cause of God to fighters rich or poor as most scholars do, reporting Ibn Umar and Ahmad who included the pilgrimage."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-outside-eight-categories", .haram, []⟩,
+      ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"fighter", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩, ⟨"need-to-win-hearts", true⟩]⟩,
+      ⟨"ruler", "buy-slave-to-free-with-zakat", .mubah, []⟩]
+  check := .open
+
+theorem r_money_9_60_qurtubi_followable : r_money_9_60_qurtubi.followable = true := by decide
+theorem r_money_9_60_qurtubi_cites : r_money_9_60_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (Arabic edition) (on 9:60). -/
+def r_money_9_60_tabatabai : Reading where
+  id := "money-9-60-tabatabai"
+  topic := "money"
+  verses := [⟨9, 60⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (Arabic edition)"
+  locator := "on 9:60"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Tabatabai reads the verse as naming the 8 uses to which obligatory zakat is limited, and he takes the cause of God to mean every public work whose benefit returns to Islam and the Muslims, jihad being its clearest case, with road repair and bridge building also included. He reads the freeing of necks as freeing a slave under a contract he cannot pay or a slave in hardship. He holds that each group keeps its share at all times and calls the claim that the share of those whose hearts are won over lapsed after the Prophet a corrupt view, since the need has not gone."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-outside-eight-categories", .haram, []⟩,
+      ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"public-good-work", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩]
+  check := .open
+
+theorem r_money_9_60_tabatabai_followable : r_money_9_60_tabatabai.followable = true := by decide
+theorem r_money_9_60_tabatabai_cites : r_money_9_60_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 9:60). -/
+def r_money_9_60_asad : Reading where
+  id := "money-9-60-asad"
+  topic := "money"
+  verses := [⟨9, 60⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 9:60"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad holds that the 8 groups cover all the purposes for which zakat funds, collected and run by the community or state, may be spent. He reads those whose hearts are to be won over as non-Muslims close to accepting Islam, the freeing of necks as ransoming war captives and freeing slaves, and the cause of God as every struggle in a righteous cause in war and in peace, including spreading Islam and all charitable purposes."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-outside-eight-categories", .haram, []⟩,
+      ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"righteous-struggle", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
+      ⟨"zakat-distributor", "buy-slave-to-free-with-zakat", .mubah, []⟩]
+  check := .open
+
+theorem r_money_9_60_asad_followable : r_money_9_60_asad.followable = true := by decide
+theorem r_money_9_60_asad_cites : r_money_9_60_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 4:92). -/
+def r_money_4_92_tabari : Reading where
+  id := "money-4-92-tabari"
+  topic := "money"
+  verses := [⟨4, 92⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 4:92"
+  url := some "https://quran.com/4:92/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reads the verse as teaching what one who kills a believer by mistake owes: freeing a believing slave from his own wealth and blood money paid to the family, which falls on his male kin, unless they forgo it. He prefers that the case of a people bound by a treaty concerns a slain non-Muslim of those people, since the verse drops the words while a believer used for the other cases. Fasting 2 consecutive months replaces only the slave for one who cannot free one, not the blood money, since a fast cannot discharge what others owe."
+  rules := [
+      ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", true⟩]⟩,
+      ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
+      ⟨"killers-kin", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
+  check := .open
+
+theorem r_money_4_92_tabari_followable : r_money_4_92_tabari.followable = true := by decide
+theorem r_money_4_92_tabari_cites : r_money_4_92_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 4:92). -/
+def r_money_4_92_ibn_kathir : Reading where
+  id := "money-4-92-ibn-kathir"
+  topic := "money"
+  verses := [⟨4, 92⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 4:92"
+  url := some "https://quran.com/4:92/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the verse as setting 2 duties for killing a believer by mistake: freeing a Muslim slave as expiation for the sin, and blood money paid by the killer's tribal elders to the victim's family unless they forgo it. If the slain believer's people are at war with the Muslims there is no blood money, only the freeing of a slave, and for a people under treaty or protection both are due. One who finds no slave fasts 2 consecutive months and restarts if he breaks it without excuse."
+  rules := [
+      ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", true⟩]⟩,
+      ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
+      ⟨"killers-kin", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
+  check := .open
+
+theorem r_money_4_92_ibn_kathir_followable : r_money_4_92_ibn_kathir.followable = true := by decide
+theorem r_money_4_92_ibn_kathir_cites : r_money_4_92_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:92). -/
+def r_money_4_92_qurtubi : Reading where
+  id := "money-4-92-qurtubi"
+  topic := "money"
+  verses := [⟨4, 92⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:92"
+  url := some "https://quran.com/4:92/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reads the freeing of a believing slave as expiation for a mistaken killing and calls correct the view that the slave must have prayed and understood faith, so a small child does not suffice, and he lists the defects that disqualify a slave. He reports that the blood money falls on the male kin by the Prophet's ruling and consensus, and that Ibn Abbas, al-Shafi'i and Tabari apply the treaty case to a protected non-Muslim, while al-Hasan and others read it as a believer from a treaty people. One without the means to free a slave fasts 2 consecutive months."
+  rules := [
+      ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", true⟩]⟩,
+      ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
+      ⟨"killers-kin", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
+  check := .open
+
+theorem r_money_4_92_qurtubi_followable : r_money_4_92_qurtubi.followable = true := by decide
+theorem r_money_4_92_qurtubi_cites : r_money_4_92_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (English translation) (on 4:92). -/
+def r_money_4_92_tabatabai : Reading where
+  id := "money-4-92-tabatabai"
+  topic := "money"
+  verses := [⟨4, 92⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (English translation)"
+  locator := "on 4:92"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_9_djvu.txt"
+  claim := "Tabatabai reads the verse as making it obligatory for a believer who kills a believer by mistake to free a believing slave and pay blood money to the heirs unless they remit it, with no blood money when the heirs are hostile unbelievers. He takes the treaty case to refer to the slain believer whose people have a covenant with the Muslims, and fasting 2 months to replace the freeing of a slave for one who cannot afford it. He sees the penalty as making up society's loss of a free person by freeing another, holding that Islam treats freedom as life and slavery as a sort of murder."
+  rules := [
+      ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"victim-believer", true⟩, ⟨"can-free-slave", true⟩]⟩,
+      ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
+      ⟨"killer", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"victim-believer", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
+  check := .open
+
+theorem r_money_4_92_tabatabai_followable : r_money_4_92_tabatabai.followable = true := by decide
+theorem r_money_4_92_tabatabai_cites : r_money_4_92_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:92). -/
+def r_money_4_92_asad : Reading where
+  id := "money-4-92-asad"
+  topic := "money"
+  verses := [⟨4, 92⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:92"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad reads the duty of one who kills a believer by mistake as freeing a believing soul from bondage, which he says refers first to captives of war, and paying an indemnity to the victim's family unless they forgo it. He applies the treaty case to a non-Muslim victim from a people at peace with the Muslims, with the same penalty as for a believer. The 2-month fast, after Razi, is for one who cannot pay the indemnity or buy a slave's freedom, or, after the Manar, cannot find a slave to free, as in our times."
+  rules := [
+      ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"has-means", true⟩]⟩,
+      ⟨"killer", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"has-means", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩,
+      ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"has-means", false⟩]⟩]
+  check := .open
+
+theorem r_money_4_92_asad_followable : r_money_4_92_asad.followable = true := by decide
+theorem r_money_4_92_asad_cites : r_money_4_92_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 24:33). -/
+def r_money_24_33_tabari : Reading where
+  id := "money-24-33-tabari"
+  topic := "money"
+  verses := [⟨24, 33⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 24:33"
+  url := some "https://quran.com/24:33/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari reports a dispute over whether owners must grant a freedom contract to a slave who asks for one, with Ata, Umar and Ibn Abbas on the side of duty and Malik on the side of recommendation, and he prefers that it is a duty because the command's plain form binds unless proof shows otherwise. He takes the good in the slave to be the ability to work and earn, keeping promises and honest speech, not money. He reads the command to give them from God's wealth as their share of the obligatory zakat."
+  rules := [
+      ⟨"owner", "grant-mukataba", .wajib, [⟨"slave-asks-contract", true⟩, ⟨"slave-has-good", true⟩]⟩,
+      ⟨"zakat-payer", "give-zakat-to-mukatab", .wajib, [⟨"mukatab", true⟩]⟩,
+      ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
+  check := .open
+
+theorem r_money_24_33_tabari_followable : r_money_24_33_tabari.followable = true := by decide
+theorem r_money_24_33_tabari_cites : r_money_24_33_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 24:33). -/
+def r_money_24_33_ibn_kathir : Reading where
+  id := "money-24-33-ibn-kathir"
+  topic := "money"
+  verses := [⟨24, 33⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 24:33"
+  url := some "https://quran.com/24:32/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the clause as a command to owners to write a freedom contract for slaves who ask, provided the slave has a skill and means of earning, and he reports Ata saying it can only be obligatory and Umar striking Anas until he wrote one for Sirin. He reports that giving them from God's wealth was read as their zakat share, favoured by Ibn Jarir, or as urging owners and others to help. He explains the ban on forcing slave girls into prostitution through the case of Abd Allah ibn Ubayy and says God forgives the women who were forced."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
+      ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
+  check := .open
+
+theorem r_money_24_33_ibn_kathir_followable : r_money_24_33_ibn_kathir.followable = true := by decide
+theorem r_money_24_33_ibn_kathir_cites : r_money_24_33_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 24:33). -/
+def r_money_24_33_qurtubi : Reading where
+  id := "money-24-33-qurtubi"
+  topic := "money"
+  verses := [⟨24, 33⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 24:33"
+  url := some "https://quran.com/24:33/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi reports that Ikrimah, Ata, Masruq and the Zahiris make a freedom contract a duty when the slave asks, a view also reported from Umar and Ibn Abbas and chosen by Tabari, while the jurists of the great cities do not. He finds the majority's argument strong: by consensus an owner is not forced to sell or free a slave, the contract is an exchange needing consent, and the duty hangs on the owner's own knowledge of good in the slave. He says granting it is recommended and that owners should help by giving or reducing part of the sum."
+  rules := [
+      ⟨"owner", "grant-mukataba", .mandub, [⟨"slave-asks-contract", true⟩, ⟨"slave-has-good", true⟩]⟩,
+      ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
+  check := .open
+
+theorem r_money_24_33_qurtubi_followable : r_money_24_33_qurtubi.followable = true := by decide
+theorem r_money_24_33_qurtubi_cites : r_money_24_33_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (Arabic edition) (on 24:33). -/
+def r_money_24_33_tabatabai : Reading where
+  id := "money-24-33-tabatabai"
+  topic := "money"
+  verses := [⟨24, 33⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (Arabic edition)"
+  locator := "on 24:33"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Tabatabai explains the contract as the slave asking the master to free him in return for paying an agreed sum, and reads the verse as a command to masters to accept if they know good in the slave, meaning his fitness for it. He reads the giving from God's wealth as a share for them from the obligatory zakat, as in the freeing of necks of 9:60, or as dropping part of the sum, and refers the many legal questions to the books of law. He reads the condition on forcing slave girls as there because force only exists where they want chastity."
+  rules := [
+      ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
+      ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
+  check := .open
+
+theorem r_money_24_33_tabatabai_followable : r_money_24_33_tabatabai.followable = true := by decide
+theorem r_money_24_33_tabatabai_cites : r_money_24_33_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 24:33). -/
+def r_money_24_33_asad : Reading where
+  id := "money-24-33-asad"
+  topic := "money"
+  verses := [⟨24, 33⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 24:33"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad holds that because the verb is imperative an owner cannot refuse a slave's deed of freedom, the only condition being proof of the slave's good character and ability to fulfil the contract, if needed before an impartial arbiter. He sees this as showing that Islamic law aimed from the start at abolishing slavery, its modern prohibition being the final step. He reads the giving from God's wealth as the owner's moral duty to help and the treasury's duty to fund freedom from zakat."
+  rules := [
+      ⟨"owner", "grant-mukataba", .wajib, [⟨"slave-asks-contract", true⟩, ⟨"slave-has-good", true⟩]⟩,
+      ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
+      ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
+  check := .open
+
+theorem r_money_24_33_asad_followable : r_money_24_33_asad.followable = true := by decide
+theorem r_money_24_33_asad_cites : r_money_24_33_asad.citesValid = true := by decide
+
+/-- Muhammad ibn Jarir al-Tabari, Jami' al-Bayan 'an Ta'wil Ay al-Qur'an (on 90:12). -/
+def r_money_90_12_tabari : Reading where
+  id := "money-90-12-tabari"
+  topic := "money"
+  verses := [⟨90, 12⟩, ⟨90, 13⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Jarir al-Tabari"
+  work := "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an"
+  locator := "on 90:12"
+  url := some "https://quran.com/90:12/tafsirs/ar-tafsir-al-tabari"
+  claim := "Tabari explains crossing the steep path as freeing a neck from slavery and the bondage of servitude, or feeding. He cites reports that the most rewarded slave to free is the most costly, and that freeing a believing slave ransoms the freer from the Fire, limb for limb."
+  rules := [
+      ⟨"person", "free-slave", .mandub, []⟩,
+      ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
+  check := .open
+
+theorem r_money_90_12_tabari_followable : r_money_90_12_tabari.followable = true := by decide
+theorem r_money_90_12_tabari_cites : r_money_90_12_tabari.citesValid = true := by decide
+
+/-- Isma'il ibn 'Umar ibn Kathir, Tafsir al-Qur'an al-'Azim (English abridgement) (on 90:11). -/
+def r_money_90_11_ibn_kathir : Reading where
+  id := "money-90-11-ibn-kathir"
+  topic := "money"
+  verses := [⟨90, 11⟩, ⟨90, 12⟩, ⟨90, 13⟩]
+  tradition := .classicalSunni
+  scholar := "Isma'il ibn 'Umar ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim (English abridgement)"
+  locator := "on 90:11"
+  url := some "https://quran.com/90:11/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reads the steep path as the path of goodness and salvation, explained as freeing a slave or feeding. He cites the hadith that whoever frees a believing slave, God frees a limb of his from the Fire for each of the slave's limbs, and reports that Ali ibn al-Husayn freed a slave on hearing it."
+  rules := [
+      ⟨"person", "free-slave", .mandub, []⟩,
+      ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
+  check := .open
+
+theorem r_money_90_11_ibn_kathir_followable : r_money_90_11_ibn_kathir.followable = true := by decide
+theorem r_money_90_11_ibn_kathir_cites : r_money_90_11_ibn_kathir.citesValid = true := by decide
+
+/-- Muhammad ibn Ahmad al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 90:13). -/
+def r_money_90_13_qurtubi : Reading where
+  id := "money-90-13-qurtubi"
+  topic := "money"
+  verses := [⟨90, 13⟩]
+  tradition := .classicalSunni
+  scholar := "Muhammad ibn Ahmad al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 90:13"
+  url := some "https://quran.com/90:13/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Qurtubi explains freeing a neck as releasing it from captivity or from slavery, slavery being a bond like a captive's rope, and he reports al-Mawardi's other reading of freeing one's own neck by avoiding sins and doing good. He rejects the view that a costly non-Muslim slave is better to free than a cheap Muslim one, and takes the verse's placing of freeing before feeding to support Abu Hanifa's view that freeing a slave is better than charity."
+  rules := [
+      ⟨"person", "free-slave", .mandub, []⟩,
+      ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
+  check := .open
+
+theorem r_money_90_13_qurtubi_followable : r_money_90_13_qurtubi.followable = true := by decide
+theorem r_money_90_13_qurtubi_cites : r_money_90_13_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Husayn Tabatabai, al-Mizan fi Tafsir al-Qur'an (Arabic edition) (on 90:11). -/
+def r_money_90_11_tabatabai : Reading where
+  id := "money-90-11-tabatabai"
+  topic := "money"
+  verses := [⟨90, 11⟩, ⟨90, 12⟩, ⟨90, 13⟩]
+  tradition := .shia
+  scholar := "Muhammad Husayn Tabatabai"
+  work := "al-Mizan fi Tafsir al-Qur'an (Arabic edition)"
+  locator := "on 90:11"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Tabatabai reads the steep path as spending that is hard on the one who spends, and freeing a neck as setting a slave free. He says freeing and feeding are named as leading cases of spreading mercy, with freeing put first because the religion cares so much about freeing slaves."
+  rules := [
+      ⟨"person", "free-slave", .mandub, []⟩,
+      ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
+  check := .open
+
+theorem r_money_90_11_tabatabai_followable : r_money_90_11_tabatabai.followable = true := by decide
+theorem r_money_90_11_tabatabai_cites : r_money_90_11_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 90:11). -/
+def r_money_90_11_asad : Reading where
+  id := "money-90-11-asad"
+  topic := "money"
+  verses := [⟨90, 11⟩, ⟨90, 12⟩, ⟨90, 13⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 90:11"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad renders the steep uphill road as freeing one's own neck from the burden of sin, after Ikrimah as quoted by Baghawi and Razi. As an alternative he gives freeing a human being from bondage, taken to cover every form of social, economic or political subjugation that can rightly be called slavery."
+  rules := [
+      ⟨"person", "free-own-neck-from-sin", .mandub, []⟩,
+      ⟨"person", "free-person-from-bondage", .mandub, []⟩]
+  check := .open
+
+theorem r_money_90_11_asad_followable : r_money_90_11_asad.followable = true := by decide
+theorem r_money_90_11_asad_cites : r_money_90_11_asad.citesValid = true := by decide
 
 def tensions : List Tension := [
-]
+  ⟨"money-riba-scope", "money", "money-2-275-qurtubi", "money-2-275-asad", "They differ on what riba covers: Qurtubi includes every increase on a debt and unequal or deferred exchanges of the same kind, while Asad ties the condemnation to interest-bearing loans that exploit the weak and leaves its exact scope to each generation.",
+    [⟨.jam, "money-2-275-qurtubi", "Qurtubi reads the verse's riba as the known pre-Islamic practice, extended by the Prophet's rulings on sales of the 6 named goods."⟩,
+    ⟨.context, "money-2-275-asad", "Asad points out that the passage came last and the Prophet died before explaining it, so its scope is a moral and economic question for each age."⟩], .open⟩,
+  ⟨"money-3-130-doubled", "money", "money-3-130-tabari", "money-3-130-tabatabai", "They describe doubled and redoubled differently: Tabari as the pre-Islamic practice of rolling a debt over with growing increases, Tabatabai as the nature of all interest.",
+    [⟨.jam, "money-3-130-qurtubi", "Qurtubi reads the phrase as naming the repeated doubling to show how ugly the practice was, and none of the 5 readings limits the ban to doubled interest."⟩], .resolved⟩,
+  ⟨"money-riba-first-ban", "money", "money-2-275-tabatabai", "money-3-130-asad", "They differ on where the ban was laid down: Tabatabai holds that 3:130 already forbade interest and 2:275 only explains it, while Asad treats 2:275 onward as the legal ban, 30:39 as the first mention and 3:130 as a renewed stress.",
+    [⟨.context, "money-2-275-tabatabai", "Tabatabai reads 2:275 as speaking of a ban already known, which 3:130 had laid down."⟩,
+    ⟨.context, "money-3-130-asad", "Asad places 3:130 in the Uhud passage as a renewed warning against copying the Meccans' usurious wealth."⟩], .open⟩,
+  ⟨"money-2-275-standing", "money", "money-2-275-tabari", "money-2-275-tabatabai", "They differ on the standing of riba takers: Tabari reads it as their rising from the grave at the resurrection like one struck by madness, Tabatabai as their confused handling of life in this world.",
+    [⟨.tarjih, "money-2-275-tabatabai", "Tabatabai holds that only a choice-driven confusion between trade and interest fits the topic of the verse."⟩,
+    ⟨.tarjih, "money-2-275-ibn-kathir", "Ibn Kathir, like Tabari, follows Ibn Abbas and the early commentators who place it on the Day of Resurrection."⟩], .open⟩,
+  ⟨"money-9-60-cause-of-god", "money", "money-9-60-ibn-kathir", "money-9-60-tabatabai", "They differ on the cause of God in 9:60: Ibn Kathir limits it to fighters with no pay from the treasury, while Tabatabai includes every public work that serves Islam and the Muslims, such as roads and bridges, and Asad every righteous struggle in war and peace.",
+    [⟨.takhsis, "money-9-60-ibn-kathir", "Ibn Kathir cites the hadith naming the fighter in the cause of God among those who may take alms though rich."⟩,
+    ⟨.tarjih, "money-9-60-tabatabai", "Tabatabai reads the phrase in its general sense, with jihad as its clearest case and not its only one."⟩,
+    ⟨.tarjih, "money-9-60-asad", "Asad also reads the phrase broadly, as every righteous struggle including spreading Islam and charitable purposes."⟩], .open⟩,
+  ⟨"money-9-60-hearts-share", "money", "money-9-60-qurtubi", "money-9-60-tabatabai", "They differ on whether the share of those whose hearts are won over still stands: Qurtubi reports Umar and the Maliki and Hanafi schools holding it ended once Islam was strong, while Tabatabai holds every share stands at all times.",
+    [⟨.context, "money-9-60-qurtubi", "Qurtubi reports Ibn al-Arabi's middle view that the share lapses when Islam is strong and is given again when needed, al-Zuhri knowing of no abrogation."⟩,
+    ⟨.tarjih, "money-9-60-tabatabai", "Tabatabai calls the lapse a corrupt view because the need has not gone."⟩,
+    ⟨.tarjih, "money-9-60-tabari", "Tabari rejects the lapse because the Prophet gave this share after Islam had already grown strong."⟩], .open⟩,
+  ⟨"money-4-92-treaty-victim", "money", "money-4-92-tabari", "money-4-92-tabatabai", "They differ on who is slain in the treaty case of 4:92: Tabari reads it as a non-Muslim of a people under treaty, Tabatabai as a believer whose people have a treaty with the Muslims.",
+    [⟨.tarjih, "money-4-92-tabari", "Tabari notes that the verse drops the words while a believer used in the other 2 cases."⟩,
+    ⟨.context, "money-4-92-tabatabai", "Tabatabai reads the pronoun in context as still referring to the slain believer."⟩,
+    ⟨.tarjih, "money-4-92-asad", "Asad, like Tabari, applies it to a non-Muslim victim from a people at peace with the Muslims."⟩], .open⟩,
+  ⟨"money-4-92-fast", "money", "money-4-92-tabari", "money-4-92-asad", "They differ on what the 2-month fast replaces: Tabari holds it replaces only the freeing of a slave while the blood money stays on the killer's kin, Asad that it serves one who cannot pay the indemnity or free a slave.",
+    [⟨.tarjih, "money-4-92-tabari", "Tabari cites consensus that the blood money falls on the killer's kin, so his fast cannot discharge it."⟩,
+    ⟨.context, "money-4-92-asad", "Asad follows Razi on inability to pay and the Manar on there being no slaves to free in our times."⟩], .open⟩,
+  ⟨"money-24-33-mukataba", "money", "money-24-33-tabari", "money-24-33-qurtubi", "They differ on whether an owner must grant a freedom contract to a slave who asks and has good in him: Tabari and Asad make it a duty, Qurtubi follows the majority in making it recommended.",
+    [⟨.tarjih, "money-24-33-tabari", "Tabari holds that the plain form of the command binds unless proof shows it is only a recommendation."⟩,
+    ⟨.tarjih, "money-24-33-qurtubi", "Qurtubi cites consensus that an owner is not forced to sell or free a slave, and the condition rests on the owner's own knowledge."⟩,
+    ⟨.context, "money-24-33-asad", "Asad reads the binding command as part of a legal aim of ending slavery."⟩], .open⟩,
+  ⟨"money-90-13-neck", "money", "money-90-12-tabari", "money-90-11-asad", "They differ on the neck to be freed in 90:13: Tabari, Ibn Kathir and Tabatabai read it as freeing a slave, while Asad reads it as freeing one's own neck from sin and, as an alternative, freeing people from any bondage.",
+    [⟨.tarjih, "money-90-11-asad", "Asad follows Ikrimah as quoted by Baghawi and Razi."⟩,
+    ⟨.jam, "money-90-13-qurtubi", "Qurtubi gives freeing from slavery or captivity and also reports al-Mawardi's reading of freeing oneself by avoiding sins."⟩], .open⟩]
 
 def topic : Topic where
   id := "money"
   title := "Money and slavery"
   summary := "Interest (riba), alms, and the freeing of slaves."
   keyVerses := [⟨2, 275⟩, ⟨2, 276⟩, ⟨2, 277⟩, ⟨2, 278⟩, ⟨2, 279⟩, ⟨3, 130⟩, ⟨9, 60⟩, ⟨4, 92⟩, ⟨24, 33⟩, ⟨90, 13⟩]
-  readings := []
+  readings := [r_money_2_275_tabari, r_money_2_276_tabari, r_money_2_278_tabari, r_money_3_130_tabari, r_money_2_275_ibn_kathir, r_money_2_276_ibn_kathir, r_money_2_278_ibn_kathir, r_money_3_130_ibn_kathir, r_money_2_275_qurtubi, r_money_2_276_qurtubi, r_money_2_278_qurtubi, r_money_3_130_qurtubi, r_money_2_275_tabatabai, r_money_2_278_tabatabai, r_money_3_130_tabatabai, r_money_2_275_asad, r_money_2_278_asad, r_money_3_130_asad, r_money_9_60_tabari, r_money_9_60_ibn_kathir, r_money_9_60_qurtubi, r_money_9_60_tabatabai, r_money_9_60_asad, r_money_4_92_tabari, r_money_4_92_ibn_kathir, r_money_4_92_qurtubi, r_money_4_92_tabatabai, r_money_4_92_asad, r_money_24_33_tabari, r_money_24_33_ibn_kathir, r_money_24_33_qurtubi, r_money_24_33_tabatabai, r_money_24_33_asad, r_money_90_12_tabari, r_money_90_11_ibn_kathir, r_money_90_13_qurtubi, r_money_90_11_tabatabai, r_money_90_11_asad]
   tensions := tensions
 
 /-- Every cited verse exists, every reading can be followed, every tension is
