@@ -20,7 +20,7 @@ def r_freedom_2_256_tabari : Reading where
   claim := "He records 3 views: the verse came about Ansar children raised as Jews, it covers only people whose religion may be left in place for jizya, or it was abrogated once fighting was ordained. He prefers the second: the verse is general in wording but specific in meaning, it protects the people of the 2 Books, the Magians and their like who pay jizya, and nothing in it is abrogated, since the Prophet did not accept anything but Islam from Arab idolaters or from apostates."
   rules := [
       ⟨"muslim", "compel-to-islam", .haram, [⟨"person-of-the-book", true⟩, ⟨"pays-jizya", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_256_tabari_followable : r_freedom_2_256_tabari.followable = true := by decide
 theorem r_freedom_2_256_tabari_cites : r_freedom_2_256_tabari.citesValid = true := by decide
@@ -38,7 +38,7 @@ def r_freedom_2_256_ibn_kathir : Reading where
   claim := "No one is to be forced into Islam, because its proofs are plain and need no force, and whoever God does not guide gains nothing from being forced. The verse came about Ansar children living among the Jewish tribe of Banu al-Nadir, but its meaning is general; the hadith in which the Prophet told a reluctant man to accept Islam is an invitation, not compulsion."
   rules := [
       ⟨"muslim", "compel-to-islam", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_256_ibn_kathir_followable : r_freedom_2_256_ibn_kathir.followable = true := by decide
 theorem r_freedom_2_256_ibn_kathir_cites : r_freedom_2_256_ibn_kathir.citesValid = true := by decide
@@ -56,7 +56,7 @@ def r_freedom_2_256_qurtubi : Reading where
   claim := "He lists 6 views: the verse was abrogated by the command to strive against the unbelievers, since the Prophet compelled the Arabs; it concerns only the people of the Book who pay jizya; it came about Ansar children among Banu al-Nadir (the view al-Nahhas prefers); it came about 2 sons of an Ansari who became Christians; it forbids calling a convert under the sword forced; or it concerns captives. He closes by noting that unbelievers of any kind who pay jizya are not compelled into Islam, Arab or not."
   rules := [
       ⟨"muslim", "compel-to-islam", .haram, [⟨"pays-jizya", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_256_qurtubi_followable : r_freedom_2_256_qurtubi.followable = true := by decide
 theorem r_freedom_2_256_qurtubi_cites : r_freedom_2_256_qurtubi.citesValid = true := by decide
@@ -74,7 +74,7 @@ def r_freedom_2_256_tabatabai : Reading where
   claim := "The verse is a legislated ban on compulsion in religion, grounded in the fact that belief follows understanding and cannot be produced by force, and in the right way now being clearly marked off from going astray. Fighting in Islam was ordained to defend monotheism, not to spread the religion by force, and the verse was not abrogated by the verse of the sword, because a rule stated with its reason stands as long as the reason does."
   rules := [
       ⟨"muslim", "compel-to-islam", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_256_tabatabai_followable : r_freedom_2_256_tabatabai.followable = true := by decide
 theorem r_freedom_2_256_tabatabai_cites : r_freedom_2_256_tabatabai.citesValid = true := by decide
@@ -92,7 +92,7 @@ def r_freedom_2_256_asad : Reading where
   claim := "He reads the verse as a categorical ban on coercion in anything that pertains to faith. On its strength, he says, Islamic jurists hold forcible conversion null and void in all circumstances and any attempt to coerce a non-believer into Islam a grave sin, which rules out the idea that Islam offers unbelievers conversion or the sword."
   rules := [
       ⟨"muslim", "compel-to-islam", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_256_asad_followable : r_freedom_2_256_asad.followable = true := by decide
 theorem r_freedom_2_256_asad_cites : r_freedom_2_256_asad.citesValid = true := by decide
@@ -110,7 +110,7 @@ def r_freedom_2_217_tabari : Reading where
   claim := "He holds that the ban on fighting in the sacred months stated here was later abrogated by the command to fight the idolaters all together (9:36). On the clause about leaving the religion, he explains that whoever turns from Islam and dies before repenting of unbelief loses the reward of his deeds in this world and the next and stays in the Fire."
   rules := [
       ⟨"believer", "fight-in-sacred-month", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_217_tabari_followable : r_freedom_2_217_tabari.followable = true := by decide
 theorem r_freedom_2_217_tabari_cites : r_freedom_2_217_tabari.citesValid = true := by decide
@@ -128,7 +128,7 @@ def r_freedom_2_217_ibn_kathir : Reading where
   claim := "The verse answers the raid at Nakhla, where Muslims killed a man of Quraysh in a sacred month and the idolaters made an outcry. Even if Muslims fought in a sacred month, the idolaters' hindering people from God's path, their unbelief, expelling the Muslims from the Sacred Mosque and trying to force them back from their religion are worse with God than killing, and they will keep fighting until they turn the Muslims back from their faith if they can."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_217_ibn_kathir_followable : r_freedom_2_217_ibn_kathir.followable = true := by decide
 theorem r_freedom_2_217_ibn_kathir_cites : r_freedom_2_217_ibn_kathir.citesValid = true := by decide
@@ -146,7 +146,7 @@ def r_freedom_2_217_qurtubi : Reading where
   claim := "He reports that most scholars hold the ban on fighting in the sacred months abrogated, naming different abrogating texts, while Ata held it still binding. On the apostasy clause he records disagreement on whether the apostate is first asked to repent (for 1 hour, 3 days or a month) and then killed if he refuses, or killed without that, citing the hadith on whoever changes his religion and preferring the view that a woman apostate is killed too."
   rules := [
       ⟨"authority", "execute-for-apostasy", .wajib, [⟨"leaves-islam", true⟩, ⟨"repents", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_217_qurtubi_followable : r_freedom_2_217_qurtubi.followable = true := by decide
 theorem r_freedom_2_217_qurtubi_cites : r_freedom_2_217_qurtubi.citesValid = true := by decide
@@ -164,7 +164,7 @@ def r_freedom_2_217_tabatabai : Reading where
   claim := "The verse shows that fighting in the sacred month is forbidden, and the claim that 9:5 abrogated it is not correct. The clause on whoever turns back from his religion threatens apostates with the forfeiture of their deeds and an eternal stay in the Fire: apostasy makes deeds ineffective, and dying in it confirms that loss."
   rules := [
       ⟨"believer", "fight-in-sacred-month", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_217_tabatabai_followable : r_freedom_2_217_tabatabai.followable = true := by decide
 theorem r_freedom_2_217_tabatabai_cites : r_freedom_2_217_tabatabai.citesValid = true := by decide
@@ -182,7 +182,7 @@ def r_freedom_2_217_asad : Reading where
   claim := "In his rendering, fighting in the sacred month is an awesome thing, but turning people from God's path, denying Him and expelling the people of the Inviolable House is more awesome, since oppression is worse than killing. Whoever turns away from his faith and dies a denier of the truth loses his works in this world and the next and is destined for the fire; his note refers the sacred months to his note on 2:194."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_217_asad_followable : r_freedom_2_217_asad.followable = true := by decide
 theorem r_freedom_2_217_asad_cites : r_freedom_2_217_asad.citesValid = true := by decide
@@ -200,7 +200,7 @@ def r_freedom_4_137_tabari : Reading where
   claim := "He prefers reading the verse as about the people of the 2 Books, who accepted the Torah and then went against it, accepted Jesus and then denied him, and then increased in unbelief by denying Muhammad. He notes that some took from the verse that an apostate is asked to repent 3 times, and holds that every time an apostate returns to Islam his repentance is accepted and his Islam protects his life, as it did the first time."
   rules := [
       ⟨"authority", "execute-for-apostasy", .haram, [⟨"leaves-islam", true⟩, ⟨"repents", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_4_137_tabari_followable : r_freedom_4_137_tabari.followable = true := by decide
 theorem r_freedom_4_137_tabari_cites : r_freedom_4_137_tabari.citesValid = true := by decide
@@ -218,7 +218,7 @@ def r_freedom_4_137_ibn_kathir : Reading where
   claim := "The verse describes those who believe, then disbelieve, then believe and disbelieve again and stay in disbelief until death: after death they have no accepted repentance, and God will not forgive them or guide them. These are the hypocrites of the next verse, who take the unbelievers as allies instead of the believers."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_4_137_ibn_kathir_followable : r_freedom_4_137_ibn_kathir.followable = true := by decide
 theorem r_freedom_4_137_ibn_kathir_cites : r_freedom_4_137_ibn_kathir.citesValid = true := by decide
@@ -236,7 +236,7 @@ def r_freedom_4_137_qurtubi : Reading where
   claim := "He mentions readings that apply the verse to Jews and Christians who believed in one prophet and denied the next, and explains that when an unbeliever believes his unbelief is forgiven, but if he returns to unbelief the earlier unbelief is held against him too. He adds that the verse also contains the ruling on apostates, which he discussed at 2:217."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_4_137_qurtubi_followable : r_freedom_4_137_qurtubi.followable = true := by decide
 theorem r_freedom_4_137_qurtubi_cites : r_freedom_4_137_qurtubi.citesValid = true := by decide
@@ -254,7 +254,7 @@ def r_freedom_4_137_tabatabai : Reading where
   claim := "Taken alone, the verse warns apostates who leave the faith again and again and grow in unbelief that God will not forgive or guide them, because their faith is a show, though one who truly repents is never refused. Read with the verses around it, it may describe the hypocrites, repeated apostasy, or the people of the Book who believed in Moses and later rejected Jesus and Muhammad, depending on how 4:136 is read."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_4_137_tabatabai_followable : r_freedom_4_137_tabatabai.followable = true := by decide
 theorem r_freedom_4_137_tabatabai_cites : r_freedom_4_137_tabatabai.citesValid = true := by decide
@@ -272,7 +272,7 @@ def r_freedom_4_137_asad : Reading where
   claim := "He renders the verse as about those who come to believe, deny the truth, believe again, deny again and then grow stubborn in denial: God will not forgive or guide them. He reads it together with 4:138, which calls such people hypocrites and announces grievous suffering for them."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_4_137_asad_followable : r_freedom_4_137_asad.followable = true := by decide
 theorem r_freedom_4_137_asad_cites : r_freedom_4_137_asad.citesValid = true := by decide
@@ -290,7 +290,7 @@ def r_freedom_5_5_tabari : Reading where
   claim := "He holds that the chaste women here are the free women of the believers and of the people of the Book, since slave women are lawful only if believers. Marrying free women of the people of the Book is lawful to believers whether they live under Muslim protection or in enemy lands, provided the husband is not where he fears his child will be forced into unbelief."
   rules := [
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩, ⟨"child-may-be-forced", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_5_tabari_followable : r_freedom_5_5_tabari.followable = true := by decide
 theorem r_freedom_5_5_tabari_cites : r_freedom_5_5_tabari.citesValid = true := by decide
@@ -309,7 +309,7 @@ def r_freedom_5_5_ibn_kathir : Reading where
   rules := [
       ⟨"muslim", "eat-meat-slaughtered-by-people-of-the-book", .mubah, []⟩,
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_5_ibn_kathir_followable : r_freedom_5_5_ibn_kathir.followable = true := by decide
 theorem r_freedom_5_5_ibn_kathir_cites : r_freedom_5_5_ibn_kathir.citesValid = true := by decide
@@ -329,7 +329,7 @@ def r_freedom_5_5_qurtubi : Reading where
       ⟨"muslim", "eat-meat-slaughtered-by-people-of-the-book", .mubah, []⟩,
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_5_qurtubi_followable : r_freedom_5_5_qurtubi.followable = true := by decide
 theorem r_freedom_5_5_qurtubi_cites : r_freedom_5_5_qurtubi.citesValid = true := by decide
@@ -347,7 +347,7 @@ def r_freedom_5_5_tabatabai : Reading where
   claim := "The verse lifts, as a favour, the ban on believing men marrying chaste women of those given the Book, without saying whether the marriage is permanent or temporary; the food made lawful is, following most reports from the Imams, grain and the like, not meat God has forbidden. A favour of this kind cannot be abrogated, and 2:221 and 60:10 cannot abrogate it, because they came earlier and do not concern women of the Book."
   rules := [
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_5_tabatabai_followable : r_freedom_5_5_tabatabai.followable = true := by decide
 theorem r_freedom_5_5_tabatabai_cites : r_freedom_5_5_tabatabai.citesValid = true := by decide
@@ -367,7 +367,7 @@ def r_freedom_5_5_asad : Reading where
       ⟨"muslim", "eat-meat-slaughtered-by-people-of-the-book", .mubah, []⟩,
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-woman", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_5_asad_followable : r_freedom_5_5_asad.followable = true := by decide
 theorem r_freedom_5_5_asad_cites : r_freedom_5_5_asad.citesValid = true := by decide
@@ -386,7 +386,7 @@ def r_freedom_5_51_tabari : Reading where
   rules := [
       ⟨"believer", "take-as-ally", .haram, [⟨"against-muslims", true⟩]⟩,
       ⟨"authority", "execute-for-apostasy", .wajib, [⟨"leaves-islam", true⟩, ⟨"repents", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_51_tabari_followable : r_freedom_5_51_tabari.followable = true := by decide
 theorem r_freedom_5_51_tabari_cites : r_freedom_5_51_tabari.citesValid = true := by decide
@@ -404,7 +404,7 @@ def r_freedom_5_51_ibn_kathir : Reading where
   claim := "God forbids the believers to take Jews and Christians as friends and allies, and whoever does so is counted among them. Those with sickness in their hearts rushed to that friendship, fearing a turn of fortune, and came to regret it once God brought victory."
   rules := [
       ⟨"believer", "take-as-ally", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_51_ibn_kathir_followable : r_freedom_5_51_ibn_kathir.followable = true := by decide
 theorem r_freedom_5_51_ibn_kathir_cites : r_freedom_5_51_ibn_kathir.citesValid = true := by decide
@@ -422,7 +422,7 @@ def r_freedom_5_51_qurtubi : Reading where
   claim := "The verse cuts the bond of alliance with Jews and Christians, and taking them as allies means supporting them against the Muslims. Whoever does so takes their ruling, and this ruling stays in force until the Day of Resurrection; he names occasions such as Abd Allah ibn Ubayy's holding to his Jewish allies."
   rules := [
       ⟨"believer", "take-as-ally", .haram, [⟨"against-muslims", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_51_qurtubi_followable : r_freedom_5_51_qurtubi.followable = true := by decide
 theorem r_freedom_5_51_qurtubi_cites : r_freedom_5_51_qurtubi.citesValid = true := by decide
@@ -440,7 +440,7 @@ def r_freedom_5_51_tabatabai : Reading where
   claim := "Wilaya here means closeness in love and affection, which makes a person one of the group he loves, not a pact of mutual help. The ban is unrestricted, and the reported occasions of revelation do not narrow it to covenants with the Jews of Medina."
   rules := [
       ⟨"believer", "take-as-ally", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_51_tabatabai_followable : r_freedom_5_51_tabatabai.followable = true := by decide
 theorem r_freedom_5_51_tabatabai_cites : r_freedom_5_51_tabatabai.citesValid = true := by decide
@@ -459,7 +459,7 @@ def r_freedom_5_51_asad : Reading where
   rules := [
       ⟨"believer", "take-as-ally", .haram, []⟩,
       ⟨"believer", "keep-friendly-relations", .mubah, [⟨"hostile-to-muslims", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_5_51_asad_followable : r_freedom_5_51_asad.followable = true := by decide
 theorem r_freedom_5_51_asad_cites : r_freedom_5_51_asad.citesValid = true := by decide
@@ -479,7 +479,7 @@ def r_freedom_2_221_tabari : Reading where
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", false⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-woman", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_221_tabari_followable : r_freedom_2_221_tabari.followable = true := by decide
 theorem r_freedom_2_221_tabari_cites : r_freedom_2_221_tabari.citesValid = true := by decide
@@ -499,7 +499,7 @@ def r_freedom_2_221_ibn_kathir : Reading where
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", false⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-woman", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_221_ibn_kathir_followable : r_freedom_2_221_ibn_kathir.followable = true := by decide
 theorem r_freedom_2_221_ibn_kathir_cites : r_freedom_2_221_ibn_kathir.citesValid = true := by decide
@@ -518,7 +518,7 @@ def r_freedom_2_221_qurtubi : Reading where
   rules := [
       ⟨"muslim", "marry-non-muslim", .mubah, [⟨"spouse-muslim-man", true⟩, ⟨"person-of-the-book", true⟩]⟩,
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"spouse-muslim-woman", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_221_qurtubi_followable : r_freedom_2_221_qurtubi.followable = true := by decide
 theorem r_freedom_2_221_qurtubi_cites : r_freedom_2_221_qurtubi.citesValid = true := by decide
@@ -536,7 +536,7 @@ def r_freedom_2_221_tabatabai : Reading where
   claim := "In Quranic usage idolater means unbelievers other than the people of the Book, so the verse forbids marriage with idol-worshipping men and women only and says nothing about the people of the Book. Since it and 5:5 have different subjects, neither abrogates the other."
   rules := [
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"person-of-the-book", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_221_tabatabai_followable : r_freedom_2_221_tabatabai.followable = true := by decide
 theorem r_freedom_2_221_tabatabai_cites : r_freedom_2_221_tabatabai.citesValid = true := by decide
@@ -554,7 +554,7 @@ def r_freedom_2_221_asad : Reading where
   claim := "He renders the verse as forbidding marriage to women, and giving believing women in marriage to men, who ascribe divinity to anything beside God until they believe. Following Zamakhshari, he takes the believing bondwoman and bondman to mean any believing woman or man, free or slave, since all people are God's servants."
   rules := [
       ⟨"muslim", "marry-non-muslim", .haram, [⟨"person-of-the-book", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_2_221_asad_followable : r_freedom_2_221_asad.followable = true := by decide
 theorem r_freedom_2_221_asad_cites : r_freedom_2_221_asad.citesValid = true := by decide
@@ -572,7 +572,7 @@ def r_freedom_109_6_tabari : Reading where
   claim := "He reads it as: you keep your religion and will die on it, and I keep mine and will never leave it, as God already knows. Ibn Zayd took it as addressed to the idolaters, and some grammarians read the repetition in the surah as emphasis."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_109_6_tabari_followable : r_freedom_109_6_tabari.followable = true := by decide
 theorem r_freedom_109_6_tabari_cites : r_freedom_109_6_tabari.citesValid = true := by decide
@@ -590,7 +590,7 @@ def r_freedom_109_6_ibn_kathir : Reading where
   claim := "The surah is a disavowal of the idolaters' worship: the Prophet worships God only in the way God has laid down, while they worship others in ways God did not allow. Your religion and mine is said in the same sense as 10:41 and 28:55, and al-Bukhari explains it as their unbelief and his Islam."
   rules := [
       ⟨"believer", "join-worship-of-other-gods", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_109_6_ibn_kathir_followable : r_freedom_109_6_ibn_kathir.followable = true := by decide
 theorem r_freedom_109_6_ibn_kathir_cites : r_freedom_109_6_ibn_kathir.citesValid = true := by decide
@@ -608,7 +608,7 @@ def r_freedom_109_6_qurtubi : Reading where
   claim := "He reads the verse as a threat, like to us our deeds and to you yours. He records that it came before the command to fight and was abrogated by the verse of the sword, that some say the whole surah is abrogated, and that others say nothing in it is abrogated because it is a statement, adding that religion here may mean recompense."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_109_6_qurtubi_followable : r_freedom_109_6_qurtubi.followable = true := by decide
 theorem r_freedom_109_6_qurtubi_cites : r_freedom_109_6_qurtubi.citesValid = true := by decide
@@ -626,7 +626,7 @@ def r_freedom_109_6_tabatabai : Reading where
   claim := "The verse stresses that the Prophet and these unbelievers share no religion: their idol worship belongs to them alone and his religion to him alone. Nothing in it permits each person to follow whatever religion he likes, or means the Prophet would no longer address their religion, since the Quran's call rules that out; reading religion here as recompense is far-fetched."
   rules := [
       ⟨"believer", "join-worship-of-other-gods", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_109_6_tabatabai_followable : r_freedom_109_6_tabatabai.followable = true := by decide
 theorem r_freedom_109_6_tabatabai_cites : r_freedom_109_6_tabatabai.citesValid = true := by decide
@@ -644,7 +644,7 @@ def r_freedom_109_6_asad : Reading where
   claim := "He renders it as: unto you your moral law, and unto me mine. Din primarily means obedience to a binding law, hence religion or religious law in the widest sense, or simply moral law as here, and he links it to his note on 2:256."
   rules := [
       ]
-  check := .open
+  check := .agreed
 
 theorem r_freedom_109_6_asad_followable : r_freedom_109_6_asad.followable = true := by decide
 theorem r_freedom_109_6_asad_cites : r_freedom_109_6_asad.citesValid = true := by decide

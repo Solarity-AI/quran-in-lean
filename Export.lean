@@ -5,7 +5,8 @@
 import QuranLean
 /-! Writes the website's data from the proved code.
     `lake exe export`        every inheritance case and its proved distribution (docs/cases.json)
-    `lake exe export topics` every topic, reading, tension and key verse (docs/topics.json) -/
+    `lake exe export topics` every topic, reading, tension and key verse (docs/topics.json)
+    `lake exe export differences` every case where 2 schools differ (results/differences.csv) -/
 open QuranLean.Faraid QuranLean.Faraid.Sunni
 
 def heirName : Heir → String
@@ -95,7 +96,52 @@ def json : String :=
 
 end TopicsExport
 
+namespace DifferencesExport
+
+/-- Fixed order of heirs in a cell, so equal distributions print equal cells. -/
+def heirOrder : List Heir :=
+  [.husband, .wives, .mother, .father, .sons, .daughters, .sonsAndDaughters,
+   .brothers, .sisters, .brothersAndSisters, .uterine, .treasury]
+
+def frac (n d : Nat) : String :=
+  let g := Nat.gcd n d
+  s!"{n / g}/{d / g}"
+
+/-- A distribution as `husband 1/2; mother 1/6; father 1/3`, each share reduced. -/
+def cell (r : Result) : String :=
+  let parts := heirOrder.filterMap fun h =>
+    let n := total (r.shares.filter (·.1 == h))
+    if n == 0 then none else some s!"{heirName h} {frac n r.denom}"
+  "; ".intercalate parts
+
+def countPart (c : Count) (one many : String) : List String :=
+  match c with
+  | .zero => [] | .one => [s!"1 {one}"] | .many => [s!"2+ {many}"]
+
+/-- A case in words, e.g. `husband + mother + 1 brother + 2+ uterine`. -/
+def caseName (c : Case) : String :=
+  let parts :=
+    (match c.spouse with | .none => [] | .husband => ["husband"] | .wives => ["wives"]) ++
+    (if c.sons then ["sons"] else []) ++ countPart c.daughters "daughter" "daughters" ++
+    (if c.father then ["father"] else []) ++ (if c.mother then ["mother"] else []) ++
+    countPart c.brothers "brother" "brothers" ++ countPart c.sisters "sister" "sisters" ++
+    countPart c.uterine "uterine" "uterine"
+  if parts.isEmpty then "nobody" else " + ".intercalate parts
+
+def schools : List (Case → Result) :=
+  [Sunni.distribute, Maliki.distribute, Shafii.distribute, Hanbali.distribute,
+   Jafari.distribute]
+
+def csv : String :=
+  let rows := allCases.filterMap fun c =>
+    let cells := schools.map fun f => cell (f c)
+    if cells.eraseDups.length ≥ 2 then some (",".intercalate (caseName c :: cells)) else none
+  "\n".intercalate ("case,hanafi,maliki,shafii,hanbali,jafari" :: rows)
+
+end DifferencesExport
+
 def main (args : List String) : IO Unit := do
   match args with
   | ["topics"] => IO.println TopicsExport.json
+  | ["differences"] => IO.println DifferencesExport.csv
   | _ => IO.println casesJson
