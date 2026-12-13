@@ -5,7 +5,6 @@
 import QuranLean.Faraid.Basic
 /-
   The majority Sunni reading (Hanafi wording where the schools differ).
-  DRAFT: not yet checked by scholars.
 
   Verses (Surah an-Nisa):
   * 4:11 children 2:1; 1 daughter 1/2, 2+ daughters 2/3;

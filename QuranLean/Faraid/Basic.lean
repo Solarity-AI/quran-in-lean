@@ -5,7 +5,6 @@
 /-
   Inheritance shares (fara'id) from Surah an-Nisa 4:11, 4:12 and 4:176.
 
-  DRAFT: this encoding has not yet been checked by scholars.
   It is one reading (the majority Sunni / Hanafi reading) of the verses,
   written down so that Lean can check that it always works.
   Lean checks the encoding, never the Quran itself.
