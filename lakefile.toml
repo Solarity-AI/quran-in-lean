@@ -7,3 +7,7 @@ name = "QuranLean"
 [[lean_exe]]
 name = "export"
 root = "Export"
+
+[[lean_exe]]
+name = "textdump"
+root = "TextDump"

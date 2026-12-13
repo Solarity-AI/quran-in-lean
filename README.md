@@ -29,6 +29,11 @@ It is never called an error in the Quran.
 | Shares always sum to exactly 1, for all 1,944 cases | `distribute_sound` in `QuranLean/Faraid/Theorems.lean` |
 | 'Awl happens only when the fixed shares exceed the estate | `awl_only_when_over` |
 | 6 textbook cases (Minbariyya, both Umariyya cases, radd, 'awl, wife and son) | `examples` in the same file |
+| 114 surahs and 6,236 verses, each surah's count matching the text | `surah_count`, `verse_counts`, `verse_total` in `QuranLean/Text/Counts.lean` |
+| Every verse has Pickthall's English or a quran.com link | `english_aligned` in the same file |
+| The order of revelation uses every place 1–114 | `revelationOrder_perm` in `QuranLean/Text/Order.lean` |
+
+The Arabic text is Tanzil Uthmani, byte-identical and SHA-256 pinned; `tools/check_text.py` compares the Lean values with the pinned file. Sources and licenses: [data/SOURCES.md](data/SOURCES.md).
 
 No `sorry`, no `native_decide`, no axioms.
 
@@ -41,6 +46,7 @@ Glossary: *'awl* means the shares add up to more than 1, so they all shrink in p
 ```
 lake build              # checks every proof
 lake exe export > docs/cases.json   # the website's data, from the proved code
+bash tools/ci.sh        # hashes, generated files, text round trip, audit
 ```
 
 Toolchain: `leanprover/lean4:v4.35.0` (see `lean-toolchain`).
@@ -49,7 +55,7 @@ Toolchain: `leanprover/lean4:v4.35.0` (see `lean-toolchain`).
 
 The Ja'fari reading, then Maliki, Shafi'i and Hanbali differences, side by side.
 
-After that: more heirs (grandparents, grandchildren, half-siblings through the father), and the full text of 114 surahs and 6,236 verses kept exactly as published.
+After that: more heirs (grandparents, grandchildren, half-siblings through the father).
 
 Inspired by [lean-us-law](https://github.com/lexifina/lean-us-law).
 

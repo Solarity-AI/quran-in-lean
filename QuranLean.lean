@@ -5,3 +5,6 @@
 import QuranLean.Faraid.Basic
 import QuranLean.Faraid.Sunni
 import QuranLean.Faraid.Theorems
+import QuranLean.Text.Meta
+import QuranLean.Text.Order
+import QuranLean.Text.Counts
