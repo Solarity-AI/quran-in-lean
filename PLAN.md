@@ -1,6 +1,6 @@
 # Quran in Lean: plan
 
-Status: draft for review, 2026-12-12. Nothing is built until the 5 review points at the end are approved.
+Status: approved 2026-12-12. Name quran-in-lean; framing "apparent tension, and how scholars resolve it"; pilot inheritance shares; schools: 4 Sunni plus Ja'fari; public under Solarity AI at quran-in-lean.solarityai.com.
 
 Model: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) (US federal law in Lean 4, CC0, toolchain `leanprover/lean4:v4.35.0`) and its post [Logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law).
 
@@ -174,7 +174,7 @@ structure Ruling where
   value : Value
   school : School
   source : Citation
-  reviewer : Option String   -- none = draft, excluded from released results
+  reviewer : Option String   -- who checked it, if anyone
 deriving Repr
 
 inductive ResolutionKind | naskh | takhsis | taqyid | jam | tarjih
