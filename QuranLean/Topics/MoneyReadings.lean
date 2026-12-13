@@ -22,7 +22,7 @@ def r_money_2_275_tabari : Reading where
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩,
       ⟨"trader", "trade-for-profit", .mubah, []⟩,
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_275_tabari_followable : r_money_2_275_tabari.followable = true := by decide
 theorem r_money_2_275_tabari_cites : r_money_2_275_tabari.citesValid = true := by decide
@@ -42,7 +42,7 @@ def r_money_2_276_tabari : Reading where
       ⟨"believer", "give-charity", .mandub, []⟩,
       ⟨"believer", "pay-zakat", .wajib, []⟩,
       ⟨"believer", "perform-prayer", .wajib, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_276_tabari_followable : r_money_2_276_tabari.followable = true := by decide
 theorem r_money_2_276_tabari_cites : r_money_2_276_tabari.citesValid = true := by decide
@@ -62,7 +62,7 @@ def r_money_2_278_tabari : Reading where
       ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
       ⟨"lender", "take-back-capital", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_278_tabari_followable : r_money_2_278_tabari.followable = true := by decide
 theorem r_money_2_278_tabari_cites : r_money_2_278_tabari.citesValid = true := by decide
@@ -80,7 +80,7 @@ def r_money_3_130_tabari : Reading where
   claim := "Tabari reads the verse as forbidding believers in Islam the riba they ate before it, where a debtor whose term had come asked for more time and offered to add to the debt. He reports Ibn Zayd's description of the doubling: a camel owed grew to an older camel each year, and a sum of 100 became 200 and then 400 as each year passed unpaid. The commentary on this verse is shown on the quran.com page of 3:131."
   rules := [
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_3_130_tabari_followable : r_money_3_130_tabari.followable = true := by decide
 theorem r_money_3_130_tabari_cites : r_money_3_130_tabari.citesValid = true := by decide
@@ -100,7 +100,7 @@ def r_money_2_275_ibn_kathir : Reading where
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩,
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
       ⟨"trader", "do-doubtful-riba-deal", .makruh, [⟨"doubtful-riba", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_275_ibn_kathir_followable : r_money_2_275_ibn_kathir.followable = true := by decide
 theorem r_money_2_275_ibn_kathir_cites : r_money_2_275_ibn_kathir.citesValid = true := by decide
@@ -120,7 +120,7 @@ def r_money_2_276_ibn_kathir : Reading where
       ⟨"believer", "give-charity", .mandub, []⟩,
       ⟨"believer", "pay-zakat", .wajib, []⟩,
       ⟨"believer", "perform-prayer", .wajib, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_276_ibn_kathir_followable : r_money_2_276_ibn_kathir.followable = true := by decide
 theorem r_money_2_276_ibn_kathir_cites : r_money_2_276_ibn_kathir.citesValid = true := by decide
@@ -139,7 +139,7 @@ def r_money_2_278_ibn_kathir : Reading where
   rules := [
       ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
       ⟨"lender", "take-back-capital", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_278_ibn_kathir_followable : r_money_2_278_ibn_kathir.followable = true := by decide
 theorem r_money_2_278_ibn_kathir_cites : r_money_2_278_ibn_kathir.citesValid = true := by decide
@@ -157,7 +157,7 @@ def r_money_3_130_ibn_kathir : Reading where
   claim := "Ibn Kathir reads the verse as forbidding believers to deal in riba and to demand interest on their capital as was done before Islam, when a creditor told a debtor to pay now or have interest added. Repeated deferment year after year multiplied a small capital many times over. He reads the following verses as warning of the Fire and urging obedience."
   rules := [
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_3_130_ibn_kathir_followable : r_money_3_130_ibn_kathir.followable = true := by decide
 theorem r_money_3_130_ibn_kathir_cites : r_money_3_130_ibn_kathir.citesValid = true := by decide
@@ -179,7 +179,7 @@ def r_money_2_275_qurtubi : Reading where
       ⟨"trader", "trade-for-profit", .mubah, []⟩,
       ⟨"party", "undo-riba-contract", .wajib, [⟨"riba-contract", true⟩]⟩,
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_275_qurtubi_followable : r_money_2_275_qurtubi.followable = true := by decide
 theorem r_money_2_275_qurtubi_cites : r_money_2_275_qurtubi.citesValid = true := by decide
@@ -199,7 +199,7 @@ def r_money_2_276_qurtubi : Reading where
       ⟨"believer", "give-charity", .mandub, []⟩,
       ⟨"believer", "pay-zakat", .wajib, []⟩,
       ⟨"believer", "perform-prayer", .wajib, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_276_qurtubi_followable : r_money_2_276_qurtubi.followable = true := by decide
 theorem r_money_2_276_qurtubi_cites : r_money_2_276_qurtubi.citesValid = true := by decide
@@ -220,7 +220,7 @@ def r_money_2_278_qurtubi : Reading where
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
       ⟨"lender", "take-back-capital", .mubah, []⟩,
       ⟨"ruler", "fight-group-persisting-in-riba", .mubah, [⟨"persists-in-riba", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_278_qurtubi_followable : r_money_2_278_qurtubi.followable = true := by decide
 theorem r_money_2_278_qurtubi_cites : r_money_2_278_qurtubi.citesValid = true := by decide
@@ -238,7 +238,7 @@ def r_money_3_130_qurtubi : Reading where
   claim := "Qurtubi reads the verse as forbidding the riba in which Arabs doubled a debt when its term came and asked the debtor to pay or increase. He takes doubled and redoubled to point to the doubling repeated year after year, named to show how ugly the practice was. He adds that riba is singled out because it is the sin for which God announced war."
   rules := [
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_3_130_qurtubi_followable : r_money_3_130_qurtubi.followable = true := by decide
 theorem r_money_3_130_qurtubi_cites : r_money_3_130_qurtubi.citesValid = true := by decide
@@ -259,7 +259,7 @@ def r_money_2_275_tabatabai : Reading where
       ⟨"trader", "trade-for-profit", .mubah, []⟩,
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩,
       ⟨"believer", "give-charity", .mandub, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_275_tabatabai_followable : r_money_2_275_tabatabai.followable = true := by decide
 theorem r_money_2_275_tabatabai_cites : r_money_2_275_tabatabai.citesValid = true := by decide
@@ -278,7 +278,7 @@ def r_money_2_278_tabatabai : Reading where
   rules := [
       ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
       ⟨"ruler", "fight-group-persisting-in-riba", .mubah, [⟨"persists-in-riba", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_278_tabatabai_followable : r_money_2_278_tabatabai.followable = true := by decide
 theorem r_money_2_278_tabatabai_cites : r_money_2_278_tabatabai.citesValid = true := by decide
@@ -296,7 +296,7 @@ def r_money_3_130_tabatabai : Reading where
   claim := "Tabatabai reads doubled and redoubled as naming the defining trait of interest, which by its nature multiplies the lender's wealth by taking it from the debtor. He reads the warning of the Fire prepared for unbelievers as indicating that the interest taker is an unbeliever, as he explained on 2:276, and sees refraining from interest as the first step toward the generous spending praised in the verses after it."
   rules := [
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_3_130_tabatabai_followable : r_money_3_130_tabatabai.followable = true := by decide
 theorem r_money_3_130_tabatabai_cites : r_money_3_130_tabatabai.citesValid = true := by decide
@@ -316,7 +316,7 @@ def r_money_2_275_asad : Reading where
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩, ⟨"exploits-weak", true⟩]⟩,
       ⟨"trader", "trade-for-profit", .mubah, []⟩,
       ⟨"lender", "keep-riba-taken-before-ban", .mubah, [⟨"riba-taken-before-ban", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_275_asad_followable : r_money_2_275_asad.followable = true := by decide
 theorem r_money_2_275_asad_cites : r_money_2_275_asad.citesValid = true := by decide
@@ -335,7 +335,7 @@ def r_money_2_278_asad : Reading where
   rules := [
       ⟨"lender", "collect-remaining-riba", .haram, [⟨"riba-outstanding", true⟩]⟩,
       ⟨"lender", "take-back-capital", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_2_278_asad_followable : r_money_2_278_asad.followable = true := by decide
 theorem r_money_2_278_asad_cites : r_money_2_278_asad.citesValid = true := by decide
@@ -353,7 +353,7 @@ def r_money_3_130_asad : Reading where
   claim := "Asad points to his note on 30:39, the earliest mention of riba, for its meaning, and explains the verse's place in the Uhud passage through Qiffal as quoted by Razi. The pagan Meccans had funded their army with usurious gains, so the believers might have been tempted to copy them, and the ban was stressed again to remove that temptation for them and for later generations."
   rules := [
       ⟨"lender", "take-riba", .haram, [⟨"loan-with-increase", true⟩, ⟨"exploits-weak", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_3_130_asad_followable : r_money_3_130_asad.followable = true := by decide
 theorem r_money_3_130_asad_cites : r_money_3_130_asad.citesValid = true := by decide
@@ -374,7 +374,7 @@ def r_money_9_60_tabari : Reading where
       ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"fighter", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_9_60_tabari_followable : r_money_9_60_tabari.followable = true := by decide
 theorem r_money_9_60_tabari_cites : r_money_9_60_tabari.citesValid = true := by decide
@@ -396,7 +396,7 @@ def r_money_9_60_ibn_kathir : Reading where
       ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
       ⟨"zakat-distributor", "buy-slave-to-free-with-zakat", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_9_60_ibn_kathir_followable : r_money_9_60_ibn_kathir.followable = true := by decide
 theorem r_money_9_60_ibn_kathir_cites : r_money_9_60_ibn_kathir.citesValid = true := by decide
@@ -417,7 +417,7 @@ def r_money_9_60_qurtubi : Reading where
       ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"fighter", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩, ⟨"need-to-win-hearts", true⟩]⟩,
       ⟨"ruler", "buy-slave-to-free-with-zakat", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_9_60_qurtubi_followable : r_money_9_60_qurtubi.followable = true := by decide
 theorem r_money_9_60_qurtubi_cites : r_money_9_60_qurtubi.citesValid = true := by decide
@@ -438,7 +438,7 @@ def r_money_9_60_tabatabai : Reading where
       ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"public-good-work", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_9_60_tabatabai_followable : r_money_9_60_tabatabai.followable = true := by decide
 theorem r_money_9_60_tabatabai_cites : r_money_9_60_tabatabai.citesValid = true := by decide
@@ -459,7 +459,7 @@ def r_money_9_60_asad : Reading where
       ⟨"zakat-distributor", "give-zakat-in-cause-of-god", .mubah, [⟨"righteous-struggle", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-win-hearts", .mubah, [⟨"heart-to-be-won", true⟩]⟩,
       ⟨"zakat-distributor", "buy-slave-to-free-with-zakat", .mubah, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_9_60_asad_followable : r_money_9_60_asad.followable = true := by decide
 theorem r_money_9_60_asad_cites : r_money_9_60_asad.citesValid = true := by decide
@@ -479,7 +479,7 @@ def r_money_4_92_tabari : Reading where
       ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", true⟩]⟩,
       ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
       ⟨"killers-kin", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_4_92_tabari_followable : r_money_4_92_tabari.followable = true := by decide
 theorem r_money_4_92_tabari_cites : r_money_4_92_tabari.citesValid = true := by decide
@@ -499,7 +499,7 @@ def r_money_4_92_ibn_kathir : Reading where
       ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", true⟩]⟩,
       ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
       ⟨"killers-kin", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_4_92_ibn_kathir_followable : r_money_4_92_ibn_kathir.followable = true := by decide
 theorem r_money_4_92_ibn_kathir_cites : r_money_4_92_ibn_kathir.citesValid = true := by decide
@@ -519,7 +519,7 @@ def r_money_4_92_qurtubi : Reading where
       ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", true⟩]⟩,
       ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
       ⟨"killers-kin", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_4_92_qurtubi_followable : r_money_4_92_qurtubi.followable = true := by decide
 theorem r_money_4_92_qurtubi_cites : r_money_4_92_qurtubi.citesValid = true := by decide
@@ -539,7 +539,7 @@ def r_money_4_92_tabatabai : Reading where
       ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"victim-believer", true⟩, ⟨"can-free-slave", true⟩]⟩,
       ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"can-free-slave", false⟩]⟩,
       ⟨"killer", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"victim-believer", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_4_92_tabatabai_followable : r_money_4_92_tabatabai.followable = true := by decide
 theorem r_money_4_92_tabatabai_cites : r_money_4_92_tabatabai.citesValid = true := by decide
@@ -559,7 +559,7 @@ def r_money_4_92_asad : Reading where
       ⟨"killer", "free-believing-slave", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"has-means", true⟩]⟩,
       ⟨"killer", "pay-diya", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"has-means", true⟩, ⟨"heirs-remit", false⟩, ⟨"victim-family-at-war", false⟩]⟩,
       ⟨"killer", "fast-two-months", .wajib, [⟨"killed-by-mistake", true⟩, ⟨"has-means", false⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_4_92_asad_followable : r_money_4_92_asad.followable = true := by decide
 theorem r_money_4_92_asad_cites : r_money_4_92_asad.citesValid = true := by decide
@@ -579,7 +579,7 @@ def r_money_24_33_tabari : Reading where
       ⟨"owner", "grant-mukataba", .wajib, [⟨"slave-asks-contract", true⟩, ⟨"slave-has-good", true⟩]⟩,
       ⟨"zakat-payer", "give-zakat-to-mukatab", .wajib, [⟨"mukatab", true⟩]⟩,
       ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_24_33_tabari_followable : r_money_24_33_tabari.followable = true := by decide
 theorem r_money_24_33_tabari_cites : r_money_24_33_tabari.citesValid = true := by decide
@@ -598,7 +598,7 @@ def r_money_24_33_ibn_kathir : Reading where
   rules := [
       ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
       ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_24_33_ibn_kathir_followable : r_money_24_33_ibn_kathir.followable = true := by decide
 theorem r_money_24_33_ibn_kathir_cites : r_money_24_33_ibn_kathir.citesValid = true := by decide
@@ -617,7 +617,7 @@ def r_money_24_33_qurtubi : Reading where
   rules := [
       ⟨"owner", "grant-mukataba", .mandub, [⟨"slave-asks-contract", true⟩, ⟨"slave-has-good", true⟩]⟩,
       ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_24_33_qurtubi_followable : r_money_24_33_qurtubi.followable = true := by decide
 theorem r_money_24_33_qurtubi_cites : r_money_24_33_qurtubi.citesValid = true := by decide
@@ -636,7 +636,7 @@ def r_money_24_33_tabatabai : Reading where
   rules := [
       ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
       ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_24_33_tabatabai_followable : r_money_24_33_tabatabai.followable = true := by decide
 theorem r_money_24_33_tabatabai_cites : r_money_24_33_tabatabai.citesValid = true := by decide
@@ -656,7 +656,7 @@ def r_money_24_33_asad : Reading where
       ⟨"owner", "grant-mukataba", .wajib, [⟨"slave-asks-contract", true⟩, ⟨"slave-has-good", true⟩]⟩,
       ⟨"zakat-distributor", "give-zakat-to-mukatab", .mubah, [⟨"mukatab", true⟩]⟩,
       ⟨"owner", "force-slave-girl-into-prostitution", .haram, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_24_33_asad_followable : r_money_24_33_asad.followable = true := by decide
 theorem r_money_24_33_asad_cites : r_money_24_33_asad.citesValid = true := by decide
@@ -675,7 +675,7 @@ def r_money_90_12_tabari : Reading where
   rules := [
       ⟨"person", "free-slave", .mandub, []⟩,
       ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_90_12_tabari_followable : r_money_90_12_tabari.followable = true := by decide
 theorem r_money_90_12_tabari_cites : r_money_90_12_tabari.citesValid = true := by decide
@@ -694,7 +694,7 @@ def r_money_90_11_ibn_kathir : Reading where
   rules := [
       ⟨"person", "free-slave", .mandub, []⟩,
       ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_90_11_ibn_kathir_followable : r_money_90_11_ibn_kathir.followable = true := by decide
 theorem r_money_90_11_ibn_kathir_cites : r_money_90_11_ibn_kathir.citesValid = true := by decide
@@ -732,7 +732,7 @@ def r_money_90_11_tabatabai : Reading where
   rules := [
       ⟨"person", "free-slave", .mandub, []⟩,
       ⟨"person", "feed-hungry", .mandub, [⟨"day-of-hunger", true⟩]⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_90_11_tabatabai_followable : r_money_90_11_tabatabai.followable = true := by decide
 theorem r_money_90_11_tabatabai_cites : r_money_90_11_tabatabai.citesValid = true := by decide
@@ -751,7 +751,7 @@ def r_money_90_11_asad : Reading where
   rules := [
       ⟨"person", "free-own-neck-from-sin", .mandub, []⟩,
       ⟨"person", "free-person-from-bondage", .mandub, []⟩]
-  check := .open
+  check := .agreed
 
 theorem r_money_90_11_asad_followable : r_money_90_11_asad.followable = true := by decide
 theorem r_money_90_11_asad_cites : r_money_90_11_asad.citesValid = true := by decide

@@ -7,16 +7,743 @@ import QuranLean.Kernel.Tension
 namespace QuranLean.Topics.War
 open QuranLean.Kernel
 
+/-- al-Tabari, Jami' al-Bayan (on 2:190). -/
+def r_war_2_190_tabari : Reading where
+  id := "war-2-190-tabari"
+  topic := "war"
+  verses := [⟨2, 190⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:190"
+  url := some "https://quran.com/2:190/tafsirs/ar-tafsir-al-tabari"
+  claim := "He reports 2 views: that this first verse on fighting allowed fighting only those who fought and was later abrogated by Bara'a, or that it stands and the transgression it forbids is killing women, children and others who do not fight. He prefers the second, with Umar ibn Abd al-Aziz, saying that claiming abrogation of a verse without proof is arbitrary. So the believers fight the combatants among the unbelievers, not their women and children, nor People of the Book who pay the jizya."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩, ⟨"non-combatant", false⟩, ⟨"pays-jizya", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"pays-jizya", true⟩]⟩,
+      ⟨"believer", "kill-non-combatant", .haram, []⟩]
+  check := .agreed
+
+theorem r_war_2_190_tabari_followable : r_war_2_190_tabari.followable = true := by decide
+theorem r_war_2_190_tabari_cites : r_war_2_190_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 2:190). -/
+def r_war_2_190_ibn_kathir : Reading where
+  id := "war-2-190-ibn-kathir"
+  topic := "war"
+  verses := [⟨2, 190⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 2:190"
+  url := some "https://quran.com/2:190/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Through Abu al-Aliya he gives this as the first Medinan verse on fighting, after which the Prophet fought only those who fought him; he calls unlikely Ibn Zayd's view that 9:5 abrogated it, because the verse is about enemies actively at war with the Muslims, as in 9:36. Citing al-Hasan al-Basri and others, the excess it forbids includes cutting up the dead, taking from the spoils by stealth, and killing women, children, elderly non-fighters and monks."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩]⟩,
+      ⟨"believer", "kill-non-combatant", .haram, []⟩,
+      ⟨"believer", "mutilate-dead", .haram, []⟩]
+  check := .agreed
+
+theorem r_war_2_190_ibn_kathir_followable : r_war_2_190_ibn_kathir.followable = true := by decide
+theorem r_war_2_190_ibn_kathir_cites : r_war_2_190_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:190). -/
+def r_war_2_190_qurtubi : Reading where
+  id := "war-2-190-qurtubi"
+  topic := "war"
+  verses := [⟨2, 190⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:190"
+  url := some "https://quran.com/2:190/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He holds this the first verse commanding fighting after the emigration, linked to the believers' fear of treachery at the make-up pilgrimage after al-Hudaybiya. He reports that some scholars say the Prophet fought only those who fought him until 9:5 (or 9:36) abrogated it, while Ibn Abbas, Umar ibn Abd al-Aziz and Mujahid held it stands and forbids killing women, children, monks and the like, which al-Nahhas judged the sounder view. He then sets out when such people may be killed: as a rule not, unless they fight or cause harm."
+  rules := [
+      ⟨"believer", "kill-non-combatant", .haram, []⟩]
+  check := .agreed
+
+theorem r_war_2_190_qurtubi_followable : r_war_2_190_qurtubi.followable = true := by decide
+theorem r_war_2_190_qurtubi_cites : r_war_2_190_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 2:190-192). -/
+def r_war_2_190_tabatabai : Reading where
+  id := "war-2-190-tabatabai"
+  topic := "war"
+  verses := [⟨2, 190⟩, ⟨2, 191⟩, ⟨2, 192⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 2:190-192"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_3_djvu.txt"
+  claim := "For him 2:190-195 came down as 1 unit giving the first leave to fight the Meccan idolaters then at war with the believers, and he denies that any of these verses cancels another. The phrase about those who fight you does not make fighting depend on their attacking, nor spare women and children by itself; it only points to the Meccans then fighting, while the ban on excess covers starting a war, fighting before inviting to the truth and killing women and children. Fighting at the Sacred Mosque stays barred while the enemy honours it there, and stops if they stop there."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩]⟩,
+      ⟨"believer", "start-fighting", .haram, []⟩,
+      ⟨"believer", "kill-non-combatant", .haram, []⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .haram, [⟨"attacked-first", false⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_190_tabatabai_followable : r_war_2_190_tabatabai.followable = true := by decide
+theorem r_war_2_190_tabatabai_cites : r_war_2_190_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:190). -/
+def r_war_2_190_asad : Reading where
+  id := "war-2-190-asad"
+  topic := "war"
+  verses := [⟨2, 190⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:190"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "For him this passage allows Muslims to go to war for one reason only, defending themselves in a broad sense, and what it forbids is attacking first. He draws this from the phrase about those who make war on the believers and from 22:39, which he takes as the first verse on fighting, and adds that the later verses 60:8 and 4:91 keep the same rule."
+  rules := [
+      ⟨"believer", "fight", .mubah, [⟨"attacked-first", true⟩]⟩,
+      ⟨"believer", "start-fighting", .haram, []⟩]
+  check := .agreed
+
+theorem r_war_2_190_asad_followable : r_war_2_190_asad.followable = true := by decide
+theorem r_war_2_190_asad_cites : r_war_2_190_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 2:191). -/
+def r_war_2_191_tabari : Reading where
+  id := "war-2-191-tabari"
+  topic := "war"
+  verses := [⟨2, 191⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:191"
+  url := some "https://quran.com/2:191/tafsirs/ar-tafsir-al-tabari"
+  claim := "He reads the verse as telling the believers to kill the idolaters who fight them wherever they can, and to drive them out as they drove the emigrants from Mecca, since turning a believer from his faith back to idolatry is worse for him than being killed. Preferring the reading do not fight them, he takes it as forbidding the believers to start fighting at the Sacred Mosque until the idolaters start. He states that God later abrogated this verse by 2:193 and 9:5."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩]⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .mubah, [⟨"at-war", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_191_tabari_followable : r_war_2_191_tabari.followable = true := by decide
+theorem r_war_2_191_tabari_cites : r_war_2_191_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 2:191-192). -/
+def r_war_2_191_ibn_kathir : Reading where
+  id := "war-2-191-ibn-kathir"
+  topic := "war"
+  verses := [⟨2, 191⟩, ⟨2, 192⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 2:191-192"
+  url := some "https://quran.com/2:191/tafsirs/en-tafisr-ibn-kathir"
+  claim := "He reads 2:191 as forbidding fighting at the Sacred Mosque unless the enemy fights there first, in which case the believers may fight and kill them to stop their aggression, citing the hadith that Mecca is sacred until the Day of Resurrection and fighting there was allowed the Prophet for only an hour. On 2:192, if they cease fighting in the sanctuary and repent and accept Islam, God forgives them even killing believers there."
+  rules := [
+      ⟨"believer", "fight-at-sacred-mosque", .haram, [⟨"attacked-first", false⟩]⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .mubah, [⟨"attacked-first", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_191_ibn_kathir_followable : r_war_2_191_ibn_kathir.followable = true := by decide
+theorem r_war_2_191_ibn_kathir_cites : r_war_2_191_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:191). -/
+def r_war_2_191_qurtubi : Reading where
+  id := "war-2-191-qurtubi"
+  topic := "war"
+  verses := [⟨2, 191⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:191"
+  url := some "https://quran.com/2:191/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He reports 2 views on the ban on fighting at the Sacred Mosque: Qatada and others say 9:5 abrogated it, while Mujahid, Tawus and Abu Hanifa hold it stands, so no one may be fought there unless he fights first. He calls the second the correct view and what the text requires, citing the hadith on the sanctity of Mecca."
+  rules := [
+      ⟨"believer", "fight-at-sacred-mosque", .haram, [⟨"attacked-first", false⟩]⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .mubah, [⟨"attacked-first", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_191_qurtubi_followable : r_war_2_191_qurtubi.followable = true := by decide
+theorem r_war_2_191_qurtubi_cites : r_war_2_191_qurtubi.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:192). -/
+def r_war_2_192_qurtubi : Reading where
+  id := "war-2-192-qurtubi"
+  topic := "war"
+  verses := [⟨2, 192⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:192"
+  url := some "https://quran.com/2:192/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "If the enemy stops fighting the believers by coming to faith, God pardons everything they did before and shows mercy to each of them, as 8:38 also says."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_war_2_192_qurtubi_followable : r_war_2_192_qurtubi.followable = true := by decide
+theorem r_war_2_192_qurtubi_cites : r_war_2_192_qurtubi.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:191). -/
+def r_war_2_191_asad : Reading where
+  id := "war-2-191-asad"
+  topic := "war"
+  verses := [⟨2, 191⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:191"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "The order to kill the enemy wherever met holds, in his view, only once fighting with aggressors has begun, and he translates fitnah here as oppression. The Sacred Mosque is named because the hostile Quraysh then ruled Mecca, yet he treats the rule against fighting there unless the enemy starts as a general one, not tied to that moment."
+  rules := [
+      ⟨"believer", "fight", .mubah, [⟨"at-war", true⟩]⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .haram, [⟨"attacked-first", false⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_191_asad_followable : r_war_2_191_asad.followable = true := by decide
+theorem r_war_2_191_asad_cites : r_war_2_191_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 2:192). -/
+def r_war_2_192_tabari : Reading where
+  id := "war-2-192-tabari"
+  topic := "war"
+  verses := [⟨2, 192⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:192"
+  url := some "https://quran.com/2:192/tafsirs/ar-tafsir-al-tabari"
+  claim := "He reads the verse as saying that if the unbelievers who fight the believers stop fighting and leave their unbelief and repent, God forgives the sins of those who believe and is merciful to them in the hereafter."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_war_2_192_tabari_followable : r_war_2_192_tabari.followable = true := by decide
+theorem r_war_2_192_tabari_cites : r_war_2_192_tabari.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 2:193). -/
+def r_war_2_193_tabari : Reading where
+  id := "war-2-193-tabari"
+  topic := "war"
+  verses := [⟨2, 193⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:193"
+  url := some "https://quran.com/2:193/tafsirs/ar-tafsir-al-tabari"
+  claim := "He reads it as a command to fight the idolaters who fight the believers until there is no more associating partners with God and worship belongs to God alone. If they stop fighting, enter Islam and leave idol worship, the believers stop fighting them, since hostility is only against the wrongdoers, the idolaters; he explains this hostility as requital in kind, and reports others who read it as fight only those who fight you."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_193_tabari_followable : r_war_2_193_tabari.followable = true := by decide
+theorem r_war_2_193_tabari_cites : r_war_2_193_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 2:193). -/
+def r_war_2_193_ibn_kathir : Reading where
+  id := "war-2-193-ibn-kathir"
+  topic := "war"
+  verses := [⟨2, 193⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 2:193"
+  url := some "https://quran.com/2:193/tafsirs/en-tafisr-ibn-kathir"
+  claim := "He takes fitnah here as associating partners with God, after Ibn Abbas and others, and the aim as God's religion prevailing, citing the hadith on fighting so that God's word is highest. If they give up idolatry and fighting the believers, the believers stop fighting them and whoever fights them afterwards does wrong; he cites Mujahid that only combatants are fought."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_193_ibn_kathir_followable : r_war_2_193_ibn_kathir.followable = true := by decide
+theorem r_war_2_193_ibn_kathir_cites : r_war_2_193_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:193). -/
+def r_war_2_193_qurtubi : Reading where
+  id := "war-2-193-qurtubi"
+  topic := "war"
+  verses := [⟨2, 193⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:193"
+  url := some "https://quran.com/2:193/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He reports that those who take this verse as abrogating read it as a command to fight every idolater everywhere, while others tie it to those who fight the believers first. He finds the first more apparent: an unconditional command, not dependent on the unbelievers starting, since the stated aim is that unbelief end. If they desist from unbelief, by Islam or, for the People of the Book, by paying the jizya, fighting stops; otherwise they are the wrongdoers."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_193_qurtubi_followable : r_war_2_193_qurtubi.followable = true := by decide
+theorem r_war_2_193_qurtubi_cites : r_war_2_193_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 2:193). -/
+def r_war_2_193_tabatabai : Reading where
+  id := "war-2-193-tabatabai"
+  topic := "war"
+  verses := [⟨2, 193⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 2:193"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_3_djvu.txt"
+  claim := "He reads the verse as setting how long the fighting with the Meccan idolaters lasts: until idol worship ends and religion is for God, after they have first been called to the truth; if they desist from unbelief, fighting stops. He rejects the claim that 9:29 abrogated it, since this verse concerns the Meccan idolaters and 9:29 the People of the Book, from whom tribute and a profession of one God are accepted."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_193_tabatabai_followable : r_war_2_193_tabatabai.followable = true := by decide
+theorem r_war_2_193_tabatabai_cites : r_war_2_193_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:192-193). -/
+def r_war_2_192_asad : Reading where
+  id := "war-2-192-asad"
+  topic := "war"
+  verses := [⟨2, 192⟩, ⟨2, 193⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:192-193"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "The fighting in 2:193 goes on, he says, until oppression ends and people can worship God free of persecution, with nobody forced to submit to another person. Once the enemy stops, God forgives and the fighting ends, except against those who keep doing wrong on purpose."
+  rules := [
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_2_192_asad_followable : r_war_2_192_asad.followable = true := by decide
+theorem r_war_2_192_asad_cites : r_war_2_192_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 8:61). -/
+def r_war_8_61_tabari : Reading where
+  id := "war-8-61-tabari"
+  topic := "war"
+  verses := [⟨8, 61⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 8:61"
+  url := some "https://quran.com/8:61/tafsirs/ar-tafsir-al-tabari"
+  claim := "If the enemy inclines to peace, whether by entering Islam, paying the jizya or a truce, the Prophet is to incline to it, give them what they ask and trust God. He rejects Qatada's claim that the verse is abrogated as having no support in scripture, Sunna or reason, since an abrogating verse must cancel the other in every respect. This verse concerns Banu Qurayza, People of the Book from whom jizya is accepted, while 9:5 concerns the Arab idolaters, so each stands in its own case."
+  rules := [
+      ⟨"believer", "make-peace", .wajib, [⟨"enemy-seeks-peace", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_8_61_tabari_followable : r_war_8_61_tabari.followable = true := by decide
+theorem r_war_8_61_tabari_cites : r_war_8_61_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 8:61). -/
+def r_war_8_61_ibn_kathir : Reading where
+  id := "war-8-61-ibn-kathir"
+  topic := "war"
+  verses := [⟨8, 61⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 8:61"
+  url := some "https://quran.com/8:61/tafsirs/en-tafisr-ibn-kathir"
+  claim := "When the enemy asks for a truce, the believers take it, as the Prophet agreed to stop fighting at al-Hudaybiya and took other terms offered. They rely on God, who is enough for them even if the enemy only wants time to gather strength; he adds a hadith from Ali advising a peaceful end to disputes where one can be found."
+  rules := [
+      ⟨"believer", "make-peace", .wajib, [⟨"enemy-seeks-peace", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_8_61_ibn_kathir_followable : r_war_8_61_ibn_kathir.followable = true := by decide
+theorem r_war_8_61_ibn_kathir_cites : r_war_8_61_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 8:61). -/
+def r_war_8_61_qurtubi : Reading where
+  id := "war-8-61-qurtubi"
+  topic := "war"
+  verses := [⟨8, 61⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 8:61"
+  url := some "https://quran.com/8:61/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He reports that Qatada and Ikrima held the verse abrogated by 9:5 and 9:36, Ibn Abbas by 47:35, while others held it stands and concerns accepting the jizya, noting the treaties the Prophet and later caliphs made. He cites Ibn al-Arabi that when the Muslims are strong and numerous there is no truce, but when a truce brings benefit or averts harm the Muslims may make it, even taking the first step."
+  rules := [
+      ⟨"believer", "make-peace", .mubah, [⟨"peace-benefits", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_8_61_qurtubi_followable : r_war_8_61_qurtubi.followable = true := by decide
+theorem r_war_8_61_qurtubi_cites : r_war_8_61_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 8:61-62). -/
+def r_war_8_61_tabatabai : Reading where
+  id := "war-8-61-tabatabai"
+  topic := "war"
+  verses := [⟨8, 61⟩, ⟨8, 62⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 8:61-62"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "The command is to incline to peace when the enemy inclines to it and to trust God, without fearing hidden dangers, and 8:62 answers the worry that their offer may be a deception: God suffices. He records reports that 9:29 or 9:5 abrogated the verse and remarks that its wording hints that the ruling was set for a limited time."
+  rules := [
+      ⟨"believer", "make-peace", .wajib, [⟨"enemy-seeks-peace", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_8_61_tabatabai_followable : r_war_8_61_tabatabai.followable = true := by decide
+theorem r_war_8_61_tabatabai_cites : r_war_8_61_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 8:61-62). -/
+def r_war_8_61_asad : Reading where
+  id := "war-8-61-asad"
+  topic := "war"
+  verses := [⟨8, 61⟩, ⟨8, 62⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 8:61-62"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "When the enemy leans toward peace, the believers are bound to respond in kind. Following al-Razi, he says they must take up the offer even when it might be a trick, because intentions are judged by what is visible, and a suspicion alone does not justify turning peace down."
+  rules := [
+      ⟨"believer", "make-peace", .wajib, [⟨"enemy-seeks-peace", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_8_61_asad_followable : r_war_8_61_asad.followable = true := by decide
+theorem r_war_8_61_asad_cites : r_war_8_61_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 9:5). -/
+def r_war_9_5_tabari : Reading where
+  id := "war-9-5-tabari"
+  topic := "war"
+  verses := [⟨9, 5⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 9:5"
+  url := some "https://quran.com/9:5/tafsirs/ar-tafsir-al-tabari"
+  claim := "Once the grace period ends for idolaters with no treaty, or who broke theirs by aiding the enemy, the believers are to kill them wherever they meet them, in the sanctuary or outside it, in the sacred months or not, and to capture, confine and watch for them. If they turn from idolatry, pray and pay zakat, they are to be left free to move and to enter the Sacred House."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"grace-period-over", true⟩, ⟨"treaty-in-force", false⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .mubah, [⟨"grace-period-over", true⟩, ⟨"treaty-in-force", false⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_5_tabari_followable : r_war_9_5_tabari.followable = true := by decide
+theorem r_war_9_5_tabari_cites : r_war_9_5_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 9:5). -/
+def r_war_9_5_ibn_kathir : Reading where
+  id := "war-9-5-ibn-kathir"
+  topic := "war"
+  verses := [⟨9, 5⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 9:5"
+  url := some "https://quran.com/9:5/tafsirs/en-tafisr-ibn-kathir"
+  claim := "When the 4 months of grace end, the believers fight the idolaters anywhere except the sacred area, which 2:191 protects, besieging and searching for them, until they accept Islam with prayer and zakat and are let go. He names it the verse of the sword and records al-Dahhak that it ended every pact the Prophet had with any idolater, and Ibn Abbas that after Bara'a no idolater held a pact."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"grace-period-over", true⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩,
+      ⟨"believer", "fight-at-sacred-mosque", .haram, [⟨"attacked-first", false⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_5_ibn_kathir_followable : r_war_9_5_ibn_kathir.followable = true := by decide
+theorem r_war_9_5_ibn_kathir_cites : r_war_9_5_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 9:5). -/
+def r_war_9_5_qurtubi : Reading where
+  id := "war-9-5-qurtubi"
+  topic := "war"
+  verses := [⟨9, 5⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 9:5"
+  url := some "https://quran.com/9:5/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "The command covers every idolater, but the Sunna excludes women, monks and children, and Abu Hanifa excludes the Sacred Mosque; he reports al-Husayn ibn al-Fadl that it abrogated every verse on turning away and bearing with the enemy. On captives, some say 47:4 abrogated it and some that it abrogated 47:4, but he holds both stand, as the Prophet killed, freed or ransomed captives from Badr on. If they repent from idolatry, pray and pay zakat, they are left free."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"grace-period-over", true⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩,
+      ⟨"believer", "kill-non-combatant", .haram, []⟩]
+  check := .agreed
+
+theorem r_war_9_5_qurtubi_followable : r_war_9_5_qurtubi.followable = true := by decide
+theorem r_war_9_5_qurtubi_cites : r_war_9_5_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 9:5-6). -/
+def r_war_9_5_tabatabai : Reading where
+  id := "war-9-5-tabatabai"
+  topic := "war"
+  verses := [⟨9, 5⟩, ⟨9, 6⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 9:5-6"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "The sacred months here are the 4 months of free movement granted in 9:2, after which the idolaters without a treaty are to be killed wherever found, in the sanctuary or outside, even in a sacred month, or else captured, confined or watched for. If they return to belief in one God, shown by prayer and zakat, they are left free. He reads 9:6 as narrowing this: an idolater who asks for protection to hear God's word must be given it and then taken to safety."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"grace-period-over", true⟩, ⟨"treaty-in-force", false⟩, ⟨"enemy-desists", false⟩, ⟨"seeks-protection", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩,
+      ⟨"believer", "grant-protection", .wajib, [⟨"seeks-protection", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_5_tabatabai_followable : r_war_9_5_tabatabai.followable = true := by decide
+theorem r_war_9_5_tabatabai_cites : r_war_9_5_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 9:4-5). -/
+def r_war_9_5_asad : Reading where
+  id := "war-9-5-asad"
+  topic := "war"
+  verses := [⟨9, 4⟩, ⟨9, 5⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 9:4-5"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Idolaters who honoured their treaties keep them until the agreed term, and taken with 9:4 and 2:190-194 the command concerns a war that has already begun against those who broke their pledges and attacked. Because 2:256 bars forcing anyone into the faith, accepting Islam is just one of the ways an enemy may stop fighting, and he denies that the verse offers only Islam or the sword."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"at-war", true⟩, ⟨"treaty-in-force", false⟩, ⟨"enemy-desists", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"enemy-desists", true⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"treaty-in-force", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_5_asad_followable : r_war_9_5_asad.followable = true := by decide
+theorem r_war_9_5_asad_cites : r_war_9_5_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 9:29). -/
+def r_war_9_29_tabari : Reading where
+  id := "war-9-29-tabari"
+  topic := "war"
+  verses := [⟨9, 29⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 9:29"
+  url := some "https://quran.com/9:29/tafsirs/ar-tafsir-al-tabari"
+  claim := "The believers are to fight the Jews and Christians who do not believe in God and the Last Day and do not obey God as the Muslims do, until they hand over the jizya, a payment for their lives, in a state of submission. He reports that the verse came with the order to fight the Byzantines, after which the Prophet led the Tabuk campaign."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"people-of-book", true⟩, ⟨"pays-jizya", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"people-of-book", true⟩, ⟨"pays-jizya", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_29_tabari_followable : r_war_9_29_tabari.followable = true := by decide
+theorem r_war_9_29_tabari_cites : r_war_9_29_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 9:29). -/
+def r_war_9_29_ibn_kathir : Reading where
+  id := "war-9-29-ibn-kathir"
+  topic := "war"
+  verses := [⟨9, 29⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 9:29"
+  url := some "https://quran.com/9:29/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Once the idolaters had been overcome, in year 9, this verse ordered war on the People of the Book, whose belief in earlier prophets he says does not help them after rejecting Muhammad, and it led to the march to Tabuk. Those who stay outside Islam pay the jizya in a lowered state, and he holds that protected people may not be raised above Muslims, citing the terms Umar set for the Christians of Syria."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"people-of-book", true⟩, ⟨"pays-jizya", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"people-of-book", true⟩, ⟨"pays-jizya", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_29_ibn_kathir_followable : r_war_9_29_ibn_kathir.followable = true := by decide
+theorem r_war_9_29_ibn_kathir_cites : r_war_9_29_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 9:29). -/
+def r_war_9_29_qurtubi : Reading where
+  id := "war-9-29-qurtubi"
+  topic := "war"
+  verses := [⟨9, 29⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 9:29"
+  url := some "https://quran.com/9:29/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "After idolaters were barred from the Sacred Mosque, God made the jizya lawful as a substitute for lost trade, commanding to fight all unbelievers who fit this description, with the People of the Book named because of their scripture and the stronger proof against them. He holds that the jizya is the end of the fighting, in place of killing, and reports that the schools differ on whom it is taken from: al-Shafii only from the People of the Book and Magians, Malik from every unbeliever except apostates."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"pays-jizya", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"pays-jizya", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_29_qurtubi_followable : r_war_9_29_qurtubi.followable = true := by decide
+theorem r_war_9_29_qurtubi_cites : r_war_9_29_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 9:29). -/
+def r_war_9_29_tabatabai : Reading where
+  id := "war-9-29-tabatabai"
+  topic := "war"
+  verses := [⟨9, 29⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 9:29"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "The People of the Book here are the Jews, Christians and Magians, all of them, whose faith is not of an accepted kind; they are to be fought until they submit to Islamic rule and pay a fixed levy spent on protecting their lives and running their affairs. He reads their being subdued as submission to just government, not as Muslims humiliating or mocking them, which he says Islam's dignity does not allow."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"people-of-book", true⟩, ⟨"pays-jizya", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"people-of-book", true⟩, ⟨"pays-jizya", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_29_tabatabai_followable : r_war_9_29_tabatabai.followable = true := by decide
+theorem r_war_9_29_tabatabai_cites : r_war_9_29_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 9:29). -/
+def r_war_9_29_asad : Reading where
+  id := "war-9-29-asad"
+  topic := "war"
+  verses := [⟨9, 29⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 9:29"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Since he holds that the Quran allows war only to defend, this command comes into force only when the Muslim community is attacked or plainly threatened, as Muhammad Abduh also held; the forbidden thing they fail to forbid is, for him, attacking without cause. He explains the jizya as a tax paid by protected non-Muslim citizens instead of army service, from which women, boys, old, sick or disabled men, priests and monks are exempt."
+  rules := [
+      ⟨"believer", "fight", .wajib, [⟨"people-of-book", true⟩, ⟨"at-war", true⟩, ⟨"pays-jizya", false⟩]⟩,
+      ⟨"believer", "fight", .haram, [⟨"pays-jizya", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_9_29_asad_followable : r_war_9_29_asad.followable = true := by decide
+theorem r_war_9_29_asad_cites : r_war_9_29_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 60:8). -/
+def r_war_60_8_tabari : Reading where
+  id := "war-60-8-tabari"
+  topic := "war"
+  verses := [⟨60, 8⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 60:8"
+  url := some "https://quran.com/60:8/tafsirs/ar-tafsir-al-tabari"
+  claim := "He reports views that the verse concerns believers who stayed in Mecca, or Meccan idolaters who did not fight and was later abrogated by the command to fight, as Ibn Zayd and Qatada said. He prefers that God does not forbid kindness and justice toward anyone of any religion who did not fight the believers or drive them out, and rejects abrogation, since kindness to such a person is not forbidden so long as it does not expose the Muslims or strengthen the enemy with horses or weapons; he cites the story of Asma and her mother."
+  rules := [
+      ⟨"believer", "show-kindness", .mubah, [⟨"fought-over-faith", false⟩]⟩,
+      ⟨"believer", "arm-enemy", .haram, [⟨"at-war", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_60_8_tabari_followable : r_war_60_8_tabari.followable = true := by decide
+theorem r_war_60_8_tabari_cites : r_war_60_8_tabari.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 60:9). -/
+def r_war_60_9_tabari : Reading where
+  id := "war-60-9-tabari"
+  topic := "war"
+  verses := [⟨60, 9⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 60:9"
+  url := some "https://quran.com/60:9/tafsirs/ar-tafsir-al-tabari"
+  claim := "God forbids the believers to take as allies and helpers the Meccan unbelievers who fought them over religion, drove them from their homes and helped others drive them out; whoever does so is a wrongdoer."
+  rules := [
+      ⟨"believer", "befriend", .haram, [⟨"fought-over-faith", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_60_9_tabari_followable : r_war_60_9_tabari.followable = true := by decide
+theorem r_war_60_9_tabari_cites : r_war_60_9_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 60:8-9). -/
+def r_war_60_8_ibn_kathir : Reading where
+  id := "war-60-8-ibn-kathir"
+  topic := "war"
+  verses := [⟨60, 8⟩, ⟨60, 9⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 60:8-9"
+  url := some "https://quran.com/60:9/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Being good and fair to unbelievers who took no part in fighting the believers over religion or in expelling them, women and weak people for example, is allowed, and he cites the Prophet telling Asma to receive her idolatrous mother during the truce. What is barred is taking as friends the openly hostile, who fought the believers, expelled them or helped to."
+  rules := [
+      ⟨"believer", "show-kindness", .mubah, [⟨"fought-over-faith", false⟩]⟩,
+      ⟨"believer", "befriend", .haram, [⟨"fought-over-faith", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_60_8_ibn_kathir_followable : r_war_60_8_ibn_kathir.followable = true := by decide
+theorem r_war_60_8_ibn_kathir_cites : r_war_60_8_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 60:8-9). -/
+def r_war_60_8_qurtubi : Reading where
+  id := "war-60-8-qurtubi"
+  topic := "war"
+  verses := [⟨60, 8⟩, ⟨60, 9⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 60:8-9"
+  url := some "https://quran.com/60:8/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He calls 60:8 a concession to keep ties with those who did not show enmity or fight, and reports views that it was abrogated (Ibn Zayd; Qatada by 9:5), lapsed with the truce, or concerns only allies under treaty, believers who did not emigrate, or women and children. He reports that most commentators hold it stands, citing Asma and her mother. The ones whom 60:9 forbids befriending are the Meccan idolaters who fought the believers over religion and helped drive them out."
+  rules := [
+      ⟨"believer", "show-kindness", .mubah, [⟨"fought-over-faith", false⟩]⟩,
+      ⟨"believer", "befriend", .haram, [⟨"fought-over-faith", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_60_8_qurtubi_followable : r_war_60_8_qurtubi.followable = true := by decide
+theorem r_war_60_8_qurtubi_cites : r_war_60_8_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 60:8-9). -/
+def r_war_60_8_tabatabai : Reading where
+  id := "war-60-8-tabatabai"
+  topic := "war"
+  verses := [⟨60, 8⟩, ⟨60, 9⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 60:8-9"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "These verses explain the ban in 60:1 on taking enemies as allies: those who did not fight or expel the believers are idolaters other than the Meccans who hold a treaty, and kindness and justice toward them are allowed. He rejects the claim that 9:5 abrogated this, since 60:8 covers only those under protection or treaty and 9:5 only idolaters at war, so they do not overlap. The ban in 60:9 is on befriending the Meccan idolaters who fought the believers."
+  rules := [
+      ⟨"believer", "show-kindness", .mubah, [⟨"treaty-in-force", true⟩, ⟨"fought-over-faith", false⟩]⟩,
+      ⟨"believer", "befriend", .haram, [⟨"fought-over-faith", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_60_8_tabatabai_followable : r_war_60_8_tabatabai.followable = true := by decide
+theorem r_war_60_8_tabatabai_cites : r_war_60_8_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 60:8-9). -/
+def r_war_60_8_asad : Reading where
+  id := "war-60-8-asad"
+  topic := "war"
+  verses := [⟨60, 8⟩, ⟨60, 9⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 60:8-9"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Toward unbelievers who neither fight the believers over religion nor push them out of their homes, being kind and fully fair is allowed, and with al-Zamakhshari he takes the wording as actually urging it. Friendship is barred only with those who fight over religion or help expel the believers, and he limits the surah's opening ban on befriending unbelievers to the openly hostile."
+  rules := [
+      ⟨"believer", "show-kindness", .mandub, [⟨"fought-over-faith", false⟩]⟩,
+      ⟨"believer", "befriend", .haram, [⟨"fought-over-faith", true⟩]⟩]
+  check := .agreed
+
+theorem r_war_60_8_asad_followable : r_war_60_8_asad.followable = true := by decide
+theorem r_war_60_8_asad_cites : r_war_60_8_asad.citesValid = true := by decide
 
 def tensions : List Tension := [
-]
+  ⟨"war-2-191-sacred-mosque", "war", "war-2-191-tabari", "war-2-191-qurtubi", "Whether the ban in 2:191 on starting a fight at the Sacred Mosque still stands.",
+    [⟨.naskh, "war-2-191-tabari", "He holds it lifted by 2:193 and 9:5."⟩,
+    ⟨.tarjih, "war-2-191-qurtubi", "He weighs the 2 views and calls the ban in force the correct one, citing the hadith on Mecca's sanctity."⟩,
+    ⟨.takhsis, "war-9-5-ibn-kathir", "He reads the general command of 9:5 as excepting the sacred area, by 2:191."⟩], .resolved⟩,
+  ⟨"war-2-193-aim", "war", "war-2-193-qurtubi", "war-2-192-asad", "Whether 2:193 commands fighting unbelief until it ends, or fighting aggressors until persecution ends.",
+    [⟨.naskh, "war-2-193-qurtubi", "He prefers the view that 2:193 is unconditional and lifts the condition that the enemy fight first."⟩,
+    ⟨.context, "war-2-192-asad", "He reads it with 2:190 as self-defence: fighting ends when oppression ends."⟩,
+    ⟨.context, "war-2-193-tabatabai", "He limits it to the Meccan idolaters, so 9:29 on the People of the Book does not abrogate it."⟩], .resolved⟩,
+  ⟨"war-2-190-who", "war", "war-2-190-tabari", "war-2-190-tabatabai", "What the words those who fight you limit: the targets (combatants only), nothing (they name the Meccans then fighting), or the cause of war (self-defence only).",
+    [⟨.taqyid, "war-2-190-tabari", "The words restrict whom the believers fight: not women, children or those who pay the jizya."⟩,
+    ⟨.context, "war-2-190-tabatabai", "The words describe the Meccans then at war; the limits come from do not exceed the limits."⟩,
+    ⟨.taqyid, "war-2-190-asad", "The words restrict war itself to self-defence."⟩], .resolved⟩,
+  ⟨"war-9-5-scope", "war", "war-9-5-ibn-kathir", "war-9-5-asad", "Whether 9:5 ended every treaty with the idolaters, or applies only to treaty-breakers already at war.",
+    [⟨.naskh, "war-9-5-ibn-kathir", "He records al-Dahhak that the verse cancelled every treaty and term with the idolaters."⟩,
+    ⟨.context, "war-9-5-asad", "Read with 9:4 and 2:190-194, it concerns war in progress with treaty-breakers and aggressors."⟩,
+    ⟨.takhsis, "war-9-5-tabari", "It applies to idolaters with no treaty or who broke theirs."⟩,
+    ⟨.takhsis, "war-9-5-tabatabai", "9:6 narrows it: protection for any idolater who asks to hear God's word."⟩], .resolved⟩,
+  ⟨"war-8-61-peace", "war", "war-8-61-qurtubi", "war-8-61-asad", "Whether an offer of peace must be accepted whenever made, or a truce depends on the Muslims' strength and benefit, and whether 9:5 or 9:29 lifted 8:61.",
+    [⟨.taqyid, "war-8-61-qurtubi", "Through Ibn al-Arabi: a truce when it brings benefit or averts harm, not when the Muslims are strong."⟩,
+    ⟨.jam, "war-8-61-tabari", "Both verses stand: 8:61 for People of the Book, 9:5 for the Arab idolaters."⟩], .resolved⟩,
+  ⟨"war-60-8-scope", "war", "war-60-8-tabari", "war-60-8-tabatabai", "Whom 60:8 allows kindness toward: anyone of any faith who does not fight the believers, or only those under a treaty or protection.",
+    [⟨.tarjih, "war-60-8-tabari", "The verse is general; he rejects the claim that the command to fight abrogated it."⟩,
+    ⟨.context, "war-60-8-tabatabai", "60:8 covers those under treaty, 9:5 the idolaters at war, so 9:5 does not abrogate it."⟩], .resolved⟩,
+  ⟨"war-9-29-ground", "war", "war-9-29-qurtubi", "war-9-29-asad", "Whether 9:29 makes the unbelief it describes the ground for fighting until the jizya is paid, or applies only after aggression.",
+    [⟨.context, "war-9-29-asad", "Read with 2:190-194, it applies only to aggression or a clear threat."⟩], .resolved⟩,
+  ⟨"war-9-29-subdued", "war", "war-9-29-ibn-kathir", "war-9-29-tabatabai", "Whether the subdued state in 9:29 means lowering the protected people's standing, or only their submission to just Muslim rule.",
+    [⟨.tarjih, "war-9-29-tabatabai", "From the verse's own context he reads it as submission to just rule, and rejects humiliation or mockery by Muslims."⟩], .resolved⟩]
 
 def topic : Topic where
   id := "war"
   title := "War and peace"
   summary := "When fighting is permitted, and the place of peace and treaties."
   keyVerses := [⟨2, 190⟩, ⟨2, 191⟩, ⟨2, 192⟩, ⟨2, 193⟩, ⟨8, 61⟩, ⟨9, 5⟩, ⟨9, 29⟩, ⟨60, 8⟩, ⟨60, 9⟩]
-  readings := []
+  readings := [r_war_2_190_tabari, r_war_2_190_ibn_kathir, r_war_2_190_qurtubi, r_war_2_190_tabatabai, r_war_2_190_asad, r_war_2_191_tabari, r_war_2_191_ibn_kathir, r_war_2_191_qurtubi, r_war_2_192_qurtubi, r_war_2_191_asad, r_war_2_192_tabari, r_war_2_193_tabari, r_war_2_193_ibn_kathir, r_war_2_193_qurtubi, r_war_2_193_tabatabai, r_war_2_192_asad, r_war_8_61_tabari, r_war_8_61_ibn_kathir, r_war_8_61_qurtubi, r_war_8_61_tabatabai, r_war_8_61_asad, r_war_9_5_tabari, r_war_9_5_ibn_kathir, r_war_9_5_qurtubi, r_war_9_5_tabatabai, r_war_9_5_asad, r_war_9_29_tabari, r_war_9_29_ibn_kathir, r_war_9_29_qurtubi, r_war_9_29_tabatabai, r_war_9_29_asad, r_war_60_8_tabari, r_war_60_9_tabari, r_war_60_8_ibn_kathir, r_war_60_8_qurtubi, r_war_60_8_tabatabai, r_war_60_8_asad]
   tensions := tensions
 
 /-- Every cited verse exists, every reading can be followed, every tension is
