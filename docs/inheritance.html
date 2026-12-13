@@ -1,0 +1,208 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com> -->
+<!-- SPDX-License-Identifier: LicenseRef-Solarity-AI-Use -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quran in Lean · Inheritance shares, checked by a proof assistant</title>
+<meta name="description" content="The inheritance shares of Surah an-Nisa (4:11, 4:12, 4:176), written in Lean 4 and proved to always divide the estate exactly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Newsreader:opsz,wght@6..72,600&display=swap" rel="stylesheet">
+<style>
+  h1, h2 { font-family: Newsreader, Georgia, serif; font-weight: 600; }
+  :root {
+    --bg1: #0a1a3a; --bg2: #0c2450; --bg3: #0b3a4a;
+    --panel: rgba(12, 30, 70, .78); --panel2: rgba(10, 52, 66, .72);
+    --gold: #FFD166; --gold2: #FFD166; --teal: #3fd1b0; --sky: #7cc4ff;
+    --text: #eaf2ee; --muted: #a9c3bb; --line: rgba(255, 209, 102, .26);
+    --r: 22px;
+  }
+  * { box-sizing: border-box; }
+  html { background: #0a1a3a; }
+  body {
+    margin: 0; color: var(--text);
+    font: 17px/1.65 Manrope, "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(1200px 700px at 15% -10%, #164a8a 0%, transparent 60%),
+                radial-gradient(900px 600px at 100% 20%, #0f5560 0%, transparent 55%),
+                linear-gradient(160deg, var(--bg1), var(--bg2) 55%, var(--bg3));
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 56px 28px 96px; }
+  header { margin-bottom: 48px; }
+  .emblem { width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center;
+    background: #0a1a3a; padding: 8px; font-size: 30px;
+    font-weight: 800; margin-bottom: 24px; box-shadow: 0 10px 30px rgba(231,183,95,.25); }
+  h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.12; margin: 0 0 16px; letter-spacing: -.02em; }
+  h1 span { color: var(--gold2); }
+  .lead { font-size: 19px; color: var(--muted); max-width: 760px; margin: 0; }
+  .scope { margin-top: 24px; color: var(--muted); max-width: 820px; }
+  section { margin-top: 56px; }
+  h2 { font-size: 28px; margin: 0 0 20px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r);
+    padding: 32px; backdrop-filter: blur(6px); }
+  .panel.alt { background: var(--panel2); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  label { display: block; font-size: 14px; color: var(--muted); margin-bottom: 8px; letter-spacing: .02em; }
+  select { width: 100%; padding: 12px 14px; border-radius: 12px; font-size: 16px; color: var(--text);
+    background: #0e2a5c; border: 1px solid rgba(63,209,176,.35); }
+  .result { margin-top: 32px; }
+  .chips { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; min-height: 34px; }
+  .chip { padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+  .chip.ok { background: rgba(63,209,176,.18); color: var(--teal); }
+  .chip.awl { background: rgba(231,183,95,.2); color: var(--gold2); }
+  .chip.radd { background: rgba(124,196,255,.18); color: var(--sky); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+  .tile { padding: 22px; border-radius: 18px; background: linear-gradient(150deg, #123a7a, #0e4f5e); }
+  .tile .who { color: var(--muted); font-size: 15px; }
+  .tile .frac { font-size: 38px; font-weight: 800; color: var(--gold2); line-height: 1.2; margin: 6px 0; }
+  .tile .pct { font-size: 14px; color: var(--teal); }
+  .tile .note { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  details { border-radius: 18px; background: rgba(255,255,255,.04); border: 1px solid var(--line);
+    padding: 20px 24px; margin-bottom: 16px; }
+  summary { cursor: pointer; font-weight: 650; font-size: 18px; list-style: none; display: flex;
+    justify-content: space-between; gap: 16px; }
+  summary::after { content: "+"; color: var(--gold); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "–"; }
+  summary .tag { font-size: 13px; font-weight: 600; color: var(--teal); white-space: nowrap; }
+  details p, details table { margin-top: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--gold2); font-weight: 600; }
+  code { background: rgba(255,255,255,.12); color: #e8eefc; padding: 2px 7px; border-radius: 6px; font-size: 14px; }
+  a { color: var(--sky); }
+  .muted { color: var(--muted); }
+  footer { margin-top: 72px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+  @media (max-width: 480px) { .wrap { padding: 36px 18px 72px; } .panel { padding: 22px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p style="margin:0 0 24px"><a href="./" style="font-weight:600">← All topics</a></p>
+    <a href="https://solarityai.com" class="emblem"><img src="assets/solarity-ai-logo.png" alt="Solarity AI" width="48" height="48"></a>
+    <h1>Quran in Lean: <span>inheritance shares</span>, checked by a proof assistant</h1>
+    <p class="lead">The shares of Surah an-Nisa 4:11, 4:12 and 4:176, written in Lean 4.
+      Lean proves that, in every one of 1,944 family cases, the estate is divided exactly, with nothing lost and nothing given twice.</p>
+    <p class="scope">This is the majority Sunni reading, with Hanafi wording where the schools differ.</p>
+  </header>
+
+  <section aria-labelledby="calc">
+    <h2 id="calc">Try a family</h2>
+    <div class="panel">
+      <div class="grid" id="form"></div>
+      <div class="result" aria-live="polite">
+        <div class="chips" id="chips"></div>
+        <div class="tiles" id="tiles"></div>
+      </div>
+    </div>
+    <p class="muted">Every result here comes from the Lean code itself (<code>lake exe export</code>), not from a separate calculator.</p>
+  </section>
+
+  <section aria-labelledby="proved">
+    <h2 id="proved">What Lean proved</h2>
+    <details open>
+      <summary>Every estate is divided exactly <span class="tag">✓ proved · 1,944 cases</span></summary>
+      <p>For every combination of spouse, sons, daughters, father, mother, full brothers, full sisters and maternal half-siblings,
+        the shares add up to exactly the whole, including the cases of <i>'awl</i> and <i>radd</i>.
+        Theorem <code>distribute_sound</code> in <code>QuranLean/Faraid/Theorems.lean</code>.</p>
+    </details>
+    <details>
+      <summary>'Awl only when the shares really exceed the estate <span class="tag">✓ proved</span></summary>
+      <p><i>'Awl</i>: when the Quranic shares add up to more than the whole, every share shrinks in the same proportion.
+        Theorem <code>awl_only_when_over</code> shows this never happens unless the fixed shares are over the whole.</p>
+    </details>
+    <details>
+      <summary>6 classical textbook cases <span class="tag">✓ checked</span></summary>
+      <table>
+        <tr><th>Case</th><th>Shares from the verses</th><th>Result</th></tr>
+        <tr><td>Minbariyya: wife, 2 daughters, father, mother</td><td>1/8 + 2/3 + 1/6 + 1/6 = 27/24</td><td>'Awl: the wife's 1/8 becomes 1/9</td></tr>
+        <tr><td>Husband, 2 full sisters</td><td>1/2 + 2/3 = 7/6</td><td>'Awl to 7: husband 3/7</td></tr>
+        <tr><td>Mother, 1 daughter</td><td>1/6 + 1/2 = 2/3</td><td>Radd: 1/4 and 3/4</td></tr>
+        <tr><td>Umariyya: husband, father, mother</td><td>Mother takes 1/3 of the rest</td><td>1/2, 1/3, 1/6</td></tr>
+        <tr><td>Umariyya: wife, father, mother</td><td>Mother takes 1/3 of the rest</td><td>1/4, 1/2, 1/4</td></tr>
+        <tr><td>Wife, son</td><td>1/8 + residue</td><td>1/8, 7/8</td></tr>
+      </table>
+    </details>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">How to read this</h2>
+    <div class="panel alt">
+      <table>
+        <tr><th>Lean checks</th><th>Lean does not check</th></tr>
+        <tr><td>That this written-down reading always works</td><td>The Quran itself</td></tr>
+        <tr><td>That every share adds up</td><td>Which school's reading is right</td></tr>
+        <tr><td>That textbook cases come out as taught</td><td>Cases outside the 8 heir classes</td></tr>
+      </table>
+      <p>Where schools differ, each reading becomes its own record, and each is proved sound on its own.
+        A difference between readings is an <b>apparent tension</b>, shown with how scholars resolve it, never "an error in the Quran".</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="next">
+    <h2 id="next">The other schools</h2>
+    <details><summary>Maliki, Shafi'i, Hanbali and Ja'fari <span class="tag">✓ proved</span></summary>
+      <p>Each school is its own Lean record, and each has its own <code>distribute_sound</code> theorem: every estate is divided exactly.
+        The Ja'fari record uses classes of heirs and no <i>'awl</i>. Every case where the schools differ is listed in
+        <a href="https://github.com/Solarity-AI/quran-in-lean/blob/main/results/differences.csv">results/differences.csv</a>.</p></details>
+    <details><summary>The full text <span class="tag">✓ done</span></summary>
+      <p>All 114 surahs and 6,236 verses are Lean values, the text kept exactly as published.</p></details>
+  </section>
+
+  <footer>
+    Source and proofs: <a href="https://github.com/Solarity-AI/quran-in-lean">github.com/Solarity-AI/quran-in-lean</a><br>
+    Inspired by <a href="https://github.com/lexifina/lean-us-law">lean-us-law</a>. Made by <a href="https://solarityai.com">Solarity AI</a> · Free to use under the <a href="https://github.com/Solarity-AI/quran-in-lean/blob/main/LICENSE">Solarity AI Use License</a>. Quran references follow the standard surah and verse numbering.<br>
+    Glossary: <i>'awl</i>: shares over the whole, all shrink in proportion · <i>radd</i>: shares under the whole, the rest returns to the heirs · <i>'asaba</i>: residuary heirs, who take what is left.
+  </footer>
+</div>
+
+<script>
+const fields = [
+  ["spouse", "Spouse", [["none","None"],["husband","Husband"],["wives","Wife or wives"]]],
+  ["sons", "Sons", [["false","None"],["true","1 or more"]]],
+  ["daughters", "Daughters", [["0","None"],["1","1"],["2+","2 or more"]]],
+  ["father", "Father", [["false","Not alive"],["true","Alive"]]],
+  ["mother", "Mother", [["false","Not alive"],["true","Alive"]]],
+  ["brothers", "Full brothers", [["0","None"],["1","1"],["2+","2 or more"]]],
+  ["sisters", "Full sisters", [["0","None"],["1","1"],["2+","2 or more"]]],
+  ["uterine", "Half-siblings through the mother", [["0","None"],["1","1"],["2+","2 or more"]]],
+];
+const names = { husband:"Husband", wives:"Wife or wives", sons:"Sons", daughters:"Daughters",
+  sonsAndDaughters:"Sons and daughters", father:"Father", mother:"Mother", brothers:"Full brothers",
+  sisters:"Full sisters", brothersAndSisters:"Full brothers and sisters", uterine:"Half-siblings through the mother",
+  treasury:"Public treasury" };
+const notes = { sonsAndDaughters:"A son gets twice a daughter.", brothersAndSisters:"A brother gets twice a sister.",
+  wives:"Shared equally between wives.", uterine:"Shared equally, men and women alike.",
+  treasury:"No heir takes the rest (classical rule)." };
+const defaults = { spouse:"wives", sons:"false", daughters:"2+", father:"true", mother:"true", brothers:"0", sisters:"0", uterine:"0" };
+const form = document.getElementById("form");
+for (const [id, label, opts] of fields) {
+  const d = document.createElement("div");
+  d.innerHTML = `<label for="${id}">${label}</label><select id="${id}">` +
+    opts.map(([v,t]) => `<option value="${v}">${t}</option>`).join("") + `</select>`;
+  form.appendChild(d);
+}
+const gcd = (a,b) => b ? gcd(b, a % b) : a;
+let data = null;
+function render() {
+  if (!data) return;
+  const key = fields.map(([id]) => document.getElementById(id).value).join("|");
+  const r = data[key];
+  const chips = document.getElementById("chips"), tiles = document.getElementById("tiles");
+  if (!r) { chips.innerHTML = ""; tiles.innerHTML = "<p>Case not found.</p>"; return; }
+  chips.innerHTML = `<span class="chip ok">✓ Adds up to 1 (proved)</span>` +
+    (r.awl ? `<span class="chip awl">↓ 'Awl: shares shrank</span>` : "") +
+    (r.radd ? `<span class="chip radd">↺ Radd: rest returned</span>` : "");
+  tiles.innerHTML = r.s.length ? r.s.map(([h, n]) => {
+    const g = gcd(n, r.d);
+    return `<div class="tile"><div class="who">${names[h]}</div><div class="frac">${n/g}/${r.d/g}</div>` +
+      `<div class="pct">${(100*n/r.d).toFixed(2)}%</div>${notes[h] ? `<div class="note">${notes[h]}</div>` : ""}</div>`;
+  }).join("") : "<p class='muted'>No heirs in this case.</p>";
+}
+for (const [id] of fields) {
+  const el = document.getElementById(id); el.value = defaults[id]; el.addEventListener("change", render);
+}
+fetch("cases.json").then(r => r.json()).then(j => { data = j; render(); });
+</script>
+</body>
+</html>

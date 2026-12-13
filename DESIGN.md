@@ -1,0 +1,31 @@
+<!-- SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com> -->
+<!-- SPDX-License-Identifier: LicenseRef-Solarity-AI-Use -->
+# Design: quran-in-lean.solarityai.com
+
+The site is 1 deep navy color world with gold highlights.
+
+| Token | Value |
+| --- | --- |
+| Canvas | Navy gradient `#0a1a3a` → `#0c2450` → `#0b3a4a` (never white) |
+| Highlight | Gold `#FFD166` (numbers, active filters, headings of verse groups) |
+| Classical Sunni | Gold chip and left border |
+| Shia | Teal `#3fd1b0` chip and left border |
+| Modern | Sky `#7cc4ff` chip and left border |
+| Readings in dispute | Amber `#ffb35c` "⚠ readings disagree" chip |
+| Headings | Newsreader 600 |
+| Body | Manrope 400–800, 17 px (19 px at 2000 px and wider) |
+| Radius | 22 px panels, 16 px cards, pill chips |
+
+Rules:
+
+- No pink or magenta anywhere.
+
+- Every topic and reading is a collapsible card: closed shows the title and 2–4 key numbers, open shows the detail.
+
+- Readings of 1 verse sit side by side, 1 column per tradition, with no verdict.
+
+- Every number and reading on the page comes from `docs/topics.json`, made by `lake exe export topics`.
+
+- The hub (`docs/index.html`) has search, topic, tradition and check filters, a count ("42 of 226 readings"), and keeps its filters in the address.
+
+- Check every change at 360, 1536 and 2560 px.
