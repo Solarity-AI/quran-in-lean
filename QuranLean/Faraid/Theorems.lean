@@ -69,4 +69,41 @@ example : distribute (mk .wives false .zero true true .zero .zero .zero) =
 example : distribute (mk .wives true .zero false false .zero .zero .zero) =
     { denom := 24, awl := false, radd := false, shares := [(.wives, 3), (.sons, 21)] } := by decide
 
+/-- The Musharraka (Himariyya) in the Hanafi school (Ibn Kathir on 4:12 names Abu Yusuf,
+    Muhammad ibn al-Hasan and Zufar for it):
+    husband 1/2, mother 1/6, 2 uterine 1/3; the full brother, a residuary, gets nothing. -/
+example : distribute (mk .husband false .zero false true .one .zero .many) =
+    { denom := 24, awl := false, radd := false,
+      shares := [(.husband, 12), (.mother, 4), (.uterine, 8)] } := by decide
+
+/-- Umm al-Furukh, an 'awl case: husband, mother, 2 full sisters, 2 uterine;
+    3 + 1 + 4 + 2 out of 6, so the base rises from 6 to 10. -/
+example : distribute (mk .husband false .zero false true .zero .many .many) =
+    { denom := 40, awl := true, radd := false,
+      shares := [(.husband, 12), (.mother, 4), (.sisters, 16), (.uterine, 8)] } := by decide
+
+/-- Husband, mother, 1 full sister, an 'awl case: 1/2 + 1/3 + 1/2,
+    'awl from 6 to 8. -/
+example : distribute (mk .husband false .zero false true .zero .one .zero) =
+    { denom := 32, awl := true, radd := false,
+      shares := [(.husband, 12), (.mother, 8), (.sisters, 12)] } := by decide
+
+/-- Daughter and full sister (Ibn Kathir on 4:176): sisters are residuaries
+    with daughters, so 1/2 each. -/
+example : distribute (mk .none false .one false false .zero .one .zero) =
+    { denom := 24, awl := false, radd := false,
+      shares := [(.daughters, 12), (.sisters, 12)] } := by decide
+
+/-- Both parents and 2 full brothers (Ibn Kathir on 4:11): the father blocks the
+    brothers, yet they reduce the mother to 1/6; the father takes 5/6. -/
+example : distribute (mk .none false .zero true true .many .zero .zero) =
+    { denom := 24, awl := false, radd := false,
+      shares := [(.mother, 4), (.father, 20)] } := by decide
+
+/-- Wife alone (al-Mughni, kitab al-fara'id, names Abu Hanifa for radd, never to a spouse): 1/4, and no radd to a spouse, so the rest
+    goes to the treasury. -/
+example : distribute (mk .wives false .zero false false .zero .zero .zero) =
+    { denom := 24, awl := false, radd := false,
+      shares := [(.wives, 6), (.treasury, 18)] } := by decide
+
 end QuranLean.Faraid.Sunni
