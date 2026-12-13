@@ -3,7 +3,7 @@
 # Quran in Lean
 
 <!-- solarity-loc:start -->
-![~2,000 lines of code](.github/badges/lines-of-code.svg)
+![~2,600 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
 
 The inheritance shares of Surah an-Nisa (4:11, 4:12, 4:176), written in Lean 4.
