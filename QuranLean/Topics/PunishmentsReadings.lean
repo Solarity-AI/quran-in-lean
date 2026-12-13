@@ -7,16 +7,818 @@ import QuranLean.Kernel.Tension
 namespace QuranLean.Topics.Punishments
 open QuranLean.Kernel
 
+/-- al-Tabari, Jami' al-Bayan (on 5:38). -/
+def r_punishments_5_38_tabari : Reading where
+  id := "punishments-5-38-tabari"
+  topic := "punishments"
+  verses := [⟨5, 38⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 5:38"
+  url := some "https://quran.com/5:38/tafsirs/ar-tafsir-al-tabari"
+  claim := "The command to cut covers any male or female thief, and the hand meant is the right hand. He reports views that the minimum is 3 dirhams, a quarter dinar, 10 dirhams, or any amount at all, and prefers that the verse means only thieves of a quarter dinar or its value, on the strength of the hadith. He adds that believers should not be lax in carrying out this penalty, which God set as a deterrent."
+  rules := [
+      ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_38_tabari_followable : r_punishments_5_38_tabari.followable = true := by decide
+theorem r_punishments_5_38_tabari_cites : r_punishments_5_38_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 5:38). -/
+def r_punishments_5_38_ibn_kathir : Reading where
+  id := "punishments-5-38-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨5, 38⟩, ⟨5, 39⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 5:38"
+  url := some "https://quran.com/5:38/tafsirs/en-tafisr-ibn-kathir"
+  claim := "The hand of a male or female thief is cut, a penalty Islam kept from before it with conditions, and he holds the minimum is a quarter dinar or more, noting that Abu Hanifa and his students set it at 10 dirhams. A thief who repents is forgiven by God, yet the Prophet still had the hand of the Makhzumi woman cut and refused intercession once the case reached him."
+  rules := [
+      ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_38_ibn_kathir_followable : r_punishments_5_38_ibn_kathir.followable = true := by decide
+theorem r_punishments_5_38_ibn_kathir_cites : r_punishments_5_38_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 5:38). -/
+def r_punishments_5_38_qurtubi : Reading where
+  id := "punishments-5-38-qurtubi"
+  topic := "punishments"
+  verses := [⟨5, 38⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 5:38"
+  url := some "https://quran.com/5:38/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "The wording is general but the hadith narrows it to thieves of a quarter dinar or more (Malik also accepts 3 dirhams), and nearly all scholars require that the goods be taken out of a place of safekeeping. The thief must not own the goods, and scholars differ on whether a doubtful claim to them, such as a share in the spoils or the public treasury, also blocks the cutting."
+  rules := [
+      ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩, ⟨"from-custody", true⟩, ⟨"thief-owns-goods", false⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"from-custody", false⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"thief-owns-goods", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_38_qurtubi_followable : r_punishments_5_38_qurtubi.followable = true := by decide
+theorem r_punishments_5_38_qurtubi_cites : r_punishments_5_38_qurtubi.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 5:39). -/
+def r_punishments_5_39_qurtubi : Reading where
+  id := "punishments-5-39-qurtubi"
+  topic := "punishments"
+  verses := [⟨5, 39⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 5:39"
+  url := some "https://quran.com/5:39/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "For his school the cutting is not dropped by repentance, though God forgives the repentant thief. He reports that Ata, a group and some Shafiis, who ascribe it to al-Shafii, drop it when the thief repents before being caught, by analogy with those who wage war in 5:34. His school answers that the Quran gives that exemption to those who wage war and a different wording for the thief, so the 2 rulings differ."
+  rules := [
+      ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩, ⟨"repented", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_39_qurtubi_followable : r_punishments_5_39_qurtubi.followable = true := by decide
+theorem r_punishments_5_39_qurtubi_cites : r_punishments_5_39_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 5:38). -/
+def r_punishments_5_38_tabatabai : Reading where
+  id := "punishments-5-38-tabatabai"
+  topic := "punishments"
+  verses := [⟨5, 38⟩, ⟨5, 39⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 5:38"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_10_djvu.txt"
+  claim := "The cutting is an exemplary punishment meant to deter the thief and others, and a thief who repents and reforms is forgiven by God. In the traditions he cites, the right hand is cut at the fingers leaving the palm, and there is no cutting for less than a quarter dinar, a limit he reads as a mercy to people."
+  rules := [
+      ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"reached-nisab", true⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"reached-nisab", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_38_tabatabai_followable : r_punishments_5_38_tabatabai.followable = true := by decide
+theorem r_punishments_5_38_tabatabai_cites : r_punishments_5_38_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 5:38). -/
+def r_punishments_5_38_asad : Reading where
+  id := "punishments-5-38-asad"
+  topic := "punishments"
+  verses := [⟨5, 38⟩, ⟨5, 39⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 5:38"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "He ties the severity of hand cutting to the principle that every duty, including liability to punishment, comes with a right, here the right to social security. Where the community does not provide that security, it may not apply the full penalty and must use milder punishments, as Umar waived it in a famine. Making amends in 5:39 he reads as returning the stolen goods before arrest."
+  rules := [
+      ⟨"ruler", "cut-thief-hand", .wajib, [⟨"theft-proven", true⟩, ⟨"social-security-provided", true⟩]⟩,
+      ⟨"ruler", "cut-thief-hand", .haram, [⟨"social-security-provided", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_38_asad_followable : r_punishments_5_38_asad.followable = true := by decide
+theorem r_punishments_5_38_asad_cites : r_punishments_5_38_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 24:2). -/
+def r_punishments_24_2_tabari : Reading where
+  id := "punishments-24-2-tabari"
+  topic := "punishments"
+  verses := [⟨24, 2⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 24:2"
+  url := some "https://quran.com/24:2/tafsirs/ar-tafsir-al-tabari"
+  claim := "The 100 lashes are for a free man or woman who is unmarried. He prefers reading the ban on pity as a ban on leaving the fixed penalty undone, since God named the number of lashes, and holds that at least 1 believer must witness it, though he prefers no fewer than 4."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "waive-hadd", .haram, [⟨"zina-proven", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_2_tabari_followable : r_punishments_24_2_tabari.followable = true := by decide
+theorem r_punishments_24_2_tabari_cites : r_punishments_24_2_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 24:2). -/
+def r_punishments_24_2_ibn_kathir : Reading where
+  id := "punishments-24-2-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨24, 2⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 24:2"
+  url := some "https://quran.com/24:2/tafsirs/en-tafisr-ibn-kathir"
+  claim := "An unmarried offender gets 100 lashes and, by the hadith of the 2 bedouins, a year of exile, while a married, free, adult and sane offender is stoned, as Umar said was revealed and practised. Pity must not lead a judge to leave the penalty undone once the case reaches the authority."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "exile-one-year", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩,
+      ⟨"ruler", "waive-hadd", .haram, [⟨"zina-proven", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_2_ibn_kathir_followable : r_punishments_24_2_ibn_kathir.followable = true := by decide
+theorem r_punishments_24_2_ibn_kathir_cites : r_punishments_24_2_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 24:2). -/
+def r_punishments_24_2_qurtubi : Reading where
+  id := "punishments-24-2-qurtubi"
+  topic := "punishments"
+  verses := [⟨24, 2⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 24:2"
+  url := some "https://quran.com/24:2/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Zina is intercourse with no marriage and no doubtful marriage, and he says this verse lifted the confinement and the harm of 4:15-16 by agreement. The 100 lashes are for the free adult unmarried, with a year of exile by the Sunna (a disputed point), half for slaves, and stoning without lashes for the married free, though some add the lashes."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩, ⟨"doubt-shubha", false⟩]⟩,
+      ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩, ⟨"doubt-shubha", false⟩]⟩,
+      ⟨"ruler", "flog-100", .haram, [⟨"doubt-shubha", true⟩]⟩,
+      ⟨"ruler", "stone", .haram, [⟨"doubt-shubha", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_2_qurtubi_followable : r_punishments_24_2_qurtubi.followable = true := by decide
+theorem r_punishments_24_2_qurtubi_cites : r_punishments_24_2_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 24:2). -/
+def r_punishments_24_2_tabatabai : Reading where
+  id := "punishments-24-2-tabatabai"
+  topic := "punishments"
+  verses := [⟨24, 2⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 24:2"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Zina is intercourse with no contract, no doubt of a contract and no ownership, and the verse sets 100 lashes, carried out by those in authority. The rule is narrowed: married offenders are stoned and slaves get half, and the ban on pity forbids softening or dropping the penalty."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩, ⟨"doubt-shubha", false⟩]⟩,
+      ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩, ⟨"doubt-shubha", false⟩]⟩,
+      ⟨"ruler", "flog-100", .haram, [⟨"doubt-shubha", true⟩]⟩,
+      ⟨"ruler", "waive-hadd", .haram, [⟨"zina-proven", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_2_tabatabai_followable : r_punishments_24_2_tabatabai.followable = true := by decide
+theorem r_punishments_24_2_tabatabai_cites : r_punishments_24_2_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 24:2). -/
+def r_punishments_24_2_asad : Reading where
+  id := "punishments-24-2-asad"
+  topic := "punishments"
+  verses := [⟨24, 2⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 24:2"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Zina covers any voluntary intercourse between a man and a woman not married to each other, whether or not either is married to someone else, and the verse sets 100 stripes for each. He reads the opening of the surah as a warning against widening its injunctions by inference, and the unnamed number of witnesses as publicity without a spectacle."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_2_asad_followable : r_punishments_24_2_asad.followable = true := by decide
+theorem r_punishments_24_2_asad_cites : r_punishments_24_2_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 24:4). -/
+def r_punishments_24_4_tabari : Reading where
+  id := "punishments-24-4-tabari"
+  topic := "punishments"
+  verses := [⟨24, 4⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 24:4"
+  url := some "https://quran.com/24:4/tafsirs/ar-tafsir-al-tabari"
+  claim := "Those who accuse chaste free Muslim women of zina and do not bring 4 upright witnesses who saw it are flogged 80 lashes, their testimony is never accepted, and they are called disobedient. He reports that some tied the verse to those who accused Aisha and others to all Muslim women."
+  rules := [
+      ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_4_tabari_followable : r_punishments_24_4_tabari.followable = true := by decide
+theorem r_punishments_24_4_tabari_cites : r_punishments_24_4_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 24:4). -/
+def r_punishments_24_4_ibn_kathir : Reading where
+  id := "punishments-24-4-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨24, 4⟩, ⟨24, 5⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 24:4"
+  url := some "https://quran.com/24:4/tafsirs/en-tafisr-ibn-kathir"
+  claim := "An accuser of a chaste person, woman or man, who cannot bring 4 witnesses gets 80 lashes, his testimony is rejected and he is called disobedient. The exception for those who repent lifts the last 2 rulings but not the lashes, which apply whether he repents or not; he reports al-Shabi and al-Dahhak requiring that he admit his lie."
+  rules := [
+      ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩, ⟨"repented", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_4_ibn_kathir_followable : r_punishments_24_4_ibn_kathir.followable = true := by decide
+theorem r_punishments_24_4_ibn_kathir_cites : r_punishments_24_4_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 24:4). -/
+def r_punishments_24_4_qurtubi : Reading where
+  id := "punishments-24-4-qurtubi"
+  topic := "punishments"
+  verses := [⟨24, 4⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 24:4"
+  url := some "https://quran.com/24:4/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Accusing men falls under the verse by its meaning and by consensus, and the penalty needs a sane adult accuser and an accused who is sane, adult, Muslim, free and chaste. Without 4 witnesses the accuser is flogged 80 lashes."
+  rules := [
+      ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_4_qurtubi_followable : r_punishments_24_4_qurtubi.followable = true := by decide
+theorem r_punishments_24_4_qurtubi_cites : r_punishments_24_4_qurtubi.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 24:5). -/
+def r_punishments_24_5_qurtubi : Reading where
+  id := "punishments-24-5-qurtubi"
+  topic := "punishments"
+  verses := [⟨24, 5⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 24:5"
+  url := some "https://quran.com/24:5/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "The verse gives 3 rulings on the accuser: lashes, lasting rejection of testimony and the name of disobedient. By consensus the exception for those who repent does not lift the lashes and does lift the name, while the majority also accept his testimony after repentance and Shurayh, al-Nakhai, al-Hasan, al-Thawri and Abu Hanifa never do."
+  rules := [
+      ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_5_qurtubi_followable : r_punishments_24_5_qurtubi.followable = true := by decide
+theorem r_punishments_24_5_qurtubi_cites : r_punishments_24_5_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 24:4). -/
+def r_punishments_24_4_tabatabai : Reading where
+  id := "punishments-24-4-tabatabai"
+  topic := "punishments"
+  verses := [⟨24, 4⟩, ⟨24, 5⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 24:4"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "Accusing a chaste woman of zina without 4 witnesses brings 80 lashes, lasting rejection of testimony and the name of disobedient, for any accuser, man or woman, free or slave. Repentance with amends lifts the name and, since it gives the reason, also the rejection of testimony."
+  rules := [
+      ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩, ⟨"repented", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_4_tabatabai_followable : r_punishments_24_4_tabatabai.followable = true := by decide
+theorem r_punishments_24_4_tabatabai_cites : r_punishments_24_4_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 24:4). -/
+def r_punishments_24_4_asad : Reading where
+  id := "punishments-24-4-asad"
+  topic := "punishments"
+  verses := [⟨24, 4⟩, ⟨24, 5⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 24:4"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Every woman counts as chaste until conclusive proof, and the 80 stripes also apply to a woman who cannot prove her accusation against a man. The 4 witnesses must have seen the act itself, so the rule in practice rules out third-party accusations and leaves proof to confession, and repentance lifts the bar on testimony but not the flogging."
+  rules := [
+      ⟨"ruler", "flog-80-accuser", .wajib, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .haram, [⟨"accused-chaste", true⟩, ⟨"four-witnesses", false⟩, ⟨"repented", false⟩]⟩,
+      ⟨"ruler", "accept-accuser-testimony", .mubah, [⟨"repented", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_24_4_asad_followable : r_punishments_24_4_asad.followable = true := by decide
+theorem r_punishments_24_4_asad_cites : r_punishments_24_4_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 4:15). -/
+def r_punishments_4_15_tabari : Reading where
+  id := "punishments-4-15-tabari"
+  topic := "punishments"
+  verses := [⟨4, 15⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 4:15"
+  url := some "https://quran.com/4:15/tafsirs/ar-tafsir-al-tabari"
+  claim := "The way God promised the confined women came later: stoning for the married, which he holds is without lashes because the Prophet stoned without flogging, and 100 lashes with a year of exile for the unmarried. He judges weak the report that the married get both lashes and stoning."
+  rules := [
+      ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩,
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "exile-one-year", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_4_15_tabari_followable : r_punishments_4_15_tabari.followable = true := by decide
+theorem r_punishments_4_15_tabari_cites : r_punishments_4_15_tabari.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 4:16). -/
+def r_punishments_4_16_tabari : Reading where
+  id := "punishments-4-16-tabari"
+  topic := "punishments"
+  verses := [⟨4, 16⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 4:16"
+  url := some "https://quran.com/4:16/tafsirs/ar-tafsir-al-tabari"
+  claim := "The 2 who commit it are an unmarried man and woman, and the harm ordered for them was some hurt by tongue or hand. That ruling was lifted by the 100 lashes of 24:2, while the confinement of 4:15 gave way to the stoning the Prophet carried out."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_4_16_tabari_followable : r_punishments_4_16_tabari.followable = true := by decide
+theorem r_punishments_4_16_tabari_cites : r_punishments_4_16_tabari.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:15). -/
+def r_punishments_4_15_qurtubi : Reading where
+  id := "punishments-4-15-qurtubi"
+  topic := "punishments"
+  verses := [⟨4, 15⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:15"
+  url := some "https://quran.com/4:15/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Proof of zina needs 4 upright Muslim male witnesses. Confinement was the first penalty and was set to last until a term, which the hadith of Ubada named as lashes and a year of exile for the unmarried and lashes and stoning for the married; later legal theorists call this the end of a term rather than abrogation, while the confinement itself is lifted by consensus."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"four-witnesses", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "stone", .wajib, [⟨"four-witnesses", true⟩, ⟨"married", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_4_15_qurtubi_followable : r_punishments_4_15_qurtubi.followable = true := by decide
+theorem r_punishments_4_15_qurtubi_cites : r_punishments_4_15_qurtubi.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:16). -/
+def r_punishments_4_16_qurtubi : Reading where
+  id := "punishments-4-16-qurtubi"
+  topic := "punishments"
+  verses := [⟨4, 16⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:16"
+  url := some "https://quran.com/4:16/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "The harm is rebuke and shaming, or for Ibn Abbas words and blows with sandals. He reports that some held the verse abrogated by al-Nur, and the view, given by al-Nahhas as better, that it stands and the 2 must still be rebuked; he then reports the dispute over lashes before stoning for the married."
+  rules := [
+      ]
+  check := .open
+
+theorem r_punishments_4_16_qurtubi_followable : r_punishments_4_16_qurtubi.followable = true := by decide
+theorem r_punishments_4_16_qurtubi_cites : r_punishments_4_16_qurtubi.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 4:15). -/
+def r_punishments_4_15_ibn_kathir : Reading where
+  id := "punishments-4-15-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨4, 15⟩, ⟨4, 16⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 4:15"
+  url := some "https://quran.com/4:15/tafsirs/en-tafisr-ibn-kathir"
+  claim := "At first a woman proven guilty of zina was confined at home until death, and the 2 in 4:16 were shamed and beaten with sandals. Both rulings were abrogated by al-Nur, with lashes for the unmarried and stoning for the married, a point he calls agreed; he also cites Mujahid that 4:16 concerns 2 men."
+  rules := [
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "exile-one-year", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩,
+      ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_4_15_ibn_kathir_followable : r_punishments_4_15_ibn_kathir.followable = true := by decide
+theorem r_punishments_4_15_ibn_kathir_cites : r_punishments_4_15_ibn_kathir.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 4:15). -/
+def r_punishments_4_15_tabatabai : Reading where
+  id := "punishments-4-15-tabatabai"
+  topic := "punishments"
+  verses := [⟨4, 15⟩, ⟨4, 16⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 4:15"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_8_djvu.txt"
+  claim := "He first reads 4:15 as zina by women lifted by the verse of flogging, then prefers that it concerns married women, whose confinement gave way to stoning, a change the verse itself foretold. He takes 4:16 as zina by the unmarried, abrogated by the verse of flogging in al-Nur, while granting his reading is not free of weakness."
+  rules := [
+      ⟨"ruler", "stone", .wajib, [⟨"zina-proven", true⟩, ⟨"married", true⟩]⟩,
+      ⟨"ruler", "flog-100", .wajib, [⟨"zina-proven", true⟩, ⟨"married", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_4_15_tabatabai_followable : r_punishments_4_15_tabatabai.followable = true := by decide
+theorem r_punishments_4_15_tabatabai_cites : r_punishments_4_15_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:15). -/
+def r_punishments_4_15_asad : Reading where
+  id := "punishments-4-15-asad"
+  topic := "punishments"
+  verses := [⟨4, 15⟩, ⟨4, 16⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:15"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Fahisha here means grossly immoral conduct not necessarily amounting to zina, so the guilty women are confined on the word of 4 witnesses until they repent, and both parties are left alone once they repent and mend. He rejects that 24:2 abrogated the passage, holding that no Quranic verse abrogates another."
+  rules := [
+      ⟨"ruler", "confine-guilty", .wajib, [⟨"four-witnesses", true⟩, ⟨"repented", false⟩]⟩,
+      ⟨"ruler", "confine-guilty", .haram, [⟨"repented", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_4_15_asad_followable : r_punishments_4_15_asad.followable = true := by decide
+theorem r_punishments_4_15_asad_cites : r_punishments_4_15_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 5:33). -/
+def r_punishments_5_33_tabari : Reading where
+  id := "punishments-5-33-tabari"
+  topic := "punishments"
+  verses := [⟨5, 33⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 5:33"
+  url := some "https://quran.com/5:33/tafsirs/ar-tafsir-al-tabari"
+  claim := "The one who wages war is whoever attacks Muslims or those under their protection on their roads or in their towns. He holds that the penalties are graded by the crime and not left to choice: exile for one who only spread fear, crucifixion for one who killed and took property, and exile means being sent to another town and jailed until repentance shows."
+  rules := [
+      ⟨"ruler", "exile-and-jail", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", false⟩, ⟨"took-property", false⟩, ⟨"repented-before-capture", false⟩]⟩,
+      ⟨"ruler", "crucify", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", true⟩, ⟨"took-property", true⟩, ⟨"repented-before-capture", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_33_tabari_followable : r_punishments_5_33_tabari.followable = true := by decide
+theorem r_punishments_5_33_tabari_cites : r_punishments_5_33_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 5:33). -/
+def r_punishments_5_33_ibn_kathir : Reading where
+  id := "punishments-5-33-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨5, 33⟩, ⟨5, 34⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 5:33"
+  url := some "https://quran.com/5:33/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Following Ibn Abbas and others he reads the word or as giving the ruler a choice among killing, crucifixion, cutting hand and foot, and exile, and holds the verse covers idolaters and Muslims alike. Repentance before capture lifts these penalties, as the Companions practised."
+  rules := [
+      ⟨"ruler", "apply-hiraba-penalty", .wajib, [⟨"hiraba-proven", true⟩, ⟨"repented-before-capture", false⟩]⟩,
+      ⟨"ruler", "apply-hiraba-penalty", .haram, [⟨"repented-before-capture", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_33_ibn_kathir_followable : r_punishments_5_33_ibn_kathir.followable = true := by decide
+theorem r_punishments_5_33_ibn_kathir_cites : r_punishments_5_33_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 5:33). -/
+def r_punishments_5_33_qurtubi : Reading where
+  id := "punishments-5-33-qurtubi"
+  topic := "punishments"
+  verses := [⟨5, 33⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 5:33"
+  url := some "https://quran.com/5:33/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He reports that Malik, Ibn Abbas and others give the ruler a choice among the 4 penalties, a view al-Nahhas calls closer to the wording, against those who grade them by the crime. For Malik a muharib is one who attacks people for their lives or goods in town or country, and exile means removal to another place, with jail there if he is still feared."
+  rules := [
+      ⟨"ruler", "apply-hiraba-penalty", .wajib, [⟨"hiraba-proven", true⟩, ⟨"repented-before-capture", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_33_qurtubi_followable : r_punishments_5_33_qurtubi.followable = true := by decide
+theorem r_punishments_5_33_qurtubi_cites : r_punishments_5_33_qurtubi.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 5:34). -/
+def r_punishments_5_34_qurtubi : Reading where
+  id := "punishments-5-34-qurtubi"
+  topic := "punishments"
+  verses := [⟨5, 34⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 5:34"
+  url := some "https://quran.com/5:34/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Repentance before capture drops the right of God, but not retaliation or other rights of people. After capture repentance does not help and the penalty is applied."
+  rules := [
+      ⟨"ruler", "apply-hiraba-penalty", .haram, [⟨"repented-before-capture", true⟩]⟩,
+      ⟨"ruler", "apply-hiraba-penalty", .wajib, [⟨"hiraba-proven", true⟩, ⟨"repented-before-capture", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_34_qurtubi_followable : r_punishments_5_34_qurtubi.followable = true := by decide
+theorem r_punishments_5_34_qurtubi_cites : r_punishments_5_34_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 5:33). -/
+def r_punishments_5_33_tabatabai : Reading where
+  id := "punishments-5-33-tabatabai"
+  topic := "punishments"
+  verses := [⟨5, 33⟩, ⟨5, 34⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 5:33"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_10_djvu.txt"
+  claim := "Waging war here means armed disruption of public order, and following traditions from the Imams the penalties are graded: death for killing, death and crucifixion for killing and taking goods, hand and foot for taking goods, exile for only drawing arms. Since it is not retaliation, the heirs cannot waive the death penalty, and only repentance before capture lifts it."
+  rules := [
+      ⟨"ruler", "kill", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", true⟩, ⟨"repented-before-capture", false⟩]⟩,
+      ⟨"ruler", "crucify", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", true⟩, ⟨"took-property", true⟩, ⟨"repented-before-capture", false⟩]⟩,
+      ⟨"ruler", "cut-hand-and-foot", .wajib, [⟨"hiraba-proven", true⟩, ⟨"took-property", true⟩, ⟨"killed", false⟩, ⟨"repented-before-capture", false⟩]⟩,
+      ⟨"ruler", "exile-and-jail", .wajib, [⟨"hiraba-proven", true⟩, ⟨"killed", false⟩, ⟨"took-property", false⟩, ⟨"repented-before-capture", false⟩]⟩,
+      ⟨"ruler", "apply-hiraba-penalty", .haram, [⟨"repented-before-capture", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_33_tabatabai_followable : r_punishments_5_33_tabatabai.followable = true := by decide
+theorem r_punishments_5_33_tabatabai_cites : r_punishments_5_33_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 5:33). -/
+def r_punishments_5_33_asad : Reading where
+  id := "punishments-5-33-asad"
+  topic := "punishments"
+  verses := [⟨5, 33⟩, ⟨5, 34⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 5:33"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "He reads the verse in the present tense as a statement of fact, not a legal command: those who war on God's ethics end up killing and maiming one another in great numbers until whole communities vanish. He notes that the Quran puts the same words in Pharaoh's mouth as a threat, and reads the exemption in 5:34 as about the hereafter."
+  rules := [
+      ]
+  check := .open
+
+theorem r_punishments_5_33_asad_followable : r_punishments_5_33_asad.followable = true := by decide
+theorem r_punishments_5_33_asad_cites : r_punishments_5_33_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 2:178). -/
+def r_punishments_2_178_tabari : Reading where
+  id := "punishments-2-178-tabari"
+  topic := "punishments"
+  verses := [⟨2, 178⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:178"
+  url := some "https://quran.com/2:178/tafsirs/ar-tafsir-al-tabari"
+  claim := "Prescribed here means the killer alone may be taken for the slain, never someone else; retaliation is permitted to the heir, who may instead pardon or take blood money, not an obligation like prayer. A free person may be killed for a slave and a man for a woman, by 17:33 and the hadith, and the pardon means accepting blood money, sought fairly and paid in good form."
+  rules := [
+      ⟨"heir", "retaliate", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
+      ⟨"heir", "retaliate", .haram, [⟨"victim-family-pardons", true⟩]⟩,
+      ⟨"heir", "kill-other-than-killer", .haram, []⟩,
+      ⟨"killer", "pay-blood-money", .wajib, [⟨"victim-family-pardons", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_2_178_tabari_followable : r_punishments_2_178_tabari.followable = true := by decide
+theorem r_punishments_2_178_tabari_cites : r_punishments_2_178_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 2:178). -/
+def r_punishments_2_178_ibn_kathir : Reading where
+  id := "punishments-2-178-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨2, 178⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 2:178"
+  url := some "https://quran.com/2:178/tafsirs/en-tafisr-ibn-kathir"
+  claim := "He states that the phrase the free for the free, the slave for the slave, the female for the female was abrogated by life for life in 5:45, while the majority do not kill a Muslim for a non-Muslim. The pardon means the heirs accepting blood money for intentional killing, an easing over earlier laws, and killing after accepting it brings painful punishment."
+  rules := [
+      ⟨"heir", "retaliate", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
+      ⟨"heir", "retaliate", .haram, [⟨"victim-family-pardons", true⟩]⟩,
+      ⟨"killer", "pay-blood-money", .wajib, [⟨"victim-family-pardons", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_2_178_ibn_kathir_followable : r_punishments_2_178_ibn_kathir.followable = true := by decide
+theorem r_punishments_2_178_ibn_kathir_cites : r_punishments_2_178_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:178). -/
+def r_punishments_2_178_qurtubi : Reading where
+  id := "punishments-2-178-qurtubi"
+  topic := "punishments"
+  verses := [⟨2, 178⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:178"
+  url := some "https://quran.com/2:178/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Only those in authority carry out retaliation, which is not compulsory, since settling for blood money or pardon is allowed. He reports 2 views of the free for the free: a standing verse made clear by 5:45 and the Sunna, or one abrogated by 5:45 as the Iraqis hold; the majority do not kill a free person for a slave nor a Muslim for a non-Muslim."
+  rules := [
+      ⟨"heir", "retaliate-without-ruler", .haram, []⟩,
+      ⟨"ruler", "carry-out-retaliation", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
+      ⟨"ruler", "carry-out-retaliation", .haram, [⟨"victim-family-pardons", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_2_178_qurtubi_followable : r_punishments_2_178_qurtubi.followable = true := by decide
+theorem r_punishments_2_178_qurtubi_cites : r_punishments_2_178_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 2:178). -/
+def r_punishments_2_178_tabatabai : Reading where
+  id := "punishments-2-178-tabatabai"
+  topic := "punishments"
+  verses := [⟨2, 178⟩, ⟨2, 179⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 2:178"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_2_djvu.txt"
+  claim := "The law is addressed to Muslims, and he rejects the claim that it abrogated life for life in 5:45, taking it as an explanation of that verse. If the heirs, or even some of them, waive retaliation, blood money is due, and retaliating after waiving is forbidden; 2:179 shows that the life of society rests on retaliation."
+  rules := [
+      ⟨"heir", "retaliate", .mubah, [⟨"intentional-killing", true⟩, ⟨"victim-family-pardons", false⟩]⟩,
+      ⟨"heir", "retaliate", .haram, [⟨"victim-family-pardons", true⟩]⟩,
+      ⟨"killer", "pay-blood-money", .wajib, [⟨"victim-family-pardons", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_2_178_tabatabai_followable : r_punishments_2_178_tabatabai.followable = true := by decide
+theorem r_punishments_2_178_tabatabai_cites : r_punishments_2_178_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:178). -/
+def r_punishments_2_178_asad : Reading where
+  id := "punishments-2-178-asad"
+  topic := "punishments"
+  verses := [⟨2, 178⟩, ⟨2, 179⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:178"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Qisas means just retribution fitting the crime, not retaliation, and the free for the free is elliptical: whoever the guilty person is, he alone is punished as fits the crime. The brother who remits is the community or its courts, which may find mitigating circumstances or manslaughter, and then there is no death penalty but blood money."
+  rules := [
+      ⟨"ruler", "punish-other-than-killer", .haram, []⟩,
+      ⟨"ruler", "death-penalty", .haram, [⟨"mitigating-circumstances", true⟩]⟩,
+      ⟨"killer", "pay-blood-money", .wajib, [⟨"mitigating-circumstances", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_2_178_asad_followable : r_punishments_2_178_asad.followable = true := by decide
+theorem r_punishments_2_178_asad_cites : r_punishments_2_178_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 5:45). -/
+def r_punishments_5_45_tabari : Reading where
+  id := "punishments-5-45-tabari"
+  topic := "punishments"
+  verses := [⟨5, 45⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 5:45"
+  url := some "https://quran.com/5:45/tafsirs/ar-tafsir-al-tabari"
+  claim := "God prescribed in the Torah for the Jews a life for a life and like for like in eyes, noses, ears, teeth and wounds, and they abandoned it. He prefers that whoever forgoes his right, the injured person, has his own sins expiated, and the injured may take blood money instead of retaliation."
+  rules := [
+      ⟨"victim", "forgo-retaliation", .mandub, []⟩,
+      ⟨"victim", "take-blood-money", .mubah, []⟩]
+  check := .open
+
+theorem r_punishments_5_45_tabari_followable : r_punishments_5_45_tabari.followable = true := by decide
+theorem r_punishments_5_45_tabari_cites : r_punishments_5_45_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 5:45). -/
+def r_punishments_5_45_ibn_kathir : Reading where
+  id := "punishments-5-45-ibn-kathir"
+  topic := "punishments"
+  verses := [⟨5, 45⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 5:45"
+  url := some "https://quran.com/5:45/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Scholars agree the verse applies, so a man is killed for a woman he kills, by its general wording and the hadith. Retaliation for a wound waits until the wound heals, and forgoing retaliation as charity expiates the offender and rewards the victim."
+  rules := [
+      ⟨"victim", "forgo-retaliation", .mandub, []⟩,
+      ⟨"ruler", "retaliate-for-wound", .haram, [⟨"wound-healed", false⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_45_ibn_kathir_followable : r_punishments_5_45_ibn_kathir.followable = true := by decide
+theorem r_punishments_5_45_ibn_kathir_cites : r_punishments_5_45_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 5:45). -/
+def r_punishments_5_45_qurtubi : Reading where
+  id := "punishments-5-45-qurtubi"
+  topic := "punishments"
+  verses := [⟨5, 45⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 5:45"
+  url := some "https://quran.com/5:45/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "The Torah made lives equal, and the verse answered the Jewish tribes who valued one tribe's blood above another's. He holds that a Muslim is not killed for a non-Muslim, citing the document of Ali, against Abu Hanifa who argues from this verse, and limb is taken for the matching limb, right eye for right eye."
+  rules := [
+      ⟨"ruler", "retaliate-for-killing", .haram, [⟨"killer-muslim", true⟩, ⟨"victim-non-muslim", true⟩]⟩]
+  check := .open
+
+theorem r_punishments_5_45_qurtubi_followable : r_punishments_5_45_qurtubi.followable = true := by decide
+theorem r_punishments_5_45_qurtubi_cites : r_punishments_5_45_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 5:45). -/
+def r_punishments_5_45_tabatabai : Reading where
+  id := "punishments-5-45-tabatabai"
+  topic := "punishments"
+  verses := [⟨5, 45⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 5:45"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_10_djvu.txt"
+  claim := "The verse sets retaliation for murder and for each limb and wound, a life taken for a life and an organ for an organ. If the one entitled forgives, the pardon expiates his sins or the offender's, and if he does not forgive he must judge by the revealed law."
+  rules := [
+      ⟨"victim", "forgo-retaliation", .mandub, []⟩]
+  check := .open
+
+theorem r_punishments_5_45_tabatabai_followable : r_punishments_5_45_tabatabai.followable = true := by decide
+theorem r_punishments_5_45_tabatabai_cites : r_punishments_5_45_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 5:45). -/
+def r_punishments_5_45_asad : Reading where
+  id := "punishments-5-45-asad"
+  topic := "punishments"
+  verses := [⟨5, 45⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 5:45"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "The verse cites the Mosaic law of a life for a life and a similar retribution for wounds, and forgoing it out of charity atones for some of one's past sins. He notes that the Pentateuch lacks this call to forgiveness and that it may allude to the time-bound quality of Mosaic law."
+  rules := [
+      ⟨"victim", "forgo-retaliation", .mandub, []⟩]
+  check := .open
+
+theorem r_punishments_5_45_asad_followable : r_punishments_5_45_asad.followable = true := by decide
+theorem r_punishments_5_45_asad_cites : r_punishments_5_45_asad.citesValid = true := by decide
 
 def tensions : List Tension := [
-]
+  ⟨"punishments-4-15-naskh", "punishments", "punishments-4-15-ibn-kathir", "punishments-4-15-asad", "Whether the confinement in 4:15 was abrogated by the lashes of 24:2.",
+    [⟨.naskh, "punishments-4-15-ibn-kathir", "Al-Nur lifted confinement with lashes for the unmarried and stoning for the married."⟩,
+    ⟨.context, "punishments-4-15-asad", "Fahisha here is immoral conduct short of zina, so 4:15 and 24:2 cover different acts and both stand."⟩], .open⟩,
+  ⟨"punishments-4-15-term", "punishments", "punishments-4-15-ibn-kathir", "punishments-4-15-qurtubi", "Whether the lifting of confinement is abrogation proper or the end of a term that 4:15 itself set.",
+    [⟨.naskh, "punishments-4-15-ibn-kathir", "He calls it abrogation by al-Nur."⟩,
+    ⟨.taqyid, "punishments-4-15-qurtubi", "The verse limits confinement until God makes a way, so it ended at that term; calling it abrogation is loose usage."⟩], .open⟩,
+  ⟨"punishments-4-16-naskh", "punishments", "punishments-4-16-tabari", "punishments-4-15-asad", "Whether the harm ordered in 4:16 was abrogated by the lashes of 24:2.",
+    [⟨.naskh, "punishments-4-16-tabari", "The 100 lashes of 24:2 replaced the harm for the unmarried pair."⟩,
+    ⟨.context, "punishments-4-15-asad", "The verse concerns conduct short of zina, redeemable by repentance, so it stands beside 24:2."⟩], .open⟩,
+  ⟨"punishments-24-2-married", "punishments", "punishments-24-2-ibn-kathir", "punishments-24-2-asad", "Whether the 100 lashes cover married offenders or the married are stoned instead.",
+    [⟨.takhsis, "punishments-24-2-ibn-kathir", "The Sunna and the verse of stoning reported by Umar narrow the lashes to the unmarried."⟩,
+    ⟨.tarjih, "punishments-24-2-asad", "Zina covers married and unmarried alike, and the surah warns against widening its rules by inference."⟩], .open⟩,
+  ⟨"punishments-5-38-condition", "punishments", "punishments-5-38-tabari", "punishments-5-38-asad", "Whether a quarter dinar is the limiting condition for cutting, or a working social security scheme is needed first.",
+    [⟨.takhsis, "punishments-5-38-tabari", "The hadith narrows the thieves meant to those of a quarter dinar or more."⟩,
+    ⟨.taqyid, "punishments-5-38-asad", "The penalty applies only where the community already gives every member social security."⟩], .open⟩,
+  ⟨"punishments-5-39-repentance", "punishments", "punishments-5-39-qurtubi", "punishments-5-34-qurtubi", "Whether repentance before capture drops the theft penalty as it drops the penalty for waging war.",
+    [⟨.context, "punishments-5-39-qurtubi", "The Quran names the exemption only for those who wage war, so the 2 cases differ."⟩], .resolved⟩,
+  ⟨"punishments-5-33-choice", "punishments", "punishments-5-33-tabari", "punishments-5-33-ibn-kathir", "Whether the 4 penalties for waging war are graded by the crime or left to the ruler's choice.",
+    [⟨.tarjih, "punishments-5-33-tabari", "The word or here marks a sequence, so each act has its own penalty."⟩,
+    ⟨.tarjih, "punishments-5-33-ibn-kathir", "The word or gives a choice, as in the expiation verses."⟩], .open⟩,
+  ⟨"punishments-5-33-command", "punishments", "punishments-5-33-ibn-kathir", "punishments-5-33-asad", "Whether 5:33 is a legal penalty or a statement of what befalls those who war on God's ethics.",
+    [⟨.tarjih, "punishments-5-33-ibn-kathir", "He reads it as a prescribed penalty, applied after the Uraynah case."⟩,
+    ⟨.context, "punishments-5-33-asad", "Read in the present tense and beside Pharaoh's threats, it describes mutual destruction."⟩], .open⟩,
+  ⟨"punishments-2-178-naskh", "punishments", "punishments-2-178-ibn-kathir", "punishments-2-178-tabatabai", "Whether the free for the free in 2:178 was abrogated by life for life in 5:45.",
+    [⟨.naskh, "punishments-2-178-ibn-kathir", "The phrase was abrogated by life for life in 5:45."⟩,
+    ⟨.jam, "punishments-2-178-tabatabai", "2:178 explains 5:45, so neither abrogates the other."⟩], .open⟩,
+  ⟨"punishments-2-178-remitter", "punishments", "punishments-2-178-tabari", "punishments-2-178-asad", "Whether the brother who remits is the victim's heir or the community and its courts.",
+    [⟨.tarjih, "punishments-2-178-tabari", "The heir chooses retaliation, pardon or blood money."⟩,
+    ⟨.tarjih, "punishments-2-178-asad", "The pronoun refers to the guilty person, so the brother is the community, which may find mitigating circumstances."⟩], .open⟩,
+  ⟨"punishments-5-45-for-muslims", "punishments", "punishments-5-45-ibn-kathir", "punishments-5-45-asad", "Whether the Torah law in 5:45 is applied by Muslims or recalled as Mosaic law with a call to forgive.",
+    [⟨.tarjih, "punishments-5-45-ibn-kathir", "Scholars agree the verse applies, so a man is killed for a woman."⟩,
+    ⟨.context, "punishments-5-45-asad", "It recalls Mosaic law and may allude to its time-bound quality, while urging forgiveness."⟩], .open⟩]
 
 def topic : Topic where
   id := "punishments"
   title := "Criminal punishments"
   summary := "The fixed punishments and retaliation, and the conditions scholars attach to them."
   keyVerses := [⟨5, 38⟩, ⟨24, 2⟩, ⟨24, 4⟩, ⟨4, 15⟩, ⟨4, 16⟩, ⟨5, 33⟩, ⟨2, 178⟩, ⟨5, 45⟩]
-  readings := []
+  readings := [r_punishments_5_38_tabari, r_punishments_5_38_ibn_kathir, r_punishments_5_38_qurtubi, r_punishments_5_39_qurtubi, r_punishments_5_38_tabatabai, r_punishments_5_38_asad, r_punishments_24_2_tabari, r_punishments_24_2_ibn_kathir, r_punishments_24_2_qurtubi, r_punishments_24_2_tabatabai, r_punishments_24_2_asad, r_punishments_24_4_tabari, r_punishments_24_4_ibn_kathir, r_punishments_24_4_qurtubi, r_punishments_24_5_qurtubi, r_punishments_24_4_tabatabai, r_punishments_24_4_asad, r_punishments_4_15_tabari, r_punishments_4_16_tabari, r_punishments_4_15_qurtubi, r_punishments_4_16_qurtubi, r_punishments_4_15_ibn_kathir, r_punishments_4_15_tabatabai, r_punishments_4_15_asad, r_punishments_5_33_tabari, r_punishments_5_33_ibn_kathir, r_punishments_5_33_qurtubi, r_punishments_5_34_qurtubi, r_punishments_5_33_tabatabai, r_punishments_5_33_asad, r_punishments_2_178_tabari, r_punishments_2_178_ibn_kathir, r_punishments_2_178_qurtubi, r_punishments_2_178_tabatabai, r_punishments_2_178_asad, r_punishments_5_45_tabari, r_punishments_5_45_ibn_kathir, r_punishments_5_45_qurtubi, r_punishments_5_45_tabatabai, r_punishments_5_45_asad]
   tensions := tensions
 
 /-- Every cited verse exists, every reading can be followed, every tension is
