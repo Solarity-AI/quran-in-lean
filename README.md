@@ -33,6 +33,11 @@ It is never called an error in the Quran.
 | Every verse has Pickthall's English or a quran.com link | `english_aligned` in the same file |
 | The order of revelation uses every place 1–114 | `revelationOrder_perm` in `QuranLean/Text/Order.lean` |
 
+| Every verse a reading cites exists | `r_<id>_cites` and `topic_ok` in `QuranLean/Topics/*Readings.lean` |
+| No reading's rules demand opposite things in the same case | `r_<id>_followable` in the same files |
+
+Readings, tensions and their resolutions are typed in `QuranLean/Kernel/` (`Reading`, `Tension`, `Resolution`); the data format is in [data/readings/README.md](data/readings/README.md).
+
 The Arabic text is Tanzil Uthmani, byte-identical and SHA-256 pinned; `tools/check_text.py` compares the Lean values with the pinned file. Sources and licenses: [data/SOURCES.md](data/SOURCES.md).
 
 No `sorry`, no `native_decide`, no axioms.
@@ -46,7 +51,8 @@ Glossary: *'awl* means the shares add up to more than 1, so they all shrink in p
 ```
 lake build              # checks every proof
 lake exe export > docs/cases.json   # the website's data, from the proved code
-bash tools/ci.sh        # hashes, generated files, text round trip, audit
+bash tools/export_site.sh   # docs/cases.json and docs/topics.json
+bash tools/ci.sh        # hashes, generated files, citations, wording lint, text round trip, audit
 ```
 
 Toolchain: `leanprover/lean4:v4.35.0` (see `lean-toolchain`).
