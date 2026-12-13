@@ -35,6 +35,9 @@ It is never called an error in the Quran.
 
 | Every verse a reading cites exists | `r_<id>_cites` and `topic_ok` in `QuranLean/Topics/*Readings.lean` |
 | No reading's rules demand opposite things in the same case | `r_<id>_followable` in the same files |
+| Abrogation lists (al-Suyuti 21 pairs, Shah Wali Allah 5, no abrogation 0): every verse exists, no cycle | `suyuti_cites`, `suyuti_acyclic`, `shahWaliAllah_cites`, `shahWaliAllah_acyclic`, `noNaskh_*` in `QuranLean/Topics/Naskh.lean` |
+| Abrogating surahs come no earlier in the order of revelation (per surah), except exactly 4 named al-Suyuti pairs | `suyuti_forward`, `suyuti_out_of_order_exact`, `shahWaliAllah_forward` in the same file |
+| In the classical staged account, wine stages 16:67, 2:219, 4:43, 5:90–91 follow the order of revelation; the last forbids wine in every case | `wine_in_order`, `wine_final_forbids`, `wine_followable` in the same file |
 
 Readings, tensions and their resolutions are typed in `QuranLean/Kernel/` (`Reading`, `Tension`, `Resolution`); the data format is in [data/readings/README.md](data/readings/README.md).
 
