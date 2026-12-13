@@ -14,6 +14,7 @@ The site is 1 deep navy color world with gold highlights.
 | Readings in dispute | Amber `#ffb35c` "⚠ readings disagree" chip |
 | Headings | Newsreader 600 |
 | Body | Manrope 400–800, 17 px (19 px at 2000 px and wider) |
+| Secondary text | 14 px on phones, 15 px on laptops, 17 px at 2000 px and wider |
 | Radius | 22 px panels, 16 px cards, pill chips |
 
 Rules:
@@ -22,7 +23,7 @@ Rules:
 
 - Every topic and reading is a collapsible card: closed shows the title and 2–4 key numbers, open shows the detail.
 
-- Readings of 1 verse sit side by side, 1 column per tradition, with no verdict.
+- Compare readings of 1 verse in rows, taking 1 scholar from each available tradition in source order. A lone reading spans the row. On phones, stack the same readings in order. Give no verdict.
 
 - Every number and reading on the page comes from `docs/topics.json`, made by `lake exe export topics`.
 
