@@ -5,7 +5,7 @@
 import QuranLean.Faraid.Sunni
 /-
   What Lean proves about the Sunni encoding.
-  Every theorem is checked by Lean's kernel: no `sorry`, no `native_decide`, no axioms.
+  Every theorem is checked by Lean's kernel, with no unproved steps and no extra axioms.
 -/
 namespace QuranLean.Faraid.Sunni
 open QuranLean.Faraid
