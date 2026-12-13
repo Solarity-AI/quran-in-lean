@@ -18,13 +18,14 @@
     --r: 22px;
   }
   * { box-sizing: border-box; }
+  html { background: #0a1a3a; }
   body {
     margin: 0; color: var(--text);
     font: 17px/1.65 Manrope, "Segoe UI", system-ui, -apple-system, sans-serif;
     background: radial-gradient(1200px 700px at 15% -10%, #164a8a 0%, transparent 60%),
                 radial-gradient(900px 600px at 100% 20%, #0f5560 0%, transparent 55%),
                 linear-gradient(160deg, var(--bg1), var(--bg2) 55%, var(--bg3));
-    background-attachment: fixed; min-height: 100vh;
+    min-height: 100vh;
   }
   .wrap { max-width: 1120px; margin: 0 auto; padding: 56px 28px 96px; }
   header { margin-bottom: 48px; }
@@ -69,7 +70,7 @@
   table { border-collapse: collapse; width: 100%; font-size: 15px; }
   th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { color: var(--gold2); font-weight: 600; }
-  code { background: rgba(0,0,0,.3); padding: 2px 7px; border-radius: 6px; font-size: 14px; }
+  code { background: rgba(255,255,255,.12); color: #e8eefc; padding: 2px 7px; border-radius: 6px; font-size: 14px; }
   a { color: var(--sky); }
   .muted { color: var(--muted); }
   footer { margin-top: 72px; color: var(--muted); font-size: 14px; line-height: 1.8; }
