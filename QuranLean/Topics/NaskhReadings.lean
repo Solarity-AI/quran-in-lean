@@ -7,16 +7,519 @@ import QuranLean.Kernel.Tension
 namespace QuranLean.Topics.Naskh
 open QuranLean.Kernel
 
+/-- al-Tabari, Jami' al-Bayan (on 2:106). -/
+def r_naskh_2_106_tabari : Reading where
+  id := "naskh-2-106-tabari"
+  topic := "naskh"
+  verses := [⟨2, 106⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:106"
+  url := some "https://quran.com/2:106/tafsirs/ar-tafsir-al-tabari"
+  claim := "Abrogating a verse means moving its ruling to another, so that the lawful becomes unlawful or the permitted becomes forbidden, or the reverse. This happens only in commands, prohibitions and permissions, never in reports, and a verse whose ruling was changed counts as abrogated whether its wording was kept in the text or erased."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_2_106_tabari_followable : r_naskh_2_106_tabari.followable = true := by decide
+theorem r_naskh_2_106_tabari_cites : r_naskh_2_106_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 2:106). -/
+def r_naskh_2_106_ibn_kathir : Reading where
+  id := "naskh-2-106-ibn-kathir"
+  topic := "naskh"
+  verses := [⟨2, 106⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 2:106"
+  url := some "https://quran.com/2:106/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Naskh here means lifting the ruling in a verse and putting another in its place; it touches commands and prohibitions, not stories, and may affect the wording, the ruling or both. He reads the verse as also answering those who denied that God may change an earlier law, and lists changes of law he finds in earlier scriptures."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_2_106_ibn_kathir_followable : r_naskh_2_106_ibn_kathir.followable = true := by decide
+theorem r_naskh_2_106_ibn_kathir_cites : r_naskh_2_106_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:106). -/
+def r_naskh_2_106_qurtubi : Reading where
+  id := "naskh-2-106-qurtubi"
+  topic := "naskh"
+  verses := [⟨2, 106⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:106"
+  url := some "https://quran.com/2:106/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He links the verse to the objections raised when the prayer direction changed to the Kaaba, and defines abrogation as the lifting of a settled legal ruling by a later address. He holds that the consensus of the early generations confirms it occurs, that most scholars exclude reports from it, and that a specific verse narrowing a general one is not abrogation, though early scholars loosely called it so."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_2_106_qurtubi_followable : r_naskh_2_106_qurtubi.followable = true := by decide
+theorem r_naskh_2_106_qurtubi_cites : r_naskh_2_106_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 2:106). -/
+def r_naskh_2_106_tabatabai : Reading where
+  id := "naskh-2-106-tabatabai"
+  topic := "naskh"
+  verses := [⟨2, 106⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 2:106"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_2_djvu.txt"
+  claim := "He reads the verse as covering every sign God replaces, in creation as in law, with the replacing one holding at least the benefit the earlier one had for its own time. He accepts that the Quran has abrogating and abrogated verses, notes that an abrogated verse often carries a hint that it was temporary, as in 4:15, and keeps abrogation apart from a particular statement narrowing a general one."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_2_106_tabatabai_followable : r_naskh_2_106_tabatabai.followable = true := by decide
+theorem r_naskh_2_106_tabatabai_cites : r_naskh_2_106_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:106). -/
+def r_naskh_2_106_asad : Reading where
+  id := "naskh-2-106-asad"
+  topic := "naskh"
+  verses := [⟨2, 106⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:106"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "He reads ayah here as message, so the verse speaks of the Quran superseding earlier revealed dispensations, not of Quranic verses cancelling one another. He holds that no reliable report has the Prophet declaring a verse abrogated, and that the disagreement over which and how many verses are abrogated shows the doctrine grew from early efforts to reconcile passages, so he rejects it."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_2_106_asad_followable : r_naskh_2_106_asad.followable = true := by decide
+theorem r_naskh_2_106_asad_cites : r_naskh_2_106_asad.citesValid = true := by decide
+
+/-- al-Suyuti, al-Itqan fi 'Ulum al-Qur'an (type 47 (on the abrogating and the abrogated), on 2:106). -/
+def r_naskh_2_106_suyuti : Reading where
+  id := "naskh-2-106-suyuti"
+  topic := "naskh"
+  verses := [⟨2, 106⟩]
+  tradition := .classicalSunni
+  scholar := "al-Suyuti"
+  work := "al-Itqan fi 'Ulum al-Qur'an"
+  locator := "type 47 (on the abrogating and the abrogated), on 2:106"
+  url := some "https://archive.org/details/20250816_20250816_1144"
+  claim := "He holds that abrogation touches only commands and prohibitions, and that a ruling tied to a passing cause, such as patience while the Muslims were weak, is postponed rather than abrogated, citing the reading of 2:106 as nunsi'ha. He lists 21 verses as abrogated with disagreement on some, judges 2 of them (4:8 and 24:58) to stand, and adds 2:115 to reach 20."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_2_106_suyuti_followable : r_naskh_2_106_suyuti.followable = true := by decide
+theorem r_naskh_2_106_suyuti_cites : r_naskh_2_106_suyuti.citesValid = true := by decide
+
+/-- Shah Wali Allah, al-Fawz al-Kabir fi Usul al-Tafsir (part 2, chapter on the abrogating and the abrogated verses). -/
+def r_naskh_shah_wali_allah : Reading where
+  id := "naskh-shah-wali-allah"
+  topic := "naskh"
+  verses := [⟨2, 180⟩, ⟨2, 240⟩, ⟨8, 65⟩, ⟨33, 52⟩, ⟨58, 12⟩]
+  tradition := .classicalSunni
+  scholar := "Shah Wali Allah"
+  work := "al-Fawz al-Kabir fi Usul al-Tafsir"
+  locator := "part 2, chapter on the abrogating and the abrogated verses"
+  url := some "https://archive.org/details/usul-tafsir"
+  claim := "He holds that the early generations used naskh broadly, for any change in how a verse applies, such as narrowing a general text or ending a custom, which is why their counts reached about 500. Going through the list of about 20 that al-Suyuti gives, he reads most pairs so that both verses stand, and finds abrogation necessary in only 5 verses: 2:180, 2:240, 8:65, 33:52 and 58:12."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_shah_wali_allah_followable : r_naskh_shah_wali_allah.followable = true := by decide
+theorem r_naskh_shah_wali_allah_cites : r_naskh_shah_wali_allah.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 16:101). -/
+def r_naskh_16_101_tabari : Reading where
+  id := "naskh-16-101-tabari"
+  topic := "naskh"
+  verses := [⟨16, 101⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 16:101"
+  url := some "https://quran.com/16:101/tafsirs/ar-tafsir-al-tabari"
+  claim := "When God abrogates the ruling of a verse and puts the ruling of another in its place, the polytheists accused the Prophet of inventing it, and most of them did not know that both the abrogating and the abrogated come from God. He cites Mujahid and Qatada, who read the verse like 2:106, as lifting a verse and setting another in its place."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_16_101_tabari_followable : r_naskh_16_101_tabari.followable = true := by decide
+theorem r_naskh_16_101_tabari_cites : r_naskh_16_101_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 16:101). -/
+def r_naskh_16_101_ibn_kathir : Reading where
+  id := "naskh-16-101-ibn-kathir"
+  topic := "naskh"
+  verses := [⟨16, 101⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 16:101"
+  url := some "https://quran.com/16:101/tafsirs/en-tafisr-ibn-kathir"
+  claim := "When the idolaters saw some rulings changed by abrogation they called the Prophet a forger, and the verse answers that God rules as He wills and that Gabriel brought both the earlier and the later revelation. He cites Mujahid and Qatada linking the verse to 2:106."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_16_101_ibn_kathir_followable : r_naskh_16_101_ibn_kathir.followable = true := by decide
+theorem r_naskh_16_101_ibn_kathir_cites : r_naskh_16_101_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 16:101). -/
+def r_naskh_16_101_qurtubi : Reading where
+  id := "naskh-16-101-qurtubi"
+  topic := "naskh"
+  verses := [⟨16, 101⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 16:101"
+  url := some "https://quran.com/16:101/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He reports 3 readings: Ibn Bahr took it as an earlier law replaced by a new one, Mujahid as a verse lifted and another put in its place, and the majority as one verse abrogated by another that was weightier for them. The accusers were the Quraysh, who did not know that God sets laws and replaces some of them with others."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_16_101_qurtubi_followable : r_naskh_16_101_qurtubi.followable = true := by decide
+theorem r_naskh_16_101_qurtubi_cites : r_naskh_16_101_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 16:101). -/
+def r_naskh_16_101_tabatabai : Reading where
+  id := "naskh-16-101-tabatabai"
+  topic := "naskh"
+  verses := [⟨16, 101⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 16:101"
+  url := some "https://archive.org/details/almizan_alami_22j"
+  claim := "He reads the verse as pointing to abrogation and its wisdom: divine rulings follow the welfare of people, which shifts with circumstances and times, so a ruling whose benefit has lapsed is replaced by one that serves the new benefit. He takes the accusers to be the polytheists, possibly repeating an objection they heard from Jewish opponents of abrogation."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_16_101_tabatabai_followable : r_naskh_16_101_tabatabai.followable = true := by decide
+theorem r_naskh_16_101_tabatabai_cites : r_naskh_16_101_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 16:101). -/
+def r_naskh_16_101_asad : Reading where
+  id := "naskh-16-101-asad"
+  topic := "naskh"
+  verses := [⟨16, 101⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 16:101"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "He reads the replacement in this verse as the message of the Quran taking the place of earlier dispensations, not as one Quranic verse cancelling another, and refers back to his rejection of the doctrine of abrogation at 2:106."
+  rules := [
+      ]
+  check := .agreed
+
+theorem r_naskh_16_101_asad_followable : r_naskh_16_101_asad.followable = true := by decide
+theorem r_naskh_16_101_asad_cites : r_naskh_16_101_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 2:219). -/
+def r_naskh_2_219_tabari : Reading where
+  id := "naskh-2-219-tabari"
+  topic := "naskh"
+  verses := [⟨2, 219⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 2:219"
+  url := some "https://quran.com/2:219/tafsirs/ar-tafsir-al-tabari"
+  claim := "The verse came before wine was forbidden in plain words: the sin lies in what drinking and gambling lead to, such as men attacking one another when drunk, while the benefits were their price and the pleasure of drinking. He also reports Ibn Abbas and others reading it as the sin after the ban being greater than the benefit before it."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_2_219_tabari_followable : r_naskh_2_219_tabari.followable = true := by decide
+theorem r_naskh_2_219_tabari_cites : r_naskh_2_219_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 2:219). -/
+def r_naskh_2_219_ibn_kathir : Reading where
+  id := "naskh-2-219-ibn-kathir"
+  topic := "naskh"
+  verses := [⟨2, 219⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 2:219"
+  url := some "https://quran.com/2:219/tafsirs/en-tafisr-ibn-kathir"
+  claim := "This verse began the gradual ban on wine, implying it without stating it, since its harm to mind and religion outweighs its material benefit. He reports that Umar kept asking for a clear ruling after this verse and after 4:43, until 5:90 and 5:91 came and he said they had stopped."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_2_219_ibn_kathir_followable : r_naskh_2_219_ibn_kathir.followable = true := by decide
+theorem r_naskh_2_219_ibn_kathir_cites : r_naskh_2_219_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 2:219). -/
+def r_naskh_2_219_qurtubi : Reading where
+  id := "naskh-2-219-qurtubi"
+  topic := "naskh"
+  verses := [⟨2, 219⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 2:219"
+  url := some "https://quran.com/2:219/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "God did not impose the laws all at once, and this verse was the first revealed on wine, followed by 4:43 and then the verses of al-Ma'ida. He reports that some took the word sin here, with 7:33, as already forbidding it, and that Ibn Atiyya did not accept that argument."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_2_219_qurtubi_followable : r_naskh_2_219_qurtubi.followable = true := by decide
+theorem r_naskh_2_219_qurtubi_cites : r_naskh_2_219_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 2:219). -/
+def r_naskh_2_219_tabatabai : Reading where
+  id := "naskh-2-219-tabatabai"
+  topic := "naskh"
+  verses := [⟨2, 219⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 2:219"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_3_djvu.txt"
+  claim := "He holds that the Meccan verse 7:33 had already forbidden sin, and that this verse, revealed after 4:43, names a great sin in wine and gambling and so forbids them entirely. He rejects the view that this verse left the ruling unclear."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_2_219_tabatabai_followable : r_naskh_2_219_tabatabai.followable = true := by decide
+theorem r_naskh_2_219_tabatabai_cites : r_naskh_2_219_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 2:219). -/
+def r_naskh_2_219_asad : Reading where
+  id := "naskh-2-219-asad"
+  topic := "naskh"
+  verses := [⟨2, 219⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 2:219"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "He renders the word for sin here as evil, since it stands as the opposite of benefits, and the verse weighs that evil above the benefit. For the clear-cut prohibition of intoxicants and games of chance he points to 5:90 and 5:91."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_2_219_asad_followable : r_naskh_2_219_asad.followable = true := by decide
+theorem r_naskh_2_219_asad_cites : r_naskh_2_219_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 4:43). -/
+def r_naskh_4_43_tabari : Reading where
+  id := "naskh-4-43-tabari"
+  topic := "naskh"
+  verses := [⟨4, 43⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 4:43"
+  url := some "https://quran.com/4:43/tafsirs/ar-tafsir-al-tabari"
+  claim := "He prefers the reading that the verse forbids believers to approach prayer while drunk from drink, before wine itself was forbidden, over the view of al-Dahhak that it means the stupor of sleep. He reports Mujahid and Qatada saying this ban was then superseded by the prohibition of wine."
+  rules := [
+      ⟨"believer", "pray-while-intoxicated", .haram, []⟩,
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_4_43_tabari_followable : r_naskh_4_43_tabari.followable = true := by decide
+theorem r_naskh_4_43_tabari_cites : r_naskh_4_43_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 4:43). -/
+def r_naskh_4_43_ibn_kathir : Reading where
+  id := "naskh-4-43-ibn-kathir"
+  topic := "naskh"
+  verses := [⟨4, 43⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 4:43"
+  url := some "https://quran.com/4:43/tafsirs/en-tafisr-ibn-kathir"
+  claim := "The verse forbids praying while drunk and came before drinking was fully forbidden; after it the Companions avoided drinking close to prayer times. Umar still asked for a clear ruling until the verses of al-Ma'ida were revealed."
+  rules := [
+      ⟨"believer", "pray-while-intoxicated", .haram, []⟩,
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_4_43_ibn_kathir_followable : r_naskh_4_43_ibn_kathir.followable = true := by decide
+theorem r_naskh_4_43_ibn_kathir_cites : r_naskh_4_43_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:43). -/
+def r_naskh_4_43_qurtubi : Reading where
+  id := "naskh-4-43-qurtubi"
+  topic := "naskh"
+  verses := [⟨4, 43⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:43"
+  url := some "https://quran.com/4:43/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "He reports Ibn Abbas holding the verse abrogated by 5:6, and Mujahid, Ikrima and Qatada holding it abrogated by the prohibition of wine, which he calls the correct view. On the reading of al-Dahhak, that the verse means the stupor of sleep, it stands unabrogated."
+  rules := [
+      ⟨"believer", "pray-while-intoxicated", .haram, []⟩,
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_4_43_qurtubi_followable : r_naskh_4_43_qurtubi.followable = true := by decide
+theorem r_naskh_4_43_qurtubi_cites : r_naskh_4_43_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 4:43). -/
+def r_naskh_4_43_tabatabai : Reading where
+  id := "naskh-4-43-tabatabai"
+  topic := "naskh"
+  verses := [⟨4, 43⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 4:43"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_8_djvu.txt"
+  claim := "He places this verse after 16:67 and 7:33 but before 2:219 and 5:90, as a partial ban limited to prayer, since a partial ban would make no sense after a total one. If intoxicated here means drowsy, as some reports take it, the question of order does not arise."
+  rules := [
+      ⟨"believer", "pray-while-intoxicated", .haram, []⟩,
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_4_43_tabatabai_followable : r_naskh_4_43_tabatabai.followable = true := by decide
+theorem r_naskh_4_43_tabatabai_cites : r_naskh_4_43_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:43). -/
+def r_naskh_4_43_asad : Reading where
+  id := "naskh-4-43-asad"
+  topic := "naskh"
+  verses := [⟨4, 43⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:43"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "He rejects the view that this verse was a first stage made redundant by the full ban in 5:90. Intoxicants are forbidden at all times, and since people can lapse, the verse still guards prayer from being performed while drunk."
+  rules := [
+      ⟨"believer", "pray-while-intoxicated", .haram, []⟩,
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_4_43_asad_followable : r_naskh_4_43_asad.followable = true := by decide
+theorem r_naskh_4_43_asad_cites : r_naskh_4_43_asad.citesValid = true := by decide
+
+/-- al-Tabari, Jami' al-Bayan (on 5:90). -/
+def r_naskh_5_90_tabari : Reading where
+  id := "naskh-5-90-tabari"
+  topic := "naskh"
+  verses := [⟨5, 90⟩]
+  tradition := .classicalSunni
+  scholar := "al-Tabari"
+  work := "Jami' al-Bayan"
+  locator := "on 5:90"
+  url := some "https://quran.com/5:90/tafsirs/ar-tafsir-al-tabari"
+  claim := "Wine, gambling, sacrificing at altars and divining by arrows are a sinful filth that God dislikes, coming from the prompting of Satan, not from deeds God asks of believers, so they are to be left and rejected."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_5_90_tabari_followable : r_naskh_5_90_tabari.followable = true := by decide
+theorem r_naskh_5_90_tabari_cites : r_naskh_5_90_tabari.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 5:90). -/
+def r_naskh_5_90_ibn_kathir : Reading where
+  id := "naskh-5-90-ibn-kathir"
+  topic := "naskh"
+  verses := [⟨5, 90⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 5:90"
+  url := some "https://quran.com/5:90/tafsirs/en-tafisr-ibn-kathir"
+  claim := "God forbids His believing servants wine and gambling, and he reports early authorities who counted every form of gambling, even some games, as included."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_5_90_ibn_kathir_followable : r_naskh_5_90_ibn_kathir.followable = true := by decide
+theorem r_naskh_5_90_ibn_kathir_cites : r_naskh_5_90_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 5:90). -/
+def r_naskh_5_90_qurtubi : Reading where
+  id := "naskh-5-90-qurtubi"
+  topic := "naskh"
+  verses := [⟨5, 90⟩]
+  tradition := .classicalSunni
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 5:90"
+  url := some "https://quran.com/5:90/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "The ban on wine came in stages because people were attached to it: after 2:219 some stopped, after 4:43 others drank only outside prayer times, and this verse then made it forbidden outright. He reports Ibn Atiyya dating the ban to the year 3 after the battle of Uhud."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_5_90_qurtubi_followable : r_naskh_5_90_qurtubi.followable = true := by decide
+theorem r_naskh_5_90_qurtubi_cites : r_naskh_5_90_qurtubi.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 5:90). -/
+def r_naskh_5_90_tabatabai : Reading where
+  id := "naskh-5-90-tabatabai"
+  topic := "naskh"
+  verses := [⟨5, 90⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 5:90"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_11_djvu.txt"
+  claim := "These were the last verses revealed on intoxicants, after the earlier ones that advised and warned. They forbid wine with the strongest emphasis, calling it a filth of Satan's work, ordering it shunned and asking whether believers will now stop."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, []⟩]
+  check := .agreed
+
+theorem r_naskh_5_90_tabatabai_followable : r_naskh_5_90_tabatabai.followable = true := by decide
+theorem r_naskh_5_90_tabatabai_cites : r_naskh_5_90_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 5:90). -/
+def r_naskh_5_90_asad : Reading where
+  id := "naskh-5-90-asad"
+  topic := "naskh"
+  verses := [⟨5, 90⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 5:90"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Khamr covers every substance that clouds the mind, so the total prohibition here takes in drugs with the same effect as well as alcohol. The only exception is dire necessity, as in an illness that makes such a substance unavoidable, by the rule at the end of 5:3."
+  rules := [
+      ⟨"believer", "drink-wine", .haram, [⟨"dire-necessity", false⟩]⟩,
+      ⟨"believer", "drink-wine", .mubah, [⟨"dire-necessity", true⟩]⟩]
+  check := .agreed
+
+theorem r_naskh_5_90_asad_followable : r_naskh_5_90_asad.followable = true := by decide
+theorem r_naskh_5_90_asad_cites : r_naskh_5_90_asad.citesValid = true := by decide
 
 def tensions : List Tension := [
-]
+  ⟨"naskh-2-106-referent", "naskh", "naskh-2-106-tabari", "naskh-2-106-asad", "Whether 2:106 speaks of rulings of Quranic verses being replaced or of the Quran superseding earlier scriptures.",
+    [], .open⟩,
+  ⟨"naskh-16-101-referent", "naskh", "naskh-16-101-tabari", "naskh-16-101-asad", "Whether 16:101 speaks of one Quranic verse replacing another or of the Quran replacing earlier dispensations.",
+    [], .open⟩,
+  ⟨"naskh-list-size", "naskh", "naskh-2-106-suyuti", "naskh-shah-wali-allah", "Al-Suyuti counts about 20 abrogated verses; Shah Wali Allah keeps 5 and reads the rest so that both verses stand.",
+    [⟨.jam, "naskh-shah-wali-allah", "He reads most of the listed pairs so that both rulings apply, each in its own case."⟩], .open⟩,
+  ⟨"naskh-suyuti-out-of-order", "naskh", "naskh-2-106-suyuti", "naskh-shah-wali-allah", "In 4 pairs of al-Suyuti's list (4:33 by 8:75, 5:106 by 65:2, 9:41 by 24:61, 60:11 by 8:41) the Tanzil order of revelation, which dates whole surahs only, places the abrogating surah before the abrogated one; Shah Wali Allah reads none of these 4 as abrogation.",
+    [], .open⟩,
+  ⟨"naskh-4-43-stage", "naskh", "naskh-4-43-qurtubi", "naskh-4-43-asad", "Whether the ban on praying while drunk was a stage superseded by the full ban on wine or a rule that still stands beside it.",
+    [⟨.naskh, "naskh-4-43-qurtubi", "He calls abrogation by the prohibition of wine the correct view."⟩,
+    ⟨.jam, "naskh-4-43-asad", "He keeps both: wine is always forbidden and prayer while drunk is also forbidden."⟩], .open⟩,
+  ⟨"naskh-wine-sequence", "naskh", "naskh-2-219-ibn-kathir", "naskh-2-219-tabatabai", "Whether 2:219 came before 4:43 as a first hint or after it as an already total prohibition.",
+    [], .open⟩]
 
 def topic : Topic where
   id := "naskh"
   title := "Abrogation (naskh)"
   summary := "Which verses scholars say lifted the ruling of an earlier verse, and the gradual ban on wine."
   keyVerses := [⟨2, 106⟩, ⟨16, 101⟩, ⟨2, 219⟩, ⟨4, 43⟩, ⟨5, 90⟩]
-  readings := []
+  readings := [r_naskh_2_106_tabari, r_naskh_2_106_ibn_kathir, r_naskh_2_106_qurtubi, r_naskh_2_106_tabatabai, r_naskh_2_106_asad, r_naskh_2_106_suyuti, r_naskh_shah_wali_allah, r_naskh_16_101_tabari, r_naskh_16_101_ibn_kathir, r_naskh_16_101_qurtubi, r_naskh_16_101_tabatabai, r_naskh_16_101_asad, r_naskh_2_219_tabari, r_naskh_2_219_ibn_kathir, r_naskh_2_219_qurtubi, r_naskh_2_219_tabatabai, r_naskh_2_219_asad, r_naskh_4_43_tabari, r_naskh_4_43_ibn_kathir, r_naskh_4_43_qurtubi, r_naskh_4_43_tabatabai, r_naskh_4_43_asad, r_naskh_5_90_tabari, r_naskh_5_90_ibn_kathir, r_naskh_5_90_qurtubi, r_naskh_5_90_tabatabai, r_naskh_5_90_asad]
   tensions := tensions
 
 /-- Every cited verse exists, every reading can be followed, every tension is
