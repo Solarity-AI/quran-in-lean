@@ -4,10 +4,14 @@
 # The committed site data must equal what `lake exe export` makes now.
 set -u
 tmp=$(mktemp -d)
-lake exe export > "$tmp/cases.json" && lake exe export topics > "$tmp/topics.json" || exit 1
+lake exe export > "$tmp/cases.json" && lake exe export topics > "$tmp/topics.json" &&
+  lake exe export differences > "$tmp/differences.csv" || exit 1
 bad=0
 for f in cases.json topics.json; do
   if cmp -s "$tmp/$f" "docs/$f"; then echo "✅ docs/$f matches lake exe export"
   else echo "❌ docs/$f is out of date: run bash tools/export_site.sh"; bad=1; fi
 done
+if cmp -s "$tmp/differences.csv" results/differences.csv; then
+  echo "✅ results/differences.csv matches lake exe export differences"
+else echo "❌ results/differences.csv is out of date: run bash tools/export_site.sh"; bad=1; fi
 exit $bad
