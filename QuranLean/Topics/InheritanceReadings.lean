@@ -7,6 +7,260 @@ import QuranLean.Kernel.Tension
 namespace QuranLean.Topics.Inheritance
 open QuranLean.Kernel
 
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 4:11). -/
+def r_inheritance_4_11_ibn_kathir : Reading where
+  id := "inheritance-4-11-ibn-kathir"
+  topic := "inheritance"
+  verses := [⟨4, 11⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 4:11"
+  url := some "https://quran.com/4:11/tafsirs/ar-tafsir-ibn-kathir"
+  claim := "Ibn Kathir says that when a spouse inherits with both parents, the mother takes one third of what is left after the spouse, the view of Umar, Uthman, Zayd, the 4 imams and most scholars; the view that she takes a third of the whole he calls weak. He adds that siblings of any kind inherit nothing beside the father, yet 2 or more of them still reduce the mother from one third to one sixth."
+  rules := [
+      ⟨"heirs", "give-mother-third-of-remainder", .wajib, [⟨"umariyya", true⟩]⟩,
+      ⟨"heirs", "reduce-mother-to-sixth", .wajib, [⟨"two-or-more-siblings", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_11_ibn_kathir_followable : r_inheritance_4_11_ibn_kathir.followable = true := by decide
+theorem r_inheritance_4_11_ibn_kathir_cites : r_inheritance_4_11_ibn_kathir.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:11). -/
+def r_inheritance_4_11_qurtubi_umariyya : Reading where
+  id := "inheritance-4-11-qurtubi-umariyya"
+  topic := "inheritance"
+  verses := [⟨4, 11⟩]
+  tradition := (.school .maliki)
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:11"
+  url := some "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Al-Qurtubi reports that Zayd ibn Thabit gave the mother one third of what remains when a spouse and both parents inherit, so that she never takes more than the father, while Ibn Abbas gave her a third of the whole. He judges Zayd's view the fairer one and says the general body of jurists followed it."
+  rules := [
+      ⟨"heirs", "give-mother-third-of-remainder", .wajib, [⟨"umariyya", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_11_qurtubi_umariyya_followable : r_inheritance_4_11_qurtubi_umariyya.followable = true := by decide
+theorem r_inheritance_4_11_qurtubi_umariyya_cites : r_inheritance_4_11_qurtubi_umariyya.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:11). -/
+def r_inheritance_4_11_qurtubi_killer : Reading where
+  id := "inheritance-4-11-qurtubi-killer"
+  topic := "inheritance"
+  verses := [⟨4, 11⟩]
+  tradition := (.school .hanafi)
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:11"
+  url := some "https://quran.com/4:11/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Al-Qurtubi reports that the Hanafis (ashab al-ra'y), together with al-Shafi'i and Ahmad, hold that an heir who killed the deceased by mistake inherits nothing, neither from the estate nor from the blood money. Malik instead lets such an heir inherit from the estate but not from the blood money, and al-Qurtubi prefers Malik's view."
+  rules := [
+      ⟨"heirs", "give-killer-a-share", .haram, [⟨"killed-by-mistake", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_11_qurtubi_killer_followable : r_inheritance_4_11_qurtubi_killer.followable = true := by decide
+theorem r_inheritance_4_11_qurtubi_killer_cites : r_inheritance_4_11_qurtubi_killer.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 4:11). -/
+def r_inheritance_4_11_tabatabai : Reading where
+  id := "inheritance-4-11-tabatabai"
+  topic := "inheritance"
+  verses := [⟨4, 11⟩]
+  tradition := (.school .jafari)
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 4:11"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_8_djvu.txt"
+  claim := "Tabatabai says the traditions from the Imams of the Prophet's house reject reducing every share in proportion when the shares exceed the estate: the parents and the spouse keep their full shares and the loss falls on the daughters or sisters. He traces that proportional reduction ('awl) to the time of Umar, and says a surplus goes back to the same heirs who would bear such a loss."
+  rules := [
+      ⟨"heirs", "reduce-all-shares-in-proportion", .haram, [⟨"shares-exceed-estate", true⟩]⟩,
+      ⟨"heirs", "reduce-daughters-share", .wajib, [⟨"shares-exceed-estate", true⟩, ⟨"daughters-present", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_11_tabatabai_followable : r_inheritance_4_11_tabatabai.followable = true := by decide
+theorem r_inheritance_4_11_tabatabai_cites : r_inheritance_4_11_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:11). -/
+def r_inheritance_4_11_asad : Reading where
+  id := "inheritance-4-11-asad"
+  topic := "inheritance"
+  verses := [⟨4, 11⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:11"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad renders the verse as giving a son the share of 2 daughters. In his note he says he deliberately does not analyse the legal details, because the inheritance shares form a large specialist branch of Islamic law beyond the scope of his notes."
+  rules := [
+      ⟨"heirs", "give-son-twice-daughter", .wajib, [⟨"sons-and-daughters", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_11_asad_followable : r_inheritance_4_11_asad.followable = true := by decide
+theorem r_inheritance_4_11_asad_cites : r_inheritance_4_11_asad.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 4:12). -/
+def r_inheritance_4_12_ibn_kathir_shafii : Reading where
+  id := "inheritance-4-12-ibn-kathir-shafii"
+  topic := "inheritance"
+  verses := [⟨4, 12⟩]
+  tradition := (.school .shafii)
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 4:12"
+  url := some "https://quran.com/4:12/tafsirs/ar-tafsir-ibn-kathir"
+  claim := "Ibn Kathir reports that Umar first gave the uterine third to the uterine siblings alone, then let the full siblings share it after they pleaded that they had the same mother. He says this sharing in the Musharraka (husband, mother, 2 uterine and full siblings) is the view of Uthman, Zayd, Malik, al-Shafi'i and most scholars, and that the uterine siblings split their share equally, male and female alike."
+  rules := [
+      ⟨"heirs", "share-uterine-third-with-full-siblings", .wajib, [⟨"musharraka", true⟩]⟩,
+      ⟨"heirs", "split-uterine-share-equally", .wajib, [⟨"uterine-siblings", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_12_ibn_kathir_shafii_followable : r_inheritance_4_12_ibn_kathir_shafii.followable = true := by decide
+theorem r_inheritance_4_12_ibn_kathir_shafii_cites : r_inheritance_4_12_ibn_kathir_shafii.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 4:12). -/
+def r_inheritance_4_12_ibn_kathir_hanafi : Reading where
+  id := "inheritance-4-12-ibn-kathir-hanafi"
+  topic := "inheritance"
+  verses := [⟨4, 12⟩]
+  tradition := (.school .hanafi)
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 4:12"
+  url := some "https://quran.com/4:12/tafsirs/ar-tafsir-ibn-kathir"
+  claim := "Ibn Kathir reports that Ali did not let the full siblings share in the Musharraka: the uterine siblings keep the third and the full siblings, as residuaries, get nothing when the fixed shares use up the estate. He names among those who hold this the Hanafi jurists Abu Yusuf, Muhammad ibn al-Hasan and Zufar, and Ahmad ibn Hanbal."
+  rules := [
+      ⟨"heirs", "share-uterine-third-with-full-siblings", .haram, [⟨"musharraka", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_12_ibn_kathir_hanafi_followable : r_inheritance_4_12_ibn_kathir_hanafi.followable = true := by decide
+theorem r_inheritance_4_12_ibn_kathir_hanafi_cites : r_inheritance_4_12_ibn_kathir_hanafi.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:12). -/
+def r_inheritance_4_12_qurtubi_maliki : Reading where
+  id := "inheritance-4-12-qurtubi-maliki"
+  topic := "inheritance"
+  verses := [⟨4, 12⟩]
+  tradition := (.school .maliki)
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:12"
+  url := some "https://quran.com/4:12/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Al-Qurtubi explains the case called al-Himariyya or al-Musharraka, where a husband, a mother, uterine siblings and full siblings inherit. He reports that Umar, Uthman, Zayd and others let the full siblings share the uterine third because they have the same mother, and that Malik, al-Shafi'i and Ishaq hold this view."
+  rules := [
+      ⟨"heirs", "share-uterine-third-with-full-siblings", .wajib, [⟨"musharraka", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_12_qurtubi_maliki_followable : r_inheritance_4_12_qurtubi_maliki.followable = true := by decide
+theorem r_inheritance_4_12_qurtubi_maliki_cites : r_inheritance_4_12_qurtubi_maliki.citesValid = true := by decide
+
+/-- al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (on 4:12). -/
+def r_inheritance_4_12_qurtubi_hanbali : Reading where
+  id := "inheritance-4-12-qurtubi-hanbali"
+  topic := "inheritance"
+  verses := [⟨4, 12⟩]
+  tradition := (.school .hanbali)
+  scholar := "al-Qurtubi"
+  work := "al-Jami' li-Ahkam al-Qur'an"
+  locator := "on 4:12"
+  url := some "https://quran.com/4:12/tafsirs/ar-tafseer-al-qurtubi"
+  claim := "Al-Qurtubi reports that in the Musharraka Ali, Ibn Mas'ud and others gave the husband a half, the mother a sixth and the uterine siblings a third, so that the full siblings receive nothing. He says Ahmad ibn Hanbal held this view, because the heirs with fixed shares leave nothing for the residuaries."
+  rules := [
+      ⟨"heirs", "share-uterine-third-with-full-siblings", .haram, [⟨"musharraka", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_12_qurtubi_hanbali_followable : r_inheritance_4_12_qurtubi_hanbali.followable = true := by decide
+theorem r_inheritance_4_12_qurtubi_hanbali_cites : r_inheritance_4_12_qurtubi_hanbali.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 4:12). -/
+def r_inheritance_4_12_tabatabai : Reading where
+  id := "inheritance-4-12-tabatabai"
+  topic := "inheritance"
+  verses := [⟨4, 12⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 4:12"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_8_djvu.txt"
+  claim := "Tabatabai reports traditions from the Imams that the person without parents or children in this verse is inherited by the uterine siblings only, while full and paternal siblings are covered by 4:176, which gives larger shares. He adds that only full or paternal brothers reduce the mother's share, not uterine ones, since the reduction serves the father and uterine siblings are not his dependants."
+  rules := [
+      ⟨"heirs", "reduce-mother-to-sixth", .wajib, [⟨"two-or-more-full-brothers", true⟩, ⟨"father-alive", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_12_tabatabai_followable : r_inheritance_4_12_tabatabai.followable = true := by decide
+theorem r_inheritance_4_12_tabatabai_cites : r_inheritance_4_12_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:12). -/
+def r_inheritance_4_12_asad : Reading where
+  id := "inheritance-4-12-asad"
+  topic := "inheritance"
+  verses := [⟨4, 12⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:12"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad notes that most classical commentators read the siblings in this verse as half-siblings, with full siblings treated in 4:176. He explains the warning about harmful bequests by the Prophet's limit of one third of the estate for bequests when legal heirs exist."
+  rules := [
+      ⟨"testator", "bequeath-over-third", .haram, [⟨"legal-heirs-exist", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_12_asad_followable : r_inheritance_4_12_asad.followable = true := by decide
+theorem r_inheritance_4_12_asad_cites : r_inheritance_4_12_asad.citesValid = true := by decide
+
+/-- Ibn Kathir, Tafsir al-Qur'an al-'Azim (on 4:176). -/
+def r_inheritance_4_176_ibn_kathir : Reading where
+  id := "inheritance-4-176-ibn-kathir"
+  topic := "inheritance"
+  verses := [⟨4, 176⟩]
+  tradition := .classicalSunni
+  scholar := "Ibn Kathir"
+  work := "Tafsir al-Qur'an al-'Azim"
+  locator := "on 4:176"
+  url := some "https://quran.com/4:176/tafsirs/en-tafisr-ibn-kathir"
+  claim := "Ibn Kathir reports that Mu'adh ibn Jabal, in the Prophet's lifetime, gave a daughter one half and a sister the other half. He also reports Ibn Mas'ud judging, as the Prophet had, a daughter one half and a son's daughter one sixth, with the rest going to the sister."
+  rules := [
+      ⟨"heirs", "give-sister-remainder-with-daughter", .wajib, [⟨"daughter-present", true⟩, ⟨"son-present", false⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_176_ibn_kathir_followable : r_inheritance_4_176_ibn_kathir.followable = true := by decide
+theorem r_inheritance_4_176_ibn_kathir_cites : r_inheritance_4_176_ibn_kathir.citesValid = true := by decide
+
+/-- Tabatabai, al-Mizan (on 4:176). -/
+def r_inheritance_4_176_tabatabai : Reading where
+  id := "inheritance-4-176-tabatabai"
+  topic := "inheritance"
+  verses := [⟨4, 176⟩]
+  tradition := .shia
+  scholar := "Tabatabai"
+  work := "al-Mizan"
+  locator := "on 4:176"
+  url := some "https://archive.org/download/tafseer_al_mizan_english/al_mizan_v_9_djvu.txt"
+  claim := "Tabatabai explains this verse as the share of full or paternal siblings of a person who leaves neither child nor parent. A lone brother takes the whole estate, brothers and sisters together share with the male taking twice the female, and a full sibling excludes a paternal one."
+  rules := [
+      ⟨"heirs", "give-male-sibling-twice-female", .wajib, [⟨"kalala", true⟩, ⟨"brothers-and-sisters", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_176_tabatabai_followable : r_inheritance_4_176_tabatabai.followable = true := by decide
+theorem r_inheritance_4_176_tabatabai_cites : r_inheritance_4_176_tabatabai.citesValid = true := by decide
+
+/-- Muhammad Asad, The Message of the Qur'an (on 4:176). -/
+def r_inheritance_4_176_asad : Reading where
+  id := "inheritance-4-176-asad"
+  topic := "inheritance"
+  verses := [⟨4, 176⟩]
+  tradition := .modern
+  scholar := "Muhammad Asad"
+  work := "The Message of the Qur'an"
+  locator := "on 4:176"
+  url := some "https://archive.org/download/quran_asad/quran_asad_djvu.txt"
+  claim := "Asad reads the verse as completing the inheritance laws of the surah for a person who leaves no heir in the direct line. He notes that the word for siblings covers brothers, sisters, or both together."
+  rules := [
+      ⟨"heirs", "give-male-sibling-twice-female", .wajib, [⟨"kalala", true⟩, ⟨"brothers-and-sisters", true⟩]⟩]
+  check := .agreed
+
+theorem r_inheritance_4_176_asad_followable : r_inheritance_4_176_asad.followable = true := by decide
+theorem r_inheritance_4_176_asad_cites : r_inheritance_4_176_asad.citesValid = true := by decide
 
 def tensions : List Tension := [
 ]
@@ -16,7 +270,7 @@ def topic : Topic where
   title := "Inheritance shares"
   summary := "Who inherits what under 4:11, 4:12 and 4:176, in the 4 Sunni schools and the Ja'fari school."
   keyVerses := [⟨4, 11⟩, ⟨4, 12⟩, ⟨4, 176⟩]
-  readings := []
+  readings := [r_inheritance_4_11_ibn_kathir, r_inheritance_4_11_qurtubi_umariyya, r_inheritance_4_11_qurtubi_killer, r_inheritance_4_11_tabatabai, r_inheritance_4_11_asad, r_inheritance_4_12_ibn_kathir_shafii, r_inheritance_4_12_ibn_kathir_hanafi, r_inheritance_4_12_qurtubi_maliki, r_inheritance_4_12_qurtubi_hanbali, r_inheritance_4_12_tabatabai, r_inheritance_4_12_asad, r_inheritance_4_176_ibn_kathir, r_inheritance_4_176_tabatabai, r_inheritance_4_176_asad]
   tensions := tensions
 
 /-- Every cited verse exists, every reading can be followed, every tension is
