@@ -1,0 +1,9 @@
+name = "quran-in-lean"
+defaultTargets = ["QuranLean", "export"]
+
+[[lean_lib]]
+name = "QuranLean"
+
+[[lean_exe]]
+name = "export"
+root = "Export"
