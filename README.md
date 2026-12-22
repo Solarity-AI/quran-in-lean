@@ -2,6 +2,8 @@
 
 # Quran in Lean
 
+**Live demo:** https://quran-in-lean.solarityai.com
+
 <!-- solarity-loc:start -->
 ![~2,600 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
@@ -10,9 +12,17 @@ The inheritance shares of Surah an-Nisa (4:11, 4:12, 4:176), written in Lean 4.
 
 Lean proves that in every one of 1,944 family cases the estate is divided exactly: nothing is lost and nothing is given twice.
 
-Website: https://quran-in-lean.solarityai.com
-
 This is the majority Sunni reading, with Hanafi wording where the schools differ.
+
+## Start with 1 command
+
+```
+lake build
+```
+
+On a fresh clone it checks every proof and ends with "Build completed successfully". It needs [elan](https://lean-lang.org/install/), which fetches the right Lean version. The 1st build takes a few minutes.
+
+[What is proven, and what is not](docs/what-is-proven.md): each claim with its theorem or check.
 
 ## What Lean checks, and what it does not
 
@@ -41,7 +51,6 @@ It is never called an error in the Quran.
 | 114 surahs and 6,236 verses, each surah's count matching the text | `surah_count`, `verse_counts`, `verse_total` in `QuranLean/Text/Counts.lean` |
 | Every verse has Pickthall's English or a quran.com link | `english_aligned` in the same file |
 | The order of revelation uses every place 1–114 | `revelationOrder_perm` in `QuranLean/Text/Order.lean` |
-
 | Every verse a reading cites exists | `r_<id>_cites` and `topic_ok` in `QuranLean/Topics/*Readings.lean` |
 | No reading's rules demand opposite things in the same case | `r_<id>_followable` in the same files |
 | Abrogation lists (al-Suyuti 21 pairs, Shah Wali Allah 5, no abrogation 0): every verse exists, no cycle | `suyuti_cites`, `suyuti_acyclic`, `shahWaliAllah_cites`, `shahWaliAllah_acyclic`, `noNaskh_*` in `QuranLean/Topics/Naskh.lean` |
@@ -61,7 +70,6 @@ Glossary: *'awl* means the shares add up to more than 1, so they all shrink in p
 ## Build
 
 ```
-lake build              # checks every proof
 lake exe export > docs/cases.json   # the website's data, from the proved code
 bash tools/export_site.sh   # docs/cases.json and docs/topics.json
 bash tools/ci.sh        # hashes, generated files, citations, wording lint, text round trip, audit
