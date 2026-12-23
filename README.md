@@ -12,7 +12,7 @@ The inheritance shares of Surah an-Nisa (4:11, 4:12, 4:176), written in Lean 4.
 
 Lean proves that in every one of 1,944 family cases the estate is divided exactly: nothing is lost and nothing is given twice.
 
-This is the majority Sunni reading, with Hanafi wording where the schools differ.
+It is written as the majority Sunni reading, with Hanafi wording where the schools differ. No scholar has reviewed it yet; see [what is proven](docs/what-is-proven.md#not-proven-yet).
 
 ## Start with 1 command
 
